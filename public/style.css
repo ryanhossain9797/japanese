@@ -193,7 +193,7 @@ tr.polite .romaji { font-size: 0.95em; }
 }
 
 .stack .romaji { font-size: 1em; }
-.stack .ja { font-size: 0.78em; color: var(--muted); margin-top: 0.15em; }
+.stack .ja { font-size: 0.78em; margin-top: 0.15em; }
 td.base .romaji { font-size: 1.15em; font-weight: 600; }
 td.base .ja { font-size: 0.85em; }
 
