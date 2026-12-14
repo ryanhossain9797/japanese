@@ -244,6 +244,13 @@
       "ja": "帰り道",
       "meaning": "the way home",
       "notes": "kaeri (stem of kaeru 帰る, return home) + michi 道 (road) -> \"road you return on\"\n\nkaerimichi ni sanpo suru. -> i take a walk on the way home\n帰り道に散歩する。"
+    },
+    {
+      "id": "2486ff21",
+      "romaji": "chikaku",
+      "ja": "近く",
+      "meaning": "nearby, the vicinity",
+      "notes": "comes from the い-adjective chikai 近い (near): chika + ku, used as a noun\n\neki no chikaku ni sunde iru. -> i live near the station\n駅の近くに住んでいる。\nchikaku no konbini ni iku. -> i go to the nearby convenience store\n近くのコンビニに行く。\n\ncompare:\neki no chikaku -> the station's vicinity (noun, takes no)\n駅の近く\neki ni chikai -> close to the station (adjective, takes ni)\n駅に近い\n\nopposite: tooku 遠く (far away, the distance), from tooi 遠い"
     }
   ],
   "verbs": [
@@ -374,7 +381,48 @@
       "meaning": "drink",
       "notes": "mizu o nomu. -> i drink water\n水を飲む。\n\nstem + ni iku = go (somewhere) to do something:\nnomi ni iku. -> go out drinking\n飲みに行く。\nworks with any verb: tabe ni iku (go to eat), kai ni iku (go to buy)",
       "type": "godan"
+    },
+    {
+      "id": "a2a9f7d9",
+      "romaji": "wakaru",
+      "ja": "分かる",
+      "meaning": "understand",
+      "notes": "intransitive: literally \"X becomes clear (to me)\"\n分 = divide: the thing sorts itself out, so it's the subject and takes ga\nthe person is the topic (wa) or gets ni:\nwatashi wa nihongo ga wakaru. -> (as for me) japanese is clear -> i understand japanese\n私は日本語が分かる。\nwatashi ni wa wakaranai. -> it's not clear to me\n私には分からない。\n\nsame ga pattern: aru, dekiru, mieru, kikoeru, suki\ncompare: rikai suru 理解する (formal \"understand\") is transitive and takes o\nnaiyou o rikai suru. -> i comprehend the content\n内容を理解する。\n\nwakarimashita. -> understood / got it (polite past)\n分かりました。\n\noften written in kana: わかる",
+      "type": "godan"
+    },
+    {
+      "id": "7b01b3a3",
+      "romaji": "tsumu",
+      "ja": "詰む",
+      "meaning": "be checkmated; (slang) be screwed",
+      "notes": "from shogi: 詰む = be in checkmate\ncasual speech drops the i: tsunde iru -> tsunderu\n\nashita tesuto na no ni nani mo benkyou shite nai. tsunderu.\n明日テストなのに何も勉強してない。詰んでる。\n(the test is tomorrow and i haven't studied anything. i'm done for.)\n\njinsei tsunderu. -> my life is over (often a joke)\n人生詰んでる。\n\ndifferent verb, same sound: 積む (tsumu) = pile up, load (takes o)\nnimotsu o kuruma ni tsumu. -> load the luggage into the car\n荷物を車に積む。\ntsunde iru / tsunderu with 積む = piled up, a backlog (unplayed games etc.)\ntsundoku 積ん読 = buying books and leaving them unread in a pile\n\nnot tsundere ツンデレ (tsun-tsun cold + dere-dere lovestruck)",
+      "type": "godan"
+    },
+    {
+      "id": "0dc94c33",
+      "romaji": "miru",
+      "ja": "見る",
+      "meaning": "see, look, watch",
+      "notes": "terebi o miru. -> i watch tv\nテレビを見る。\n\nte-form + miru = try doing (do it and see how it is); here miru means \"try\", not \"see\"\ntabete miru. -> try eating it\n食べてみる。\n\nmite miru = try looking, have a look (miru twice)\nstem + tai = want to; tai conjugates like an i-adjective (past: takatta)\nmite miru -> mite mitai (want to have a look) -> mite mitakatta (wanted to have a look)\nichido fujisan o mite mitakatta. -> i'd always wanted to see mt fuji, just once\n一度富士山を見てみたかった。",
+      "type": "ichidan"
     }
   ],
-  "adjectives": []
+  "adjectives": [
+    {
+      "id": "4ccf85fb",
+      "romaji": "chikai",
+      "ja": "近い",
+      "meaning": "near, close",
+      "notes": "the place you're close to takes ni:\neki ni chikai. -> it's close to the station\n駅に近い。\n\nuchi wa gakkou ni chikai desu. -> my house is close to school\n家は学校に近いです。\n\nku form as a noun: chikaku 近く (the vicinity)\neki no chikaku -> near the station\n駅の近く\n\nopposite: tooi 遠い",
+      "type": "i"
+    },
+    {
+      "id": "a3608374",
+      "romaji": "tooi",
+      "ja": "遠い",
+      "meaning": "far, distant",
+      "notes": "the place you're far from takes kara (or ni):\neki kara tooi. -> it's far from the station\n駅から遠い。\n\nkaisha wa chotto tooi desu. -> the office is a bit far\n会社はちょっと遠いです。\n\nku form as a noun: tooku 遠く (the distance, far away)\ntooku ni yama ga mieru. -> i can see mountains in the distance\n遠くに山が見える。\n\nopposite: chikai 近い",
+      "type": "i"
+    }
+  ]
 }
