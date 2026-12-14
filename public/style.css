@@ -108,6 +108,14 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 
 /* ---- Form ---- */
 
+.form-toggle {
+  margin-bottom: 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.form-toggle:hover { color: var(--accent); }
+#entry-form[hidden] { display: none; }
+
 #entry-form {
   background: var(--panel);
   border: 1px solid var(--border);
@@ -119,18 +127,18 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 }
 
 .form-row { display: grid; gap: 0.6rem; }
-.main-row { grid-template-columns: minmax(0, 1fr) auto auto; }
-.main-row:not(:has(select)) { grid-template-columns: minmax(0, 1fr) auto; }
+.main-row { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto auto; align-items: end; }
+.main-row:not(:has(select)) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto; }
 
 textarea { resize: vertical; width: 100%; }
 
-/* Small uppercase labels: form labels, row labels, table headers, polite tag */
-.slot-label, .row-label, th, .polite-tag {
+/* Small uppercase labels: form labels, table headers, polite tag, word tags */
+.slot-label, th, .polite-tag, .word-tag, .rules-title {
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--muted);
 }
-.slot-label, .row-label { font-size: 0.72rem; }
+.slot-label { font-size: 0.72rem; }
 
 .slot, .field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
 .slot-label {
@@ -142,12 +150,6 @@ textarea { resize: vertical; width: 100%; }
 
 .buttons { display: flex; gap: 0.4rem; align-items: end; }
 
-.forms-row { align-items: end; }
-.plain-row { padding-top: 0.75rem; border-top: 1px dashed var(--border); }
-.row-label {
-  align-self: center;
-  min-width: 3.5rem;
-}
 
 /* ---- Table ---- */
 
@@ -202,6 +204,8 @@ tr.has-polite > td:not([rowspan]) { border-bottom: 1px dashed var(--border); }
 tr.polite td { background: color-mix(in srgb, var(--accent) 4%, transparent); }
 tr.polite .romaji { font-size: 0.95em; }
 .with-tag { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8em; }
+.word-tag { font-size: 0.6em; color: var(--accent); cursor: help; }
+.word-tag.warn { color: #d08a00; }
 .polite-tag {
   font-size: 0.6em;
   letter-spacing: 0.05em;
@@ -231,7 +235,6 @@ td.base .ja { font-size: 0.85em; }
 /* Expandable notes under a word. Wraps (unlike the rest of the table) and
    keeps line breaks typed in the notes box. */
 tr.notes-row td {
-  white-space: pre-wrap;
   color: var(--text);
   background: var(--bg);
   padding: 0.7em 1.2em;
@@ -240,3 +243,16 @@ tr.notes-row td {
 }
 
 #empty { color: var(--muted); text-align: center; padding: 2rem; }
+
+/* Inside the notes area */
+.notes-text { white-space: pre-wrap; }
+.notes-text + .rules { margin-top: 0.9em; padding-top: 0.7em; border-top: 1px dashed var(--border); }
+.rules {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  gap: 0.25em 1.5em;
+  white-space: nowrap;
+}
+.rules-title { grid-column: 1 / -1; font-size: 0.75em; margin-bottom: 0.2em; }
+.rule-form { color: var(--muted); }
+.rule-text { font-weight: 600; }
