@@ -77,7 +77,7 @@ main { padding: 1.25rem 1.5rem; }
 .subtabs button.active { color: var(--text); border-color: var(--accent); }
 .subtabs .count { margin-left: 0.4rem; font-size: 0.8em; opacity: 0.7; }
 
-input, select, button {
+input, select, button, textarea {
   font: inherit;
   color: var(--text);
   background: var(--panel);
@@ -122,23 +122,18 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 .main-row { grid-template-columns: minmax(0, 1fr) auto auto; }
 .main-row:not(:has(select)) { grid-template-columns: minmax(0, 1fr) auto; }
 
-textarea {
-  font: inherit;
-  color: var(--text);
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 0.4rem 0.55rem;
-  resize: vertical;
-  width: 100%;
-}
+textarea { resize: vertical; width: 100%; }
 
-.slot, .field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
-.slot-label {
-  font-size: 0.72rem;
+/* Small uppercase labels: form labels, row labels, table headers, polite tag */
+.slot-label, .row-label, th, .polite-tag {
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--muted);
+}
+.slot-label, .row-label { font-size: 0.72rem; }
+
+.slot, .field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.slot-label {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -150,10 +145,6 @@ textarea {
 .forms-row { align-items: end; }
 .plain-row { padding-top: 0.75rem; border-top: 1px dashed var(--border); }
 .row-label {
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--muted);
   align-self: center;
   min-width: 3.5rem;
 }
@@ -175,13 +166,7 @@ th, td {
   padding: 0.6em 0.8em;
   border-bottom: 1px solid var(--border);
 }
-th {
-  font-size: 0.75em;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: var(--muted);
-  font-weight: 600;
-}
+th { font-size: 0.75em; font-weight: 600; }
 tr:last-child td { border-bottom: none; }
 
 /* Column groups (Simple / te-form / Continuous) */
@@ -198,7 +183,6 @@ tr.polite .romaji { font-size: 0.95em; }
 .with-tag { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8em; }
 .polite-tag {
   font-size: 0.6em;
-  text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--accent);
   opacity: 0.8;

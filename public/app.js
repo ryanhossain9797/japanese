@@ -11,32 +11,39 @@
 // it has no polite input and its cell spans both rows.
 // Categories with polite: true get an optional second (polite) row.
 
+// The four tense/polarity columns, in build-up order. Each group that uses
+// them only supplies its own storage keys.
+const TENSES = ["Present", "Past", "Negative", "Past neg."];
+const tenseSlots = (...keys) => keys.map((key, i) => [key, TENSES[i]]);
+
+// Adding a category here is all it takes: its tab, form, table and storage
+// all come from this.
 const CATEGORIES = {
   // types: [value, label]. With subtabs: true, each type is its own sub-tab
   // (and the type comes from the sub-tab instead of a dropdown).
   nouns: {
+    label: "Nouns",
     types: [],
     columns: [{ slots: [["base", "Word"]] }],
   },
   verbs: {
+    label: "Verbs",
     types: [["ichidan", "Ichidan (る)"], ["godan", "Godan (う)"], ["irregular", "Irregular"]],
     subtabs: true,
     polite: true,
     columns: [
-      { label: "Simple", slots: [
-        ["base", "Present"], ["past", "Past"], ["negative", "Negative"], ["pastNegative", "Past neg."]] },
+      { label: "Simple", slots: tenseSlots("base", "past", "negative", "pastNegative") },
       // The building block the continuous forms are made from: tabete + iru.
       { shared: true, slots: [["teForm", "te-form"]] },
-      { label: "Continuous", slots: [
-        ["continuous", "Present"], ["pastContinuous", "Past"],
-        ["continuousNegative", "Negative"], ["pastContinuousNegative", "Past neg."]] },
+      { label: "Continuous", slots: tenseSlots(
+        "continuous", "pastContinuous", "continuousNegative", "pastContinuousNegative") },
     ],
   },
   adjectives: {
+    label: "Adjectives",
     types: [["i", "い-adjective"], ["na", "な-adjective"]],
     polite: true,
-    columns: [{ slots: [
-      ["base", "Present"], ["past", "Past"], ["negative", "Negative"], ["pastNegative", "Past neg."]] }],
+    columns: [{ slots: tenseSlots("base", "past", "negative", "pastNegative") }],
   },
 };
 
@@ -53,10 +60,17 @@ function slotsOf(columns) {
   })));
 }
 
+// Rows an entry has: plain always, polite if the category has one.
+const rowsOf = (cfg) => cfg.polite ? ["plain", "polite"] : ["plain"];
+// Shared slots (the te-form) only exist in the plain row.
+const isInRow = (row, slot) => row === "plain" || !slot.shared;
+const rowSlots = (cfg, row) => slots(cfg).filter((s) => isInRow(row, s));
+
 // ---- State ---------------------------------------------------------------
 
-let vocab = { nouns: [], verbs: [], adjectives: [] };
-let category = "nouns";
+const emptyVocab = () => Object.fromEntries(Object.keys(CATEGORIES).map((k) => [k, []]));
+let vocab = emptyVocab();
+let category = Object.keys(CATEGORIES)[0];
 let editingIndex = null;
 // "detailed" (all forms) or "basic" (word + te-form). Lives in ?view= in the URL.
 let view = readView();
@@ -70,6 +84,7 @@ const form = document.getElementById("entry-form");
 const table = document.getElementById("table");
 const wrap = table.parentElement;
 const search = document.getElementById("search");
+const tabsEl = document.getElementById("tabs");
 const subtabsEl = document.getElementById("subtabs");
 
 // Type dropdown/column only when the category has types and no sub-tabs.
@@ -80,7 +95,8 @@ const typeLabel = (cfg, value) => cfg.types.find(([v]) => v === value)?.[1] ?? v
 
 async function load() {
   const res = await fetch("/api/vocabulary");
-  vocab = await res.json();
+  // Fill in any category the file doesn't have yet (e.g. one just added).
+  vocab = { ...emptyVocab(), ...(await res.json()) };
   // An edit in progress points at a row index that may have moved.
   if (editingIndex !== null) editingIndex = null, buildForm();
   renderSubtabs();
@@ -124,6 +140,11 @@ function stackedInputs(name, label, required) {
 
 // Form input name for a slot in the plain or polite row.
 const inputName = (row, key) => row === "polite" ? `polite.${key}` : key === "base" ? "base" : `forms.${key}`;
+// The romaji and Japanese inputs of a slot in the current form.
+const slotInputs = (row, key) => ({
+  romaji: form.elements[`${inputName(row, key)}.romaji`],
+  ja: form.elements[`${inputName(row, key)}.ja`],
+});
 
 function buildForm() {
   const cfg = CATEGORIES[category];
@@ -138,10 +159,10 @@ function buildForm() {
   const cols = `${cfg.polite ? "auto " : ""}repeat(${slots(cfg).length}, minmax(0, 1fr))`;
   const slotRow = (row) => el("div", { className: `form-row forms-row ${row}-row`, style: `grid-template-columns: ${cols}` },
     cfg.polite ? el("span", { className: "row-label", textContent: row === "plain" ? "Plain" : "Polite" }) : null,
-    ...slots(cfg).map(({ key, formLabel, shared }) =>
-      row === "polite" && shared
-        ? el("span", { className: "slot-placeholder" }) // shared slot: plain only
-        : stackedInputs(inputName(row, key), row === "plain" ? formLabel : "", row === "plain" && key === "base")));
+    ...slots(cfg).map((s) =>
+      !isInRow(row, s)
+        ? el("span", { className: "slot-placeholder" }) // keeps the columns lined up
+        : stackedInputs(inputName(row, s.key), row === "plain" ? s.formLabel : "", row === "plain" && s.key === "base")));
 
   form.replaceChildren(
     el("div", { className: "form-row main-row" },
@@ -154,7 +175,7 @@ function buildForm() {
         editingIndex === null ? null
           : el("button", { type: "button", textContent: "Cancel", onclick: resetForm }))),
     slotRow("plain"),
-    cfg.polite ? slotRow("polite") : null,
+    ...rowsOf(cfg).slice(1).map(slotRow),
     el("label", { className: "field notes-field" },
       el("span", { className: "slot-label", textContent: "Notes" }),
       el("textarea", { name: "notes", rows: 2, placeholder: "Notes, example sentences…" })),
@@ -173,12 +194,12 @@ function fillForm(entry) {
   f.meaning.value = entry.meaning || "";
   f.notes.value = entry.notes || "";
   if (f.type && entry.type) f.type.value = entry.type;
-  for (const row of cfg.polite ? ["plain", "polite"] : ["plain"]) {
-    for (const { key, shared } of slots(cfg)) {
-      if (row === "polite" && shared) continue;
+  for (const row of rowsOf(cfg)) {
+    for (const { key } of rowSlots(cfg, row)) {
       const val = slotValue(entry, row, key);
-      f[`${inputName(row, key)}.romaji`].value = val?.romaji || "";
-      f[`${inputName(row, key)}.ja`].value = val?.ja || "";
+      const inputs = slotInputs(row, key);
+      inputs.romaji.value = val?.romaji || "";
+      inputs.ja.value = val?.ja || "";
     }
   }
 }
@@ -186,7 +207,10 @@ function fillForm(entry) {
 function readForm() {
   const f = form.elements;
   const v = (name) => f[name].value.trim();
-  const slot = (row, key) => ({ romaji: v(`${inputName(row, key)}.romaji`), ja: v(`${inputName(row, key)}.ja`) });
+  const slot = (row, key) => {
+    const inputs = slotInputs(row, key);
+    return { romaji: inputs.romaji.value.trim(), ja: inputs.ja.value.trim() };
+  };
   const entry = {
     romaji: v("base.romaji"),
     ja: v("base.ja"),
@@ -196,14 +220,13 @@ function readForm() {
   const cfg = CATEGORIES[category];
   if (cfg.subtabs) entry.type = subtab[category];
   else if (cfg.types.length) entry.type = f.type.value;
-  const formSlots = slots(cfg).filter((s) => s.key !== "base");
+  const formSlots = rowSlots(cfg, "plain").filter((s) => s.key !== "base");
   if (formSlots.length) {
     entry.forms = {};
     for (const { key } of formSlots) entry.forms[key] = slot("plain", key);
   }
   if (cfg.polite) {
-    const polite = Object.fromEntries(slots(cfg).filter((s) => !s.shared)
-      .map(({ key }) => [key, slot("polite", key)]));
+    const polite = Object.fromEntries(rowSlots(cfg, "polite").map(({ key }) => [key, slot("polite", key)]));
     // Polite is optional: only keep it if something was filled in.
     if (Object.values(polite).some((s) => s.romaji || s.ja)) entry.polite = polite;
   }
@@ -330,7 +353,7 @@ function render() {
         el("button", { textContent: "Delete", onclick: () => remove(i) })));
     if (!hasPolite) return [plain, notesRow].filter(Boolean);
     const polite = el("tr", { className: "polite" },
-      ...slotsOf(columns).filter((s) => !s.shared).map((s) => slotCell(entry, "polite", s)));
+      ...slotsOf(columns).filter((s) => isInRow("polite", s)).map((s) => slotCell(entry, "polite", s)));
     // Tag sits beside the polite present form, in its own space (not floated over it).
     const baseCell = polite.firstChild;
     baseCell.replaceChildren(el("div", { className: "with-tag" },
@@ -384,14 +407,18 @@ function renderSubtabs() {
 // ---- Routing: the URL hash says where you are ----------------------------
 // e.g. #vocabulary/verbs/godan — so reloading (or sharing the link) keeps the tab.
 
+// The hash for a category (and sub-tab, if it has them), without the "#".
+function routeFor(cat, sub = subtab[cat]) {
+  return `vocabulary/${cat}` + (CATEGORIES[cat].subtabs ? `/${sub}` : "");
+}
+
 function go(cat, sub) {
-  const cfg = CATEGORIES[cat];
-  location.hash = `vocabulary/${cat}` + (cfg.subtabs ? `/${sub ?? subtab[cat]}` : "");
+  location.hash = routeFor(cat, sub);
 }
 
 function applyRoute() {
   const [, cat, sub] = location.hash.slice(1).split("/");
-  const newCategory = CATEGORIES[cat] ? cat : "nouns";
+  const newCategory = CATEGORIES[cat] ? cat : Object.keys(CATEGORIES)[0];
   const cfg = CATEGORIES[newCategory];
   if (cfg.subtabs && cfg.types.some(([v]) => v === sub)) subtab[newCategory] = sub;
 
@@ -400,9 +427,9 @@ function applyRoute() {
 
   // Make the URL match what's shown (e.g. bare "/" → "#vocabulary/nouns"),
   // without adding a history entry.
-  const canonical = `#vocabulary/${category}` + (cfg.subtabs ? `/${subtab[category]}` : "");
+  const canonical = `#${routeFor(category)}`;
   if (location.hash !== canonical) history.replaceState(null, "", canonical);
-  document.querySelectorAll(".tabs button").forEach((b) =>
+  tabsEl.querySelectorAll("button").forEach((b) =>
     b.classList.toggle("active", b.dataset.cat === category));
   buildForm();
   renderSubtabs();
@@ -440,9 +467,11 @@ document.querySelectorAll("#view-toggle button").forEach((b) => {
 
 search.oninput = render;
 document.getElementById("refresh").onclick = load;
-document.querySelectorAll(".tabs button").forEach((btn) => {
-  btn.onclick = () => go(btn.dataset.cat);
-});
+tabsEl.replaceChildren(...Object.entries(CATEGORIES).map(([cat, cfg]) => {
+  const b = el("button", { textContent: cfg.label, onclick: () => go(cat) });
+  b.dataset.cat = cat;
+  return b;
+}));
 
 applyRoute();
 applyView();

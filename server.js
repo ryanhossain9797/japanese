@@ -8,7 +8,6 @@ const PORT = process.env.PORT || 3000;
 const ROOT = import.meta.dirname;
 const PUBLIC = join(ROOT, "public");
 const VOCAB = join(ROOT, "data", "vocabulary.json");
-const CATEGORIES = ["nouns", "verbs", "adjectives"];
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -28,11 +27,14 @@ async function readBody(req) {
   return Buffer.concat(chunks).toString("utf8");
 }
 
+// { <category>: [entries...] }. Which categories exist is up to the page
+// (CATEGORIES in public/app.js), so only the shape is checked here.
 function isValidVocab(data) {
   return (
-    data &&
+    data !== null &&
     typeof data === "object" &&
-    CATEGORIES.every((c) => Array.isArray(data[c]))
+    !Array.isArray(data) &&
+    Object.values(data).every(Array.isArray)
   );
 }
 

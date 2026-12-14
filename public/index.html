@@ -17,11 +17,8 @@
 
   <main id="vocabulary">
     <div class="toolbar">
-      <div class="tabs" role="tablist">
-        <button data-cat="nouns" class="active">Nouns</button>
-        <button data-cat="verbs">Verbs</button>
-        <button data-cat="adjectives">Adjectives</button>
-      </div>
+      <!-- One button per category, filled in by app.js from CATEGORIES -->
+      <div id="tabs" class="tabs" role="tablist"></div>
       <div class="toolbar-right">
         <div id="view-toggle" class="segmented" role="group" aria-label="View">
           <button type="button" data-view="basic">Basic</button>
