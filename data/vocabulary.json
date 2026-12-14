@@ -35,6 +35,10 @@
         "pastContinuousNegative": {
           "romaji": "Aruiteinakatta",
           "ja": "歩いていなかった"
+        },
+        "teForm": {
+          "romaji": "Aruite",
+          "ja": "歩いて"
         }
       },
       "polite": {
@@ -106,6 +110,10 @@
         "pastContinuousNegative": {
           "romaji": "Tabeteinakatta",
           "ja": "食べていなかった"
+        },
+        "teForm": {
+          "romaji": "Tabete",
+          "ja": "食べて"
         }
       },
       "polite": {
