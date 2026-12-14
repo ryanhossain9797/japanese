@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Japanese Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>日本語 <span>notes</span></h1>
+    <!-- Top-level sections. Add Grammar etc. here later. -->
+    <nav id="sections">
+      <a href="#vocabulary" class="active">Vocabulary</a>
+    </nav>
+  </header>
+
+  <main id="vocabulary">
+    <div class="toolbar">
+      <div class="tabs" role="tablist">
+        <button data-cat="nouns" class="active">Nouns</button>
+        <button data-cat="verbs">Verbs</button>
+        <button data-cat="adjectives">Adjectives</button>
+      </div>
+      <input id="search" type="search" placeholder="Search word, reading or meaning…">
+    </div>
+
+    <form id="entry-form" autocomplete="off">
+      <input name="word" placeholder="Word (e.g. 食べる)" required lang="ja">
+      <input name="reading" placeholder="Reading (たべる)" lang="ja">
+      <input name="meaning" placeholder="Meaning (to eat)" required>
+      <select name="type"></select>
+      <input name="notes" placeholder="Notes / example">
+      <button type="submit">Add</button>
+      <button type="button" id="cancel-edit" hidden>Cancel</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr><th>Word</th><th>Reading</th><th>Meaning</th><th class="type-col">Type</th><th>Notes</th><th></th></tr>
+      </thead>
+      <tbody id="entries"></tbody>
+    </table>
+    <p id="empty" hidden>No words yet. Add one above.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
