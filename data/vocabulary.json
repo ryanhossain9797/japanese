@@ -6,6 +6,181 @@
       "ja": "食堂",
       "meaning": "dining hall",
       "notes": "also used for: cafeteria, canteen\n\ngakkou no shokudou de hirugohan o taberu\n学校の食堂で昼ご飯を食べる\n(eat lunch in the school dining hall)"
+    },
+    {
+      "id": "8b440ea6",
+      "romaji": "kaidan",
+      "ja": "階段",
+      "meaning": "stairs",
+      "notes": ""
+    },
+    {
+      "id": "8130b5ca",
+      "romaji": "saikin",
+      "ja": "最近",
+      "meaning": "recently, lately",
+      "notes": "temporal noun: works on its own as \"recently\", no particle needed"
+    },
+    {
+      "id": "d1031a6e",
+      "romaji": "yasai",
+      "ja": "野菜",
+      "meaning": "vegetables",
+      "notes": ""
+    },
+    {
+      "id": "603cb6a2",
+      "romaji": "nedan",
+      "ja": "値段",
+      "meaning": "price",
+      "notes": ""
+    },
+    {
+      "id": "66c19135",
+      "romaji": "tesuto",
+      "ja": "テスト",
+      "meaning": "test",
+      "notes": ""
+    },
+    {
+      "id": "ccb1ac46",
+      "romaji": "tensuu",
+      "ja": "点数",
+      "meaning": "score, points",
+      "notes": ""
+    },
+    {
+      "id": "57e3d0a8",
+      "romaji": "ame",
+      "ja": "雨",
+      "meaning": "rain",
+      "notes": ""
+    },
+    {
+      "id": "ae235b71",
+      "romaji": "shigoto",
+      "ja": "仕事",
+      "meaning": "work, job",
+      "notes": ""
+    },
+    {
+      "id": "edc4681b",
+      "romaji": "nomi",
+      "ja": "飲み",
+      "meaning": "drinking (going out for drinks)",
+      "notes": "noun from the verb nomu (飲む)\nnomi ni iku. -> go out drinking"
+    },
+    {
+      "id": "cc151f89",
+      "romaji": "shitsumon",
+      "ja": "質問",
+      "meaning": "question",
+      "notes": ""
+    },
+    {
+      "id": "6c4dcff7",
+      "romaji": "hito",
+      "ja": "人",
+      "meaning": "person, people",
+      "notes": ""
+    },
+    {
+      "id": "e447c837",
+      "romaji": "te",
+      "ja": "手",
+      "meaning": "hand",
+      "notes": ""
+    },
+    {
+      "id": "36a4ce75",
+      "romaji": "terebi",
+      "ja": "テレビ",
+      "meaning": "tv, television",
+      "notes": ""
+    },
+    {
+      "id": "05388c35",
+      "romaji": "onryou",
+      "ja": "音量",
+      "meaning": "volume (sound)",
+      "notes": ""
+    },
+    {
+      "id": "d381c19c",
+      "romaji": "tomodachi",
+      "ja": "友達",
+      "meaning": "friend",
+      "notes": ""
+    },
+    {
+      "id": "8728be33",
+      "romaji": "tanjoubi purezento",
+      "ja": "誕生日プレゼント",
+      "meaning": "birthday present",
+      "notes": "誕生日 (tanjoubi, birthday) + プレゼント (purezento, present)"
+    },
+    {
+      "id": "982b53aa",
+      "romaji": "nimotsu",
+      "ja": "荷物",
+      "meaning": "luggage, bags",
+      "notes": ""
+    },
+    {
+      "id": "fd763c6b",
+      "romaji": "konban",
+      "ja": "今晩",
+      "meaning": "tonight",
+      "notes": "temporal noun: works on its own as \"tonight\", no particle needed"
+    },
+    {
+      "id": "7ebbb583",
+      "romaji": "tenpura",
+      "ja": "天ぷら",
+      "meaning": "tempura",
+      "notes": ""
+    },
+    {
+      "id": "eceb1b31",
+      "romaji": "koe",
+      "ja": "声",
+      "meaning": "voice",
+      "notes": ""
+    },
+    {
+      "id": "f949c804",
+      "romaji": "inu",
+      "ja": "犬",
+      "meaning": "dog",
+      "notes": ""
+    },
+    {
+      "id": "6ce41d86",
+      "romaji": "esa",
+      "ja": "エサ",
+      "meaning": "animal feed, pet food",
+      "notes": "also written 餌"
+    },
+    {
+      "id": "0d75e8f2",
+      "romaji": "hana",
+      "ja": "花",
+      "meaning": "flower",
+      "notes": ""
+    },
+    {
+      "id": "cb19f0b1",
+      "romaji": "sakana",
+      "ja": "魚",
+      "meaning": "fish",
+      "notes": ""
+    },
+    {
+      "id": "ecce2d07",
+      "romaji": "poteto",
+      "ja": "ポテト",
+      "meaning": "fries, chips",
+      "notes": "usually means french fries or potato chips\nthe vegetable itself is jagaimo (じゃがいも)"
     }
   ],
   "verbs": [
