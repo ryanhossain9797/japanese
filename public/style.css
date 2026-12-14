@@ -151,7 +151,28 @@ textarea { resize: vertical; width: 100%; }
 
 /* ---- Table ---- */
 
-.table-wrap { width: 100%; overflow: hidden; }
+.table-wrap { width: 100%; overflow: hidden; position: relative; }
+
+/* Reordering */
+.handle {
+  width: 1%;
+  padding-left: 0.5em;
+  padding-right: 0;
+  color: var(--muted);
+  cursor: grab;
+  user-select: none;
+  vertical-align: middle;
+}
+td.handle:hover { color: var(--accent); }
+tbody.dragging { opacity: 0.4; }
+.drop-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  pointer-events: none;
+}
 
 table {
   width: 100%;
@@ -167,7 +188,7 @@ th, td {
   border-bottom: 1px solid var(--border);
 }
 th { font-size: 0.75em; font-weight: 600; }
-tr:last-child td { border-bottom: none; }
+tbody:last-of-type > tr:last-child > td { border-bottom: none; }
 
 /* Column groups (Simple / te-form / Continuous) */
 th.group { text-align: center; color: var(--text); border-bottom: 1px solid var(--border); }

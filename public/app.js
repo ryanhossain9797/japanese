@@ -71,10 +71,11 @@ const rowSlots = (cfg, row) => slots(cfg).filter((s) => isInRow(row, s));
 const emptyVocab = () => Object.fromEntries(Object.keys(CATEGORIES).map((k) => [k, []]));
 let vocab = emptyVocab();
 let category = Object.keys(CATEGORIES)[0];
-let editingIndex = null;
+// id of the word being edited in the form, or null when adding.
+let editingId = null;
 // "detailed" (all forms) or "basic" (word + te-form). Lives in ?view= in the URL.
 let view = readView();
-// Entries whose notes area is open (kept across re-renders).
+// ids of words whose notes area is open (kept across re-renders and reloads).
 const expanded = new Set();
 // Selected sub-tab per category that has them, e.g. { verbs: "ichidan" }.
 const subtab = Object.fromEntries(Object.entries(CATEGORIES)
@@ -93,23 +94,51 @@ const typeLabel = (cfg, value) => cfg.types.find(([v]) => v === value)?.[1] ?? v
 
 // ---- Persistence ---------------------------------------------------------
 
+// Words are saved one at a time (see server.js). Each change sends the word
+// as this page last saw it (`base`), so the server can refuse it if the word
+// was changed somewhere else in the meantime, instead of overwriting.
+
+async function api(method, path = "", body) {
+  const res = await fetch(`/api/vocabulary${path}`, {
+    method,
+    headers: { "Content-Type": "application/json" },
+    body: body && JSON.stringify(body),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw Object.assign(new Error(data.error || res.statusText), { status: res.status });
+  return data;
+}
+
+const findWord = (id) => vocab[category].find((e) => e.id === id);
+
+// Fetch the latest words. The form is left alone, so nothing typed is lost.
 async function load() {
-  const res = await fetch("/api/vocabulary");
   // Fill in any category the file doesn't have yet (e.g. one just added).
-  vocab = { ...emptyVocab(), ...(await res.json()) };
-  // An edit in progress points at a row index that may have moved.
-  if (editingIndex !== null) editingIndex = null, buildForm();
+  vocab = { ...emptyVocab(), ...(await api("GET")) };
+  // The word being edited was deleted elsewhere: keep the typed values, as a new word.
+  if (editingId !== null && !findWord(editingId)) {
+    editingId = null;
+    rebuildFormKeepingValues();
+  }
   renderSubtabs();
   render();
 }
 
-async function save() {
-  const res = await fetch("/api/vocabulary", {
-    method: "PUT",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(vocab),
-  });
-  if (!res.ok) alert("Saving failed — is the server running?");
+// Explain a failed save, then load the latest words.
+async function saveFailed(err, what) {
+  if (err.status === 409 && what === "moved") {
+    alert("The word you dropped it next to was changed or deleted somewhere else, so it wasn't moved. The latest version is now shown.");
+  } else if (err.status === 409) {
+    alert(`This word was changed somewhere else since you loaded the page, so it wasn't ${what}.\n\n` +
+      "The latest version is now shown." +
+      (what === "saved" ? " What you typed is still in the form: save again to use it." : ""));
+  } else if (err.status === 404) {
+    alert(`This word was already deleted somewhere else, so it wasn't ${what}.`);
+  } else {
+    alert(`Couldn't save (${err.message}). Is the server running?`);
+    return;
+  }
+  await load();
 }
 
 // ---- Helpers -------------------------------------------------------------
@@ -171,8 +200,8 @@ function buildForm() {
         el("input", { name: "meaning", placeholder: "English meaning", required: true })),
       typeSelect,
       el("div", { className: "buttons" },
-        el("button", { type: "submit", className: "primary", textContent: editingIndex === null ? "Add" : "Save" }),
-        editingIndex === null ? null
+        el("button", { type: "submit", className: "primary", textContent: editingId === null ? "Add" : "Save" }),
+        editingId === null ? null
           : el("button", { type: "button", textContent: "Cancel", onclick: resetForm }))),
     slotRow("plain"),
     ...rowsOf(cfg).slice(1).map(slotRow),
@@ -206,10 +235,12 @@ function fillForm(entry) {
 
 function readForm() {
   const f = form.elements;
-  const v = (name) => f[name].value.trim();
+  // Everything is stored lowercase (no effect on kana/kanji).
+  const clean = (input) => input.value.trim().toLowerCase();
+  const v = (name) => clean(f[name]);
   const slot = (row, key) => {
     const inputs = slotInputs(row, key);
-    return { romaji: inputs.romaji.value.trim(), ja: inputs.ja.value.trim() };
+    return { romaji: clean(inputs.romaji), ja: clean(inputs.ja) };
   };
   const entry = {
     romaji: v("base.romaji"),
@@ -234,14 +265,21 @@ function readForm() {
 }
 
 function resetForm() {
-  editingIndex = null;
+  editingId = null;
   buildForm();
 }
 
-function startEdit(i) {
-  editingIndex = i;
+// Rebuild the form (e.g. Save → Add) without losing what's typed in it.
+function rebuildFormKeepingValues() {
+  const values = [...form.elements].filter((e) => e.name).map((e) => [e.name, e.value]);
   buildForm();
-  fillForm(vocab[category][i]);
+  for (const [name, value] of values) if (form.elements[name]) form.elements[name].value = value;
+}
+
+function startEdit(id) {
+  editingId = id;
+  buildForm();
+  fillForm(findWord(id));
   form.elements["base.romaji"].focus();
   form.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
@@ -249,17 +287,21 @@ function startEdit(i) {
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
   const entry = readForm();
-  if (editingIndex === null) vocab[category].push(entry);
-  else {
-    const old = vocab[category][editingIndex];
-    if (expanded.delete(old)) expanded.add(entry);
-    vocab[category][editingIndex] = entry;
+  try {
+    if (editingId === null) {
+      vocab[category].push(await api("POST", `/${category}`, { entry }));
+    } else {
+      const base = findWord(editingId);
+      const saved = await api("PUT", `/${category}/${editingId}`, { base, entry });
+      vocab[category][vocab[category].indexOf(base)] = saved;
+    }
+  } catch (err) {
+    return saveFailed(err, "saved");
   }
   resetForm();
   renderSubtabs();
   render();
   form.elements["base.romaji"].focus();
-  await save();
 });
 
 // ---- Table ---------------------------------------------------------------
@@ -293,6 +335,7 @@ function render() {
   const hasGroups = columns.some((g) => g.label);
   const span2 = hasGroups ? 2 : 1;
   const top = el("tr", {},
+    el("th", { rowSpan: span2, className: "handle" }),
     el("th", { rowSpan: span2, textContent: "Meaning" }),
     showType ? el("th", { rowSpan: span2, textContent: "Type" }) : null,
     ...columns.flatMap((g, gi) => {
@@ -311,7 +354,7 @@ function render() {
 
   const q = search.value.trim().toLowerCase();
   const rows = vocab[category]
-    .map((entry, i) => ({ entry, i }))
+    .map((entry) => ({ entry }))
     .filter(({ entry }) => !cfg.subtabs || entry.type === subtab[category])
     .filter(({ entry }) => matches(entry, q));
 
@@ -321,14 +364,16 @@ function render() {
     return el("td", { className, ...(rowSpan > 1 && { rowSpan }) }, stacked(val?.romaji, val?.ja));
   };
 
-  // Each entry is a plain row plus, if it has polite forms, a polite row.
-  // Meaning, type and actions span both rows. Notes open in a full-width row below.
-  const columnCount = 1 + (showType ? 1 : 0) + slotsOf(columns).length + 1;
-  table.tBodies[0].replaceChildren(...rows.flatMap(({ entry, i }) => {
+  // Each word is its own <tbody> (so it can be dragged as one): a plain row,
+  // a polite row if it has polite forms, and a notes row. Handle, meaning,
+  // type and actions span the plain and polite rows.
+  const columnCount = 2 + (showType ? 1 : 0) + slotsOf(columns).length + 1;
+  for (const body of [...table.tBodies]) body.remove();
+  table.append(...rows.map(({ entry }) => {
     const hasPolite = cfg.polite && entry.polite && view === "detailed";
     const span = hasPolite ? 2 : 1;
 
-    const isOpen = () => expanded.has(entry);
+    const isOpen = () => expanded.has(entry.id);
     const notesRow = entry.notes
       ? el("tr", { className: "notes-row", hidden: !isOpen() },
           el("td", { colSpan: columnCount, textContent: entry.notes }))
@@ -337,42 +382,53 @@ function render() {
       className: "notes-toggle",
       textContent: isOpen() ? "Notes ▾" : "Notes ▸",
       onclick: () => {
-        if (isOpen()) expanded.delete(entry); else expanded.add(entry);
+        if (isOpen()) expanded.delete(entry.id); else expanded.add(entry.id);
         notesRow.hidden = !isOpen();
         notesButton.textContent = isOpen() ? "Notes ▾" : "Notes ▸";
         fitTable();
       },
     });
     const plain = el("tr", { className: hasPolite ? "plain has-polite" : "plain" },
+      el("td", { rowSpan: span, className: "handle", draggable: true, title: "Drag to reorder", textContent: "⠿" }),
       el("td", { rowSpan: span, className: "meaning", textContent: entry.meaning }),
       showType ? el("td", { rowSpan: span, className: "muted", textContent: typeLabel(cfg, entry.type) }) : null,
       ...slotsOf(columns).map((s) => slotCell(entry, "plain", s, s.shared ? span : 1)),
       el("td", { rowSpan: span, className: "actions" },
         entry.notes ? notesButton : null,
-        el("button", { textContent: "Edit", onclick: () => startEdit(i) }),
-        el("button", { textContent: "Delete", onclick: () => remove(i) })));
-    if (!hasPolite) return [plain, notesRow].filter(Boolean);
+        el("button", { textContent: "Edit", onclick: () => startEdit(entry.id) }),
+        el("button", { textContent: "Delete", onclick: () => remove(entry.id) })));
+    const wordBody = (...trs) => {
+      const body = el("tbody", { className: "word" }, ...trs.filter(Boolean));
+      body.dataset.id = entry.id;
+      return body;
+    };
+    if (!hasPolite) return wordBody(plain, notesRow);
     const polite = el("tr", { className: "polite" },
       ...slotsOf(columns).filter((s) => isInRow("polite", s)).map((s) => slotCell(entry, "polite", s)));
     // Tag sits beside the polite present form, in its own space (not floated over it).
     const baseCell = polite.firstChild;
     baseCell.replaceChildren(el("div", { className: "with-tag" },
       ...baseCell.childNodes, el("span", { className: "polite-tag", textContent: "polite" })));
-    return [plain, polite, notesRow].filter(Boolean);
+    return wordBody(plain, polite, notesRow);
   }));
 
   document.getElementById("empty").hidden = rows.length > 0;
   fitTable();
 }
 
-async function remove(i) {
-  const entry = vocab[category][i];
-  if (!confirm(`Delete ${entry.romaji || entry.ja}?`)) return;
-  vocab[category].splice(i, 1);
-  if (editingIndex !== null) resetForm();
+async function remove(id) {
+  const base = findWord(id);
+  if (!confirm(`Delete ${base.romaji || base.ja}?`)) return;
+  try {
+    await api("DELETE", `/${category}/${id}`, { base });
+  } catch (err) {
+    return saveFailed(err, "deleted");
+  }
+  vocab[category].splice(vocab[category].indexOf(base), 1);
+  expanded.delete(id);
+  if (editingId === id) resetForm();
   renderSubtabs();
   render();
-  await save();
 }
 
 // Text never wraps; if the table is wider than the screen, shrink its font
@@ -388,6 +444,61 @@ function fitTable() {
   }
 }
 new ResizeObserver(fitTable).observe(wrap);
+
+// ---- Reordering: drag a word by its ⠿ handle ------------------------------
+
+const dropLine = el("div", { className: "drop-line", hidden: true });
+wrap.append(dropLine);
+let drag = null; // { id, target: <id>, where: "before" | "after" }
+
+function endDrag() {
+  table.querySelector("tbody.dragging")?.classList.remove("dragging");
+  dropLine.hidden = true;
+  drag = null;
+}
+
+table.addEventListener("dragstart", (e) => {
+  const body = e.target.closest?.(".handle")?.closest("tbody.word");
+  if (!body) return;
+  drag = { id: body.dataset.id };
+  e.dataTransfer.effectAllowed = "move";
+  e.dataTransfer.setData("text/plain", drag.id);
+  e.dataTransfer.setDragImage(body, 0, 0); // drag the whole word, not just the handle
+  body.classList.add("dragging");
+});
+
+table.addEventListener("dragover", (e) => {
+  if (!drag) return;
+  const body = e.target.closest("tbody.word");
+  if (!body || body.dataset.id === drag.id) return void (dropLine.hidden = true);
+  e.preventDefault();
+  const box = body.getBoundingClientRect();
+  drag.where = e.clientY < box.top + box.height / 2 ? "before" : "after";
+  drag.target = body.dataset.id;
+  // Show a line at the top or bottom edge of the word it'll land next to.
+  const y = (drag.where === "before" ? box.top : box.bottom) - wrap.getBoundingClientRect().top;
+  dropLine.style.top = `${y - 1}px`;
+  dropLine.hidden = false;
+});
+
+table.addEventListener("drop", (e) => {
+  if (!drag?.target || dropLine.hidden) return endDrag();
+  e.preventDefault();
+  const { id, where, target } = drag;
+  endDrag();
+  move(id, where, target);
+});
+
+table.addEventListener("dragend", endDrag);
+
+async function move(id, where, target) {
+  try {
+    vocab[category] = await api("POST", `/${category}/${id}/move`, { [where]: target });
+  } catch (err) {
+    return saveFailed(err, "moved");
+  }
+  render();
+}
 
 // ---- Wiring --------------------------------------------------------------
 
@@ -423,7 +534,7 @@ function applyRoute() {
   if (cfg.subtabs && cfg.types.some(([v]) => v === sub)) subtab[newCategory] = sub;
 
   category = newCategory;
-  editingIndex = null;
+  editingId = null;
 
   // Make the URL match what's shown (e.g. bare "/" → "#vocabulary/nouns"),
   // without adding a history entry.
@@ -467,6 +578,9 @@ document.querySelectorAll("#view-toggle button").forEach((b) => {
 
 search.oninput = render;
 document.getElementById("refresh").onclick = load;
+// Coming back to this tab or window: pick up changes made elsewhere.
+window.addEventListener("focus", load);
+document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());
 tabsEl.replaceChildren(...Object.entries(CATEGORIES).map(([cat, cfg]) => {
   const b = el("button", { textContent: cfg.label, onclick: () => go(cat) });
   b.dataset.cat = cat;
