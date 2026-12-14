@@ -22,25 +22,24 @@
         <button data-cat="verbs">Verbs</button>
         <button data-cat="adjectives">Adjectives</button>
       </div>
-      <input id="search" type="search" placeholder="Search word, reading or meaning…">
+      <div class="toolbar-right">
+        <input id="search" type="search" placeholder="Search…">
+        <button id="refresh" type="button" title="Reload saved words">↻</button>
+      </div>
     </div>
 
-    <form id="entry-form" autocomplete="off">
-      <input name="word" placeholder="Word (e.g. 食べる)" required lang="ja">
-      <input name="reading" placeholder="Reading (たべる)" lang="ja">
-      <input name="meaning" placeholder="Meaning (to eat)" required>
-      <select name="type"></select>
-      <input name="notes" placeholder="Notes / example">
-      <button type="submit">Add</button>
-      <button type="button" id="cancel-edit" hidden>Cancel</button>
-    </form>
+    <!-- Sub-tabs (e.g. verb groups), filled in by app.js -->
+    <div id="subtabs" class="subtabs" hidden></div>
 
-    <table>
-      <thead>
-        <tr><th>Word</th><th>Reading</th><th>Meaning</th><th class="type-col">Type</th><th>Notes</th><th></th></tr>
-      </thead>
-      <tbody id="entries"></tbody>
-    </table>
+    <!-- Filled in by app.js to match the current category's slots -->
+    <form id="entry-form" autocomplete="off"></form>
+
+    <div class="table-wrap">
+      <table id="table">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
     <p id="empty" hidden>No words yet. Add one above.</p>
   </main>
 

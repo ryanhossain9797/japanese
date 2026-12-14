@@ -31,7 +31,7 @@ header {
   display: flex;
   align-items: baseline;
   gap: 2rem;
-  padding: 1rem 2rem;
+  padding: 1rem 1.5rem;
   border-bottom: 1px solid var(--border);
 }
 
@@ -45,14 +45,14 @@ nav a {
 }
 nav a.active { color: var(--accent); font-weight: 600; }
 
-main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 2rem; }
+/* Full width */
+main { padding: 1.25rem 1.5rem; }
 
 .toolbar {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
   margin-bottom: 1rem;
-  flex-wrap: wrap;
 }
 
 .tabs button {
@@ -66,59 +66,153 @@ main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 2rem; }
 }
 .tabs button.active { color: var(--text); border-bottom-color: var(--accent); }
 
+.subtabs { display: flex; gap: 0.4rem; margin: -0.25rem 0 1rem; }
+.subtabs[hidden] { display: none; }
+.subtabs button {
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.subtabs button.active { color: var(--text); border-color: var(--accent); }
+.subtabs .count { margin-left: 0.4rem; font-size: 0.8em; opacity: 0.7; }
+
 input, select, button {
   font: inherit;
   color: var(--text);
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 6px;
-  padding: 0.45rem 0.6rem;
+  padding: 0.4rem 0.55rem;
+  min-width: 0;
 }
+button { cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-#search { min-width: 280px; }
+.toolbar-right { display: flex; gap: 0.4rem; }
+#search { width: min(320px, 40vw); }
+#refresh { color: var(--muted); padding: 0.4rem 0.7rem; }
+#refresh:hover { color: var(--accent); }
+
+/* ---- Form ---- */
 
 #entry-form {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  margin-bottom: 1.5rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem;
+  margin-bottom: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
 }
-#entry-form input { flex: 1 1 140px; }
-#entry-form button[type=submit] {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
-  cursor: pointer;
+
+.form-row { display: grid; gap: 0.6rem; }
+.main-row { grid-template-columns: minmax(0, 1fr) auto auto; }
+.main-row:not(:has(select)) { grid-template-columns: minmax(0, 1fr) auto; }
+
+textarea {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.4rem 0.55rem;
+  resize: vertical;
+  width: 100%;
 }
+
+.slot, .field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.slot-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ja-input { font-size: 0.85rem; padding: 0.3rem 0.55rem; }
+
+.buttons { display: flex; gap: 0.4rem; align-items: end; }
+
+.forms-row { align-items: end; }
+.plain-row { padding-top: 0.75rem; border-top: 1px dashed var(--border); }
+.row-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  align-self: center;
+  min-width: 3.5rem;
+}
+
+/* ---- Table ---- */
+
+.table-wrap { width: 100%; overflow: hidden; }
 
 table {
   width: 100%;
   border-collapse: collapse;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 8px;
-  overflow: hidden;
+  white-space: nowrap; /* never wrap; fitTable() shrinks the font instead */
 }
 th, td {
   text-align: left;
-  padding: 0.6rem 0.8rem;
+  vertical-align: top;
+  padding: 0.6em 0.8em;
   border-bottom: 1px solid var(--border);
 }
-th { font-size: 0.8rem; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+th {
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  font-weight: 600;
+}
 tr:last-child td { border-bottom: none; }
 
-td.word { font-size: 1.3rem; }
+/* Polite row sits under its plain row as one group */
+tr.has-polite > td:not([rowspan]) { border-bottom: 1px dashed var(--border); }
+tr.polite td { background: color-mix(in srgb, var(--accent) 4%, transparent); }
+tr.polite .romaji { font-size: 0.95em; }
+.with-tag { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8em; }
+.polite-tag {
+  font-size: 0.6em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  opacity: 0.8;
+}
 
-.no-type .type-col { display: none; }
+.stack .romaji { font-size: 1em; }
+.stack .ja { font-size: 0.78em; color: var(--muted); margin-top: 0.15em; }
+td.base .romaji { font-size: 1.15em; font-weight: 600; }
+td.base .ja { font-size: 0.85em; }
 
-.actions { white-space: nowrap; text-align: right; }
+.blank, .muted { color: var(--muted); }
+.blank { opacity: 0.5; }
+
+.actions { text-align: right; }
 .actions button {
   border: none;
   background: none;
   color: var(--muted);
-  cursor: pointer;
-  padding: 0.2rem 0.4rem;
+  padding: 0.2em 0.4em;
+  font-size: 0.85em;
 }
 .actions button:hover { color: var(--accent); }
+.actions .notes-toggle { color: var(--accent); }
+
+/* Expandable notes under a word. Wraps (unlike the rest of the table) and
+   keeps line breaks typed in the notes box. */
+tr.notes-row td {
+  white-space: pre-wrap;
+  color: var(--text);
+  background: var(--bg);
+  padding: 0.7em 1.2em;
+  border-left: 3px solid var(--accent);
+  font-size: 0.95em;
+}
 
 #empty { color: var(--muted); text-align: center; padding: 2rem; }
