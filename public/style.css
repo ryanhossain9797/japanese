@@ -172,6 +172,13 @@ th {
 }
 tr:last-child td { border-bottom: none; }
 
+/* Column groups (Simple / te-form / Continuous) */
+th.group { text-align: center; color: var(--text); border-bottom: 1px solid var(--border); }
+th.group-start, td.group-start { border-left: 1px solid var(--border); }
+th.shared, td.shared { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+td.shared { vertical-align: middle; }
+td.meaning { font-weight: 500; }
+
 /* Polite row sits under its plain row as one group */
 tr.has-polite > td:not([rowspan]) { border-bottom: 1px dashed var(--border); }
 tr.polite td { background: color-mix(in srgb, var(--accent) 4%, transparent); }

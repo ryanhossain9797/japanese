@@ -3,43 +3,54 @@
 //   { romaji, ja, meaning, type?, notes,
 //     forms?:  { <slot>: { romaji, ja } },
 //     polite?: { base: { romaji, ja }, <slot>: { romaji, ja } } }   // optional
-// `romaji`/`ja` on the entry itself is the base (dictionary / present) form.
+// `romaji`/`ja` on the entry itself is the "base" slot (dictionary / present).
+//
+// `columns` lays out the conjugation slots left to right, in groups. A group
+// with a label gets a header above its columns (e.g. Simple / Continuous).
+// A `shared` group has one value for plain and polite (e.g. the te-form), so
+// it has no polite input and its cell spans both rows.
 // Categories with polite: true get an optional second (polite) row.
 
 const CATEGORIES = {
   // types: [value, label]. With subtabs: true, each type is its own sub-tab
   // (and the type comes from the sub-tab instead of a dropdown).
   nouns: {
-    baseLabel: "Word",
     types: [],
-    forms: [],
+    columns: [{ slots: [["base", "Word"]] }],
   },
   verbs: {
-    baseLabel: "Present",
     types: [["ichidan", "Ichidan (る)"], ["godan", "Godan (う)"], ["irregular", "Irregular"]],
     subtabs: true,
     polite: true,
-    forms: [
-      ["negative", "Negative"],
-      ["past", "Past"],
-      ["pastNegative", "Past negative"],
-      ["continuous", "Continuous"],
-      ["continuousNegative", "Continuous negative"],
-      ["pastContinuous", "Past continuous"],
-      ["pastContinuousNegative", "Past continuous negative"],
+    columns: [
+      { label: "Simple", slots: [
+        ["base", "Present"], ["past", "Past"], ["negative", "Negative"], ["pastNegative", "Past neg."]] },
+      // The building block the continuous forms are made from: tabete + iru.
+      { shared: true, slots: [["teForm", "te-form"]] },
+      { label: "Continuous", slots: [
+        ["continuous", "Present"], ["pastContinuous", "Past"],
+        ["continuousNegative", "Negative"], ["pastContinuousNegative", "Past neg."]] },
     ],
   },
   adjectives: {
-    baseLabel: "Present",
     types: [["i", "い-adjective"], ["na", "な-adjective"]],
     polite: true,
-    forms: [
-      ["negative", "Negative"],
-      ["past", "Past"],
-      ["pastNegative", "Past negative"],
-    ],
+    columns: [{ slots: [
+      ["base", "Present"], ["past", "Past"], ["negative", "Negative"], ["pastNegative", "Past neg."]] }],
   },
 };
+
+// Flat list of a category's slots, left to right:
+//   { key, label, formLabel, shared, groupStart }
+function slots(cfg) {
+  return cfg.columns.flatMap((group, g) => group.slots.map(([key, label], j) => ({
+    key,
+    label,
+    formLabel: group.label ? `${group.label} ${label.toLowerCase()}` : label,
+    shared: !!group.shared,
+    groupStart: g > 0 && j === 0,
+  })));
+}
 
 // ---- State ---------------------------------------------------------------
 
@@ -108,8 +119,6 @@ function stackedInputs(name, label, required) {
 
 // ---- Form ----------------------------------------------------------------
 
-// Every conjugation slot of a category: the base (present) plus its forms.
-const slots = (cfg) => [["base", cfg.baseLabel], ...cfg.forms];
 // Form input name for a slot in the plain or polite row.
 const inputName = (row, key) => row === "polite" ? `polite.${key}` : key === "base" ? "base" : `forms.${key}`;
 
@@ -126,8 +135,10 @@ function buildForm() {
   const cols = `${cfg.polite ? "auto " : ""}repeat(${slots(cfg).length}, minmax(0, 1fr))`;
   const slotRow = (row) => el("div", { className: `form-row forms-row ${row}-row`, style: `grid-template-columns: ${cols}` },
     cfg.polite ? el("span", { className: "row-label", textContent: row === "plain" ? "Plain" : "Polite" }) : null,
-    ...slots(cfg).map(([key, label]) =>
-      stackedInputs(inputName(row, key), row === "plain" ? label : "", row === "plain" && key === "base")));
+    ...slots(cfg).map(({ key, formLabel, shared }) =>
+      row === "polite" && shared
+        ? el("span", { className: "slot-placeholder" }) // shared slot: plain only
+        : stackedInputs(inputName(row, key), row === "plain" ? formLabel : "", row === "plain" && key === "base")));
 
   form.replaceChildren(
     el("div", { className: "form-row main-row" },
@@ -160,7 +171,8 @@ function fillForm(entry) {
   f.notes.value = entry.notes || "";
   if (f.type && entry.type) f.type.value = entry.type;
   for (const row of cfg.polite ? ["plain", "polite"] : ["plain"]) {
-    for (const [key] of slots(cfg)) {
+    for (const { key, shared } of slots(cfg)) {
+      if (row === "polite" && shared) continue;
       const val = slotValue(entry, row, key);
       f[`${inputName(row, key)}.romaji`].value = val?.romaji || "";
       f[`${inputName(row, key)}.ja`].value = val?.ja || "";
@@ -181,12 +193,14 @@ function readForm() {
   const cfg = CATEGORIES[category];
   if (cfg.subtabs) entry.type = subtab[category];
   else if (cfg.types.length) entry.type = f.type.value;
-  if (cfg.forms.length) {
+  const formSlots = slots(cfg).filter((s) => s.key !== "base");
+  if (formSlots.length) {
     entry.forms = {};
-    for (const [key] of cfg.forms) entry.forms[key] = slot("plain", key);
+    for (const { key } of formSlots) entry.forms[key] = slot("plain", key);
   }
   if (cfg.polite) {
-    const polite = Object.fromEntries(slots(cfg).map(([key]) => [key, slot("polite", key)]));
+    const polite = Object.fromEntries(slots(cfg).filter((s) => !s.shared)
+      .map(({ key }) => [key, slot("polite", key)]));
     // Polite is optional: only keep it if something was filled in.
     if (Object.values(polite).some((s) => s.romaji || s.ja)) entry.polite = polite;
   }
@@ -235,12 +249,26 @@ function matches(entry, q) {
 function render() {
   const cfg = CATEGORIES[category];
 
-  table.tHead.replaceChildren(el("tr", {},
-    el("th", { textContent: cfg.baseLabel }),
-    el("th", { textContent: "Meaning" }),
-    showTypeField(cfg) ? el("th", { textContent: "Type" }) : null,
-    ...cfg.forms.map(([, label]) => el("th", { textContent: label })),
-    el("th")));
+  // Header: Meaning, Type?, the slots, actions. Labelled groups (Simple /
+  // Continuous) get a second header row; everything else spans both.
+  const hasGroups = cfg.columns.some((g) => g.label);
+  const span2 = hasGroups ? 2 : 1;
+  const top = el("tr", {},
+    el("th", { rowSpan: span2, textContent: "Meaning" }),
+    showTypeField(cfg) ? el("th", { rowSpan: span2, textContent: "Type" }) : null,
+    ...cfg.columns.flatMap((g, gi) => {
+      const cls = (j) => [gi > 0 && j === 0 ? "group-start" : "", g.shared ? "shared" : ""].join(" ");
+      return hasGroups && g.label
+        ? [el("th", { colSpan: g.slots.length, className: `group ${cls(0)}`, textContent: g.label })]
+        : g.slots.map(([, label], j) => el("th", { rowSpan: span2, className: cls(j), textContent: label }));
+    }),
+    el("th", { rowSpan: span2 }));
+  const sub = hasGroups
+    ? el("tr", {}, ...cfg.columns.flatMap((g, gi) => g.label
+        ? g.slots.map(([, label], j) => el("th", { className: gi > 0 && j === 0 ? "group-start" : "", textContent: label }))
+        : []))
+    : null;
+  table.tHead.replaceChildren(...[top, sub].filter(Boolean));
 
   const q = search.value.trim().toLowerCase();
   const rows = vocab[category]
@@ -248,18 +276,18 @@ function render() {
     .filter(({ entry }) => !cfg.subtabs || entry.type === subtab[category])
     .filter(({ entry }) => matches(entry, q));
 
-  const slotCell = (entry, row, key) => {
+  const slotCell = (entry, row, { key, shared, groupStart }, rowSpan = 1) => {
     const val = slotValue(entry, row, key);
-    return el("td", { className: key === "base" ? "base" : "" }, stacked(val?.romaji, val?.ja));
+    const className = [key === "base" ? "base" : "", shared ? "shared" : "", groupStart ? "group-start" : ""].join(" ");
+    return el("td", { className, ...(rowSpan > 1 && { rowSpan }) }, stacked(val?.romaji, val?.ja));
   };
 
   // Each entry is a plain row plus, if it has polite forms, a polite row.
   // Meaning, type and actions span both rows. Notes open in a full-width row below.
-  const columnCount = 2 + (showTypeField(cfg) ? 1 : 0) + cfg.forms.length + 1;
+  const columnCount = 1 + (showTypeField(cfg) ? 1 : 0) + slots(cfg).length + 1;
   table.tBodies[0].replaceChildren(...rows.flatMap(({ entry, i }) => {
     const hasPolite = cfg.polite && entry.polite;
     const span = hasPolite ? 2 : 1;
-    const [, ...formSlots] = slots(cfg);
 
     const isOpen = () => expanded.has(entry);
     const notesRow = entry.notes
@@ -277,17 +305,16 @@ function render() {
       },
     });
     const plain = el("tr", { className: hasPolite ? "plain has-polite" : "plain" },
-      slotCell(entry, "plain", "base"),
-      el("td", { rowSpan: span, textContent: entry.meaning }),
+      el("td", { rowSpan: span, className: "meaning", textContent: entry.meaning }),
       showTypeField(cfg) ? el("td", { rowSpan: span, className: "muted", textContent: typeLabel(cfg, entry.type) }) : null,
-      ...formSlots.map(([key]) => slotCell(entry, "plain", key)),
+      ...slots(cfg).map((s) => slotCell(entry, "plain", s, s.shared ? span : 1)),
       el("td", { rowSpan: span, className: "actions" },
         entry.notes ? notesButton : null,
         el("button", { textContent: "Edit", onclick: () => startEdit(i) }),
         el("button", { textContent: "Delete", onclick: () => remove(i) })));
     if (!hasPolite) return [plain, notesRow].filter(Boolean);
     const polite = el("tr", { className: "polite" },
-      ...slots(cfg).map(([key]) => slotCell(entry, "polite", key)));
+      ...slots(cfg).filter((s) => !s.shared).map((s) => slotCell(entry, "polite", s)));
     // Tag sits beside the polite present form, in its own space (not floated over it).
     const baseCell = polite.firstChild;
     baseCell.replaceChildren(el("div", { className: "with-tag" },
