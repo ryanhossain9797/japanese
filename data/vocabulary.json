@@ -56,6 +56,62 @@
       "meaning": "come",
       "notes": "tomodachi ga uchi ni kuru\n友達が家に来る\n(a friend comes to my house)\n\n来 changes its reading: ku-ru 来る, ko-nai 来ない, ki-ta 来た, ki-masu 来ます",
       "type": "irregular"
+    },
+    {
+      "id": "f3e0da11",
+      "romaji": "iku",
+      "ja": "行く",
+      "meaning": "go",
+      "notes": "gakkou ni iku\n学校に行く\n(go to school)",
+      "type": "godan"
+    },
+    {
+      "id": "ea82f2e4",
+      "romaji": "aru",
+      "ja": "ある",
+      "meaning": "exist, be (things)",
+      "notes": "tsukue no ue ni hon ga aru\n机の上に本がある\n(there is a book on the desk)\n\nfor living things use iru (いる)",
+      "type": "godan"
+    },
+    {
+      "id": "bb7fcacb",
+      "romaji": "irassharu",
+      "ja": "いらっしゃる",
+      "meaning": "come, go, be (honorific)",
+      "notes": "sensei ga irasshaimashita\n先生がいらっしゃいました\n(the teacher came)\n\nrespectful form of iku, kuru and iru",
+      "type": "godan"
+    },
+    {
+      "id": "8a43fa31",
+      "romaji": "kudasaru",
+      "ja": "くださる",
+      "meaning": "give (to me, honorific)",
+      "notes": "sensei ga hon o kudasaimashita\n先生が本をくださいました\n(the teacher gave me a book)\n\nrespectful form of kureru; kudasai comes from this",
+      "type": "godan"
+    },
+    {
+      "id": "ec445eef",
+      "romaji": "nasaru",
+      "ja": "なさる",
+      "meaning": "do (honorific)",
+      "notes": "nani o nasaimasu ka\n何をなさいますか\n(what will you do?)\n\nrespectful form of suru",
+      "type": "godan"
+    },
+    {
+      "id": "fb5b520c",
+      "romaji": "ossharu",
+      "ja": "おっしゃる",
+      "meaning": "say (honorific)",
+      "notes": "sensei ga sou osshaimashita\n先生がそうおっしゃいました\n(the teacher said so)\n\nrespectful form of iu",
+      "type": "godan"
+    },
+    {
+      "id": "587dd0cb",
+      "romaji": "gozaru",
+      "ja": "ござる",
+      "meaning": "be, exist (very formal)",
+      "notes": "kochira ni gozaimasu\nこちらにございます\n(it is over here)\n\nmostly heard as gozaimasu, e.g. arigatou gozaimasu",
+      "type": "godan"
     }
   ],
   "adjectives": []
