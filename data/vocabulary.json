@@ -18,6 +18,14 @@
       "type": "godan"
     },
     {
+      "id": "845c6a21",
+      "romaji": "ageru",
+      "ja": "上げる",
+      "meaning": "raise/lift/give (something else)",
+      "notes": "transitive (他動詞 tadoushi): you raise/give something else.\ncounterpart to the intransitive godan \"agaru\", which applies to self\n\nkoe o agenai. -> i don't raise my voice\ntomodachi ni purezento o ageru. -> i give a present to a friend\n\n\"give\" is usually written in kana: あげる (上げる is for raising / lifting)\nfor animals and plants, yaru is traditional: inu ni esa o yaru. -> i feed the dog",
+      "type": "ichidan"
+    },
+    {
       "id": "d74543bf",
       "romaji": "taberu",
       "ja": "食べる",
@@ -63,6 +71,14 @@
       "ja": "行く",
       "meaning": "go",
       "notes": "gakkou ni iku\n学校に行く\n(go to school)",
+      "type": "godan"
+    },
+    {
+      "id": "eb418799",
+      "romaji": "agaru",
+      "ja": "上がる",
+      "meaning": "go up (self)",
+      "notes": "intransitive (自動詞 jidoushi): agaru applies to the subject/self.\nit has an ichidan counterpart, the transitive \"ageru\", which applies to \"other\"\n\nkaidan o agatte kudasai. -> please go up the stairs (the subject is the person being spoken to)\ntesuto no tensuu ga agaranai. -> my test scores aren't going up",
       "type": "godan"
     },
     {
