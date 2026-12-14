@@ -2,152 +2,230 @@
   "nouns": [],
   "verbs": [
     {
-      "romaji": "Aruku",
+      "id": "68f0f232",
+      "romaji": "aruku",
       "ja": "歩く",
-      "meaning": "Walks",
-      "notes": "Sakura Ga Aruku",
+      "meaning": "walks",
+      "notes": "sakura ga aruku",
       "type": "godan",
       "forms": {
         "negative": {
-          "romaji": "Arukanai",
+          "romaji": "arukanai",
           "ja": "歩かない"
         },
         "past": {
-          "romaji": "Aruita",
+          "romaji": "aruita",
           "ja": "歩いた"
         },
         "pastNegative": {
-          "romaji": "Arukanakatta",
+          "romaji": "arukanakatta",
           "ja": "歩かなかった"
         },
         "continuous": {
-          "romaji": "Aruiteiru",
+          "romaji": "aruiteiru",
           "ja": "歩いている"
         },
         "continuousNegative": {
-          "romaji": "Aruiteinai",
+          "romaji": "aruiteinai",
           "ja": "歩いていない"
         },
         "pastContinuous": {
-          "romaji": "Aruiteita",
+          "romaji": "aruiteita",
           "ja": "歩いていた"
         },
         "pastContinuousNegative": {
-          "romaji": "Aruiteinakatta",
+          "romaji": "aruiteinakatta",
           "ja": "歩いていなかった"
         },
         "teForm": {
-          "romaji": "Aruite",
+          "romaji": "aruite",
           "ja": "歩いて"
         }
       },
       "polite": {
         "base": {
-          "romaji": "Arukimasu",
+          "romaji": "arukimasu",
           "ja": "歩きます"
         },
         "negative": {
-          "romaji": "Arukimasen",
+          "romaji": "arukimasen",
           "ja": "歩きません"
         },
         "past": {
-          "romaji": "Arukimashita",
+          "romaji": "arukimashita",
           "ja": "歩きました"
         },
         "pastNegative": {
-          "romaji": "Arukimasen deshita",
+          "romaji": "arukimasen deshita",
           "ja": "歩きませんでした"
         },
         "continuous": {
-          "romaji": "Aruiteimasu",
+          "romaji": "aruiteimasu",
           "ja": "歩いています"
         },
         "continuousNegative": {
-          "romaji": "Aruiteimasen",
+          "romaji": "aruiteimasen",
           "ja": "歩いていません"
         },
         "pastContinuous": {
-          "romaji": "Aruiteimashita",
+          "romaji": "aruiteimashita",
           "ja": "歩いていました"
         },
         "pastContinuousNegative": {
-          "romaji": "Aruiteimasen deshita",
+          "romaji": "aruiteimasen deshita",
           "ja": "歩いていませんでした"
         }
       }
     },
     {
-      "romaji": "Taberu",
+      "id": "d74543bf",
+      "romaji": "taberu",
       "ja": "食べる",
-      "meaning": "Eat",
-      "notes": "Inu ga niku o taberu",
+      "meaning": "eat",
+      "notes": "inu ga niku o taberu",
       "type": "ichidan",
       "forms": {
         "negative": {
-          "romaji": "Tabenai",
+          "romaji": "tabenai",
           "ja": "食べない"
         },
         "past": {
-          "romaji": "Tabeta",
+          "romaji": "tabeta",
           "ja": "食べた"
         },
         "pastNegative": {
-          "romaji": "Tabenakatta",
+          "romaji": "tabenakatta",
           "ja": "食べなかった"
         },
         "continuous": {
-          "romaji": "Tabeteiru",
+          "romaji": "tabeteiru",
           "ja": "食べている"
         },
         "continuousNegative": {
-          "romaji": "Tabeteinai",
+          "romaji": "tabeteinai",
           "ja": "食べていない"
         },
         "pastContinuous": {
-          "romaji": "Tabeteita",
+          "romaji": "tabeteita",
           "ja": "食べていた"
         },
         "pastContinuousNegative": {
-          "romaji": "Tabeteinakatta",
+          "romaji": "tabeteinakatta",
           "ja": "食べていなかった"
         },
         "teForm": {
-          "romaji": "Tabete",
+          "romaji": "tabete",
           "ja": "食べて"
         }
       },
       "polite": {
         "base": {
-          "romaji": "Tabemasu",
+          "romaji": "tabemasu",
           "ja": "食べます"
         },
         "negative": {
-          "romaji": "Tabemasen",
+          "romaji": "tabemasen",
           "ja": "食べません"
         },
         "past": {
-          "romaji": "Tabemashita",
+          "romaji": "tabemashita",
           "ja": "食べました"
         },
         "pastNegative": {
-          "romaji": "Tabemasen deshita",
+          "romaji": "tabemasen deshita",
           "ja": "食べませんでした"
         },
         "continuous": {
-          "romaji": "Tabeteimasu",
+          "romaji": "tabeteimasu",
           "ja": "食べています"
         },
         "continuousNegative": {
-          "romaji": "Tabeteimasen",
+          "romaji": "tabeteimasen",
           "ja": "食べていません"
         },
         "pastContinuous": {
-          "romaji": "Tabeteimashita",
+          "romaji": "tabeteimashita",
           "ja": "食べていました"
         },
         "pastContinuousNegative": {
-          "romaji": "Tabeteimasen deshita",
+          "romaji": "tabeteimasen deshita",
           "ja": "食べていませんでした"
+        }
+      }
+    },
+    {
+      "id": "c155d703",
+      "romaji": "nageru",
+      "ja": "投げる",
+      "meaning": "throw",
+      "notes": "nageru means to throw\n\nkodomo ga booru o nageru\n子供がボールを投げる\n(the child throws a ball)",
+      "type": "ichidan",
+      "forms": {
+        "past": {
+          "romaji": "nageta",
+          "ja": "投げた"
+        },
+        "negative": {
+          "romaji": "nagenai",
+          "ja": "投げない"
+        },
+        "pastNegative": {
+          "romaji": "nagenakatta",
+          "ja": "投げなかった"
+        },
+        "teForm": {
+          "romaji": "nagete",
+          "ja": "投げて"
+        },
+        "continuous": {
+          "romaji": "nageteiru",
+          "ja": "投げている"
+        },
+        "pastContinuous": {
+          "romaji": "nageteita",
+          "ja": "投げていた"
+        },
+        "continuousNegative": {
+          "romaji": "nageteinai",
+          "ja": "投げていない"
+        },
+        "pastContinuousNegative": {
+          "romaji": "nageteinakatta",
+          "ja": "投げていなかった"
+        }
+      },
+      "polite": {
+        "base": {
+          "romaji": "nagemasu",
+          "ja": "投げます"
+        },
+        "past": {
+          "romaji": "nagemashita",
+          "ja": "投げました"
+        },
+        "negative": {
+          "romaji": "nagemasen",
+          "ja": "投げません"
+        },
+        "pastNegative": {
+          "romaji": "nagemasen deshita",
+          "ja": "投げませんでした"
+        },
+        "continuous": {
+          "romaji": "nageteimasu",
+          "ja": "投げています"
+        },
+        "pastContinuous": {
+          "romaji": "nageteimashita",
+          "ja": "投げていました"
+        },
+        "continuousNegative": {
+          "romaji": "nageteimasen",
+          "ja": "投げていません"
+        },
+        "pastContinuousNegative": {
+          "romaji": "nageteimasen deshita",
+          "ja": "投げていませんでした"
         }
       }
     }
