@@ -1,5 +1,148 @@
 {
   "nouns": [],
-  "verbs": [],
+  "verbs": [
+    {
+      "romaji": "Aruku",
+      "ja": "歩く",
+      "meaning": "Walks",
+      "notes": "Sakura Ga Aruku",
+      "type": "godan",
+      "forms": {
+        "negative": {
+          "romaji": "Arukanai",
+          "ja": "歩かない"
+        },
+        "past": {
+          "romaji": "Aruita",
+          "ja": "歩いた"
+        },
+        "pastNegative": {
+          "romaji": "Arukanakatta",
+          "ja": "歩かなかった"
+        },
+        "continuous": {
+          "romaji": "Aruiteiru",
+          "ja": "歩いている"
+        },
+        "continuousNegative": {
+          "romaji": "Aruiteinai",
+          "ja": "歩いていない"
+        },
+        "pastContinuous": {
+          "romaji": "Aruiteita",
+          "ja": "歩いていた"
+        },
+        "pastContinuousNegative": {
+          "romaji": "Aruiteinakatta",
+          "ja": "歩いていなかった"
+        }
+      },
+      "polite": {
+        "base": {
+          "romaji": "Arukimasu",
+          "ja": "歩きます"
+        },
+        "negative": {
+          "romaji": "Arukimasen",
+          "ja": "歩きません"
+        },
+        "past": {
+          "romaji": "Arukimashita",
+          "ja": "歩きました"
+        },
+        "pastNegative": {
+          "romaji": "Arukimasen deshita",
+          "ja": "歩きませんでした"
+        },
+        "continuous": {
+          "romaji": "Aruiteimasu",
+          "ja": "歩いています"
+        },
+        "continuousNegative": {
+          "romaji": "Aruiteimasen",
+          "ja": "歩いていません"
+        },
+        "pastContinuous": {
+          "romaji": "Aruiteimashita",
+          "ja": "歩いていました"
+        },
+        "pastContinuousNegative": {
+          "romaji": "Aruiteimasen deshita",
+          "ja": "歩いていませんでした"
+        }
+      }
+    },
+    {
+      "romaji": "Taberu",
+      "ja": "食べる",
+      "meaning": "Eat",
+      "notes": "Inu ga niku o taberu",
+      "type": "ichidan",
+      "forms": {
+        "negative": {
+          "romaji": "Tabenai",
+          "ja": "食べない"
+        },
+        "past": {
+          "romaji": "Tabeta",
+          "ja": "食べた"
+        },
+        "pastNegative": {
+          "romaji": "Tabenakatta",
+          "ja": "食べなかった"
+        },
+        "continuous": {
+          "romaji": "Tabeteiru",
+          "ja": "食べている"
+        },
+        "continuousNegative": {
+          "romaji": "Tabeteinai",
+          "ja": "食べていない"
+        },
+        "pastContinuous": {
+          "romaji": "Tabeteita",
+          "ja": "食べていた"
+        },
+        "pastContinuousNegative": {
+          "romaji": "Tabeteinakatta",
+          "ja": "食べていなかった"
+        }
+      },
+      "polite": {
+        "base": {
+          "romaji": "Tabemasu",
+          "ja": "食べます"
+        },
+        "negative": {
+          "romaji": "Tabemasen",
+          "ja": "食べません"
+        },
+        "past": {
+          "romaji": "Tabemashita",
+          "ja": "食べました"
+        },
+        "pastNegative": {
+          "romaji": "Tabemasen deshita",
+          "ja": "食べませんでした"
+        },
+        "continuous": {
+          "romaji": "Tabeteimasu",
+          "ja": "食べています"
+        },
+        "continuousNegative": {
+          "romaji": "Tabeteimasen",
+          "ja": "食べていません"
+        },
+        "pastContinuous": {
+          "romaji": "Tabeteimashita",
+          "ja": "食べていました"
+        },
+        "pastContinuousNegative": {
+          "romaji": "Tabeteimasen deshita",
+          "ja": "食べていませんでした"
+        }
+      }
+    }
+  ],
   "adjectives": []
 }
