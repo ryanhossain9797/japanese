@@ -42,8 +42,9 @@ const CATEGORIES = {
 
 // Flat list of a category's slots, left to right:
 //   { key, label, formLabel, shared, groupStart }
-function slots(cfg) {
-  return cfg.columns.flatMap((group, g) => group.slots.map(([key, label], j) => ({
+const slots = (cfg) => slotsOf(cfg.columns);
+function slotsOf(columns) {
+  return columns.flatMap((group, g) => group.slots.map(([key, label], j) => ({
     key,
     label,
     formLabel: group.label ? `${group.label} ${label.toLowerCase()}` : label,
@@ -57,6 +58,8 @@ function slots(cfg) {
 let vocab = { nouns: [], verbs: [], adjectives: [] };
 let category = "nouns";
 let editingIndex = null;
+// "detailed" (all forms) or "basic" (word + te-form). Lives in ?view= in the URL.
+let view = readView();
 // Entries whose notes area is open (kept across re-renders).
 const expanded = new Set();
 // Selected sub-tab per category that has them, e.g. { verbs: "ichidan" }.
@@ -246,17 +249,30 @@ function matches(entry, q) {
   return fields.some((f) => (f || "").toLowerCase().includes(q));
 }
 
+// The columns the table shows. Basic view keeps just the word and, for verbs,
+// the te-form; detailed shows every group.
+function tableColumns(cfg) {
+  if (view === "detailed") return cfg.columns;
+  const hasTe = slots(cfg).some((s) => s.key === "teForm");
+  return [
+    { slots: [["base", "Word"]] },
+    ...(hasTe ? [{ shared: true, slots: [["teForm", "te-form"]] }] : []),
+  ];
+}
+
 function render() {
   const cfg = CATEGORIES[category];
+  const columns = tableColumns(cfg);
+  const showType = showTypeField(cfg) && view === "detailed";
 
   // Header: Meaning, Type?, the slots, actions. Labelled groups (Simple /
   // Continuous) get a second header row; everything else spans both.
-  const hasGroups = cfg.columns.some((g) => g.label);
+  const hasGroups = columns.some((g) => g.label);
   const span2 = hasGroups ? 2 : 1;
   const top = el("tr", {},
     el("th", { rowSpan: span2, textContent: "Meaning" }),
-    showTypeField(cfg) ? el("th", { rowSpan: span2, textContent: "Type" }) : null,
-    ...cfg.columns.flatMap((g, gi) => {
+    showType ? el("th", { rowSpan: span2, textContent: "Type" }) : null,
+    ...columns.flatMap((g, gi) => {
       const cls = (j) => [gi > 0 && j === 0 ? "group-start" : "", g.shared ? "shared" : ""].join(" ");
       return hasGroups && g.label
         ? [el("th", { colSpan: g.slots.length, className: `group ${cls(0)}`, textContent: g.label })]
@@ -264,7 +280,7 @@ function render() {
     }),
     el("th", { rowSpan: span2 }));
   const sub = hasGroups
-    ? el("tr", {}, ...cfg.columns.flatMap((g, gi) => g.label
+    ? el("tr", {}, ...columns.flatMap((g, gi) => g.label
         ? g.slots.map(([, label], j) => el("th", { className: gi > 0 && j === 0 ? "group-start" : "", textContent: label }))
         : []))
     : null;
@@ -284,9 +300,9 @@ function render() {
 
   // Each entry is a plain row plus, if it has polite forms, a polite row.
   // Meaning, type and actions span both rows. Notes open in a full-width row below.
-  const columnCount = 1 + (showTypeField(cfg) ? 1 : 0) + slots(cfg).length + 1;
+  const columnCount = 1 + (showType ? 1 : 0) + slotsOf(columns).length + 1;
   table.tBodies[0].replaceChildren(...rows.flatMap(({ entry, i }) => {
-    const hasPolite = cfg.polite && entry.polite;
+    const hasPolite = cfg.polite && entry.polite && view === "detailed";
     const span = hasPolite ? 2 : 1;
 
     const isOpen = () => expanded.has(entry);
@@ -306,15 +322,15 @@ function render() {
     });
     const plain = el("tr", { className: hasPolite ? "plain has-polite" : "plain" },
       el("td", { rowSpan: span, className: "meaning", textContent: entry.meaning }),
-      showTypeField(cfg) ? el("td", { rowSpan: span, className: "muted", textContent: typeLabel(cfg, entry.type) }) : null,
-      ...slots(cfg).map((s) => slotCell(entry, "plain", s, s.shared ? span : 1)),
+      showType ? el("td", { rowSpan: span, className: "muted", textContent: typeLabel(cfg, entry.type) }) : null,
+      ...slotsOf(columns).map((s) => slotCell(entry, "plain", s, s.shared ? span : 1)),
       el("td", { rowSpan: span, className: "actions" },
         entry.notes ? notesButton : null,
         el("button", { textContent: "Edit", onclick: () => startEdit(i) }),
         el("button", { textContent: "Delete", onclick: () => remove(i) })));
     if (!hasPolite) return [plain, notesRow].filter(Boolean);
     const polite = el("tr", { className: "polite" },
-      ...slots(cfg).filter((s) => !s.shared).map((s) => slotCell(entry, "polite", s)));
+      ...slotsOf(columns).filter((s) => !s.shared).map((s) => slotCell(entry, "polite", s)));
     // Tag sits beside the polite present form, in its own space (not floated over it).
     const baseCell = polite.firstChild;
     baseCell.replaceChildren(el("div", { className: "with-tag" },
@@ -395,6 +411,33 @@ function applyRoute() {
 
 window.addEventListener("hashchange", applyRoute);
 
+// ---- View toggle: ?view=basic (detailed is the default, so it's left out) --
+
+function readView() {
+  return new URLSearchParams(location.search).get("view") === "basic" ? "basic" : "detailed";
+}
+
+function setView(v) {
+  const url = new URL(location.href);
+  if (v === "basic") url.searchParams.set("view", "basic");
+  else url.searchParams.delete("view");
+  history.pushState(null, "", url);
+  applyView();
+}
+
+function applyView() {
+  view = readView();
+  document.querySelectorAll("#view-toggle button").forEach((b) =>
+    b.classList.toggle("active", b.dataset.view === view));
+  render();
+}
+
+// Back/forward across a view change (hash changes are handled above).
+window.addEventListener("popstate", applyView);
+document.querySelectorAll("#view-toggle button").forEach((b) => {
+  b.onclick = () => b.dataset.view !== view && setView(b.dataset.view);
+});
+
 search.oninput = render;
 document.getElementById("refresh").onclick = load;
 document.querySelectorAll(".tabs button").forEach((btn) => {
@@ -402,4 +445,5 @@ document.querySelectorAll(".tabs button").forEach((btn) => {
 });
 
 applyRoute();
+applyView();
 load();

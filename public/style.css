@@ -91,6 +91,18 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 
 .toolbar-right { display: flex; gap: 0.4rem; }
 #search { width: min(320px, 40vw); }
+
+.segmented { display: flex; }
+.segmented button { color: var(--muted); border-radius: 0; position: relative; }
+.segmented button + button { margin-left: -1px; }
+.segmented button:first-child { border-radius: 6px 0 0 6px; }
+.segmented button:last-child { border-radius: 0 6px 6px 0; }
+.segmented button.active {
+  z-index: 1; /* its accent border draws over the neighbour's */
+  color: var(--text);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--panel));
+}
 #refresh { color: var(--muted); padding: 0.4rem 0.7rem; }
 #refresh:hover { color: var(--accent); }
 
