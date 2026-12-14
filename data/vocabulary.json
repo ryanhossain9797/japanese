@@ -15,75 +15,7 @@
       "ja": "歩く",
       "meaning": "walks",
       "notes": "sakura ga aruku\n\nte form note ku/gu -> ite/ide",
-      "type": "godan",
-      "forms": {
-        "past": {
-          "romaji": "aruita",
-          "ja": "歩いた"
-        },
-        "negative": {
-          "romaji": "arukanai",
-          "ja": "歩かない"
-        },
-        "pastNegative": {
-          "romaji": "arukanakatta",
-          "ja": "歩かなかった"
-        },
-        "teForm": {
-          "romaji": "aruite",
-          "ja": "歩いて"
-        },
-        "continuous": {
-          "romaji": "aruiteiru",
-          "ja": "歩いている"
-        },
-        "pastContinuous": {
-          "romaji": "aruiteita",
-          "ja": "歩いていた"
-        },
-        "continuousNegative": {
-          "romaji": "aruiteinai",
-          "ja": "歩いていない"
-        },
-        "pastContinuousNegative": {
-          "romaji": "aruiteinakatta",
-          "ja": "歩いていなかった"
-        }
-      },
-      "polite": {
-        "base": {
-          "romaji": "arukimasu",
-          "ja": "歩きます"
-        },
-        "past": {
-          "romaji": "arukimashita",
-          "ja": "歩きました"
-        },
-        "negative": {
-          "romaji": "arukimasen",
-          "ja": "歩きません"
-        },
-        "pastNegative": {
-          "romaji": "arukimasen deshita",
-          "ja": "歩きませんでした"
-        },
-        "continuous": {
-          "romaji": "aruiteimasu",
-          "ja": "歩いています"
-        },
-        "pastContinuous": {
-          "romaji": "aruiteimashita",
-          "ja": "歩いていました"
-        },
-        "continuousNegative": {
-          "romaji": "aruiteimasen",
-          "ja": "歩いていません"
-        },
-        "pastContinuousNegative": {
-          "romaji": "aruiteimasen deshita",
-          "ja": "歩いていませんでした"
-        }
-      }
+      "type": "godan"
     },
     {
       "id": "d74543bf",
@@ -91,75 +23,7 @@
       "ja": "食べる",
       "meaning": "eat",
       "notes": "inu ga niku o taberu",
-      "type": "ichidan",
-      "forms": {
-        "negative": {
-          "romaji": "tabenai",
-          "ja": "食べない"
-        },
-        "past": {
-          "romaji": "tabeta",
-          "ja": "食べた"
-        },
-        "pastNegative": {
-          "romaji": "tabenakatta",
-          "ja": "食べなかった"
-        },
-        "continuous": {
-          "romaji": "tabeteiru",
-          "ja": "食べている"
-        },
-        "continuousNegative": {
-          "romaji": "tabeteinai",
-          "ja": "食べていない"
-        },
-        "pastContinuous": {
-          "romaji": "tabeteita",
-          "ja": "食べていた"
-        },
-        "pastContinuousNegative": {
-          "romaji": "tabeteinakatta",
-          "ja": "食べていなかった"
-        },
-        "teForm": {
-          "romaji": "tabete",
-          "ja": "食べて"
-        }
-      },
-      "polite": {
-        "base": {
-          "romaji": "tabemasu",
-          "ja": "食べます"
-        },
-        "negative": {
-          "romaji": "tabemasen",
-          "ja": "食べません"
-        },
-        "past": {
-          "romaji": "tabemashita",
-          "ja": "食べました"
-        },
-        "pastNegative": {
-          "romaji": "tabemasen deshita",
-          "ja": "食べませんでした"
-        },
-        "continuous": {
-          "romaji": "tabeteimasu",
-          "ja": "食べています"
-        },
-        "continuousNegative": {
-          "romaji": "tabeteimasen",
-          "ja": "食べていません"
-        },
-        "pastContinuous": {
-          "romaji": "tabeteimashita",
-          "ja": "食べていました"
-        },
-        "pastContinuousNegative": {
-          "romaji": "tabeteimasen deshita",
-          "ja": "食べていませんでした"
-        }
-      }
+      "type": "ichidan"
     },
     {
       "id": "c155d703",
@@ -167,75 +31,7 @@
       "ja": "投げる",
       "meaning": "throw",
       "notes": "nageru means to throw\n\nkodomo ga booru o nageru\n子供がボールを投げる\n(the child throws a ball)",
-      "type": "ichidan",
-      "forms": {
-        "past": {
-          "romaji": "nageta",
-          "ja": "投げた"
-        },
-        "negative": {
-          "romaji": "nagenai",
-          "ja": "投げない"
-        },
-        "pastNegative": {
-          "romaji": "nagenakatta",
-          "ja": "投げなかった"
-        },
-        "teForm": {
-          "romaji": "nagete",
-          "ja": "投げて"
-        },
-        "continuous": {
-          "romaji": "nageteiru",
-          "ja": "投げている"
-        },
-        "pastContinuous": {
-          "romaji": "nageteita",
-          "ja": "投げていた"
-        },
-        "continuousNegative": {
-          "romaji": "nageteinai",
-          "ja": "投げていない"
-        },
-        "pastContinuousNegative": {
-          "romaji": "nageteinakatta",
-          "ja": "投げていなかった"
-        }
-      },
-      "polite": {
-        "base": {
-          "romaji": "nagemasu",
-          "ja": "投げます"
-        },
-        "past": {
-          "romaji": "nagemashita",
-          "ja": "投げました"
-        },
-        "negative": {
-          "romaji": "nagemasen",
-          "ja": "投げません"
-        },
-        "pastNegative": {
-          "romaji": "nagemasen deshita",
-          "ja": "投げませんでした"
-        },
-        "continuous": {
-          "romaji": "nageteimasu",
-          "ja": "投げています"
-        },
-        "pastContinuous": {
-          "romaji": "nageteimashita",
-          "ja": "投げていました"
-        },
-        "continuousNegative": {
-          "romaji": "nageteimasen",
-          "ja": "投げていません"
-        },
-        "pastContinuousNegative": {
-          "romaji": "nageteimasen deshita",
-          "ja": "投げていませんでした"
-        }
-      }
+      "type": "ichidan"
     },
     {
       "id": "7533869b",
@@ -243,75 +39,23 @@
       "ja": "渡る",
       "meaning": "cross",
       "notes": "michi o wataru\n道を渡る\n(cross the road)",
-      "type": "godan",
-      "forms": {
-        "past": {
-          "romaji": "watatta",
-          "ja": "渡った"
-        },
-        "negative": {
-          "romaji": "wataranai",
-          "ja": "渡らない"
-        },
-        "pastNegative": {
-          "romaji": "wataranakatta",
-          "ja": "渡らなかった"
-        },
-        "teForm": {
-          "romaji": "watatte",
-          "ja": "渡って"
-        },
-        "continuous": {
-          "romaji": "watatteiru",
-          "ja": "渡っている"
-        },
-        "pastContinuous": {
-          "romaji": "watatteita",
-          "ja": "渡っていた"
-        },
-        "continuousNegative": {
-          "romaji": "watatteinai",
-          "ja": "渡っていない"
-        },
-        "pastContinuousNegative": {
-          "romaji": "watatteinakatta",
-          "ja": "渡っていなかった"
-        }
-      },
-      "polite": {
-        "base": {
-          "romaji": "watarimasu",
-          "ja": "渡ります"
-        },
-        "past": {
-          "romaji": "watarimashita",
-          "ja": "渡りました"
-        },
-        "negative": {
-          "romaji": "watarimasen",
-          "ja": "渡りません"
-        },
-        "pastNegative": {
-          "romaji": "watarimasen deshita",
-          "ja": "渡りませんでした"
-        },
-        "continuous": {
-          "romaji": "watatteimasu",
-          "ja": "渡っています"
-        },
-        "pastContinuous": {
-          "romaji": "watatteimashita",
-          "ja": "渡っていました"
-        },
-        "continuousNegative": {
-          "romaji": "watatteimasen",
-          "ja": "渡っていません"
-        },
-        "pastContinuousNegative": {
-          "romaji": "watatteimasen deshita",
-          "ja": "渡っていませんでした"
-        }
-      }
+      "type": "godan"
+    },
+    {
+      "id": "ff1486fd",
+      "romaji": "suru",
+      "ja": "する",
+      "meaning": "do",
+      "notes": "shukudai o suru\n宿題をする\n(do homework)\n\nalso joins onto nouns to make verbs: benkyou suru 勉強する (study), ryouri suru 料理する (cook)",
+      "type": "irregular"
+    },
+    {
+      "id": "dc16fcc1",
+      "romaji": "kuru",
+      "ja": "来る",
+      "meaning": "come",
+      "notes": "tomodachi ga uchi ni kuru\n友達が家に来る\n(a friend comes to my house)\n\n来 changes its reading: ku-ru 来る, ko-nai 来ない, ki-ta 来た, ki-masu 来ます",
+      "type": "irregular"
     }
   ],
   "adjectives": []
