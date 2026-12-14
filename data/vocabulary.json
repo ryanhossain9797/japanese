@@ -1,45 +1,53 @@
 {
-  "nouns": [],
+  "nouns": [
+    {
+      "id": "8c3366fb",
+      "romaji": "shokudou",
+      "ja": "食堂",
+      "meaning": "dining hall",
+      "notes": "also used for: cafeteria, canteen\n\ngakkou no shokudou de hirugohan o taberu\n学校の食堂で昼ご飯を食べる\n(eat lunch in the school dining hall)"
+    }
+  ],
   "verbs": [
     {
       "id": "68f0f232",
       "romaji": "aruku",
       "ja": "歩く",
       "meaning": "walks",
-      "notes": "sakura ga aruku",
+      "notes": "sakura ga aruku\n\nte form note ku/gu -> ite/ide",
       "type": "godan",
       "forms": {
-        "negative": {
-          "romaji": "arukanai",
-          "ja": "歩かない"
-        },
         "past": {
           "romaji": "aruita",
           "ja": "歩いた"
+        },
+        "negative": {
+          "romaji": "arukanai",
+          "ja": "歩かない"
         },
         "pastNegative": {
           "romaji": "arukanakatta",
           "ja": "歩かなかった"
         },
+        "teForm": {
+          "romaji": "aruite",
+          "ja": "歩いて"
+        },
         "continuous": {
           "romaji": "aruiteiru",
           "ja": "歩いている"
-        },
-        "continuousNegative": {
-          "romaji": "aruiteinai",
-          "ja": "歩いていない"
         },
         "pastContinuous": {
           "romaji": "aruiteita",
           "ja": "歩いていた"
         },
+        "continuousNegative": {
+          "romaji": "aruiteinai",
+          "ja": "歩いていない"
+        },
         "pastContinuousNegative": {
           "romaji": "aruiteinakatta",
           "ja": "歩いていなかった"
-        },
-        "teForm": {
-          "romaji": "aruite",
-          "ja": "歩いて"
         }
       },
       "polite": {
@@ -47,13 +55,13 @@
           "romaji": "arukimasu",
           "ja": "歩きます"
         },
-        "negative": {
-          "romaji": "arukimasen",
-          "ja": "歩きません"
-        },
         "past": {
           "romaji": "arukimashita",
           "ja": "歩きました"
+        },
+        "negative": {
+          "romaji": "arukimasen",
+          "ja": "歩きません"
         },
         "pastNegative": {
           "romaji": "arukimasen deshita",
@@ -63,13 +71,13 @@
           "romaji": "aruiteimasu",
           "ja": "歩いています"
         },
-        "continuousNegative": {
-          "romaji": "aruiteimasen",
-          "ja": "歩いていません"
-        },
         "pastContinuous": {
           "romaji": "aruiteimashita",
           "ja": "歩いていました"
+        },
+        "continuousNegative": {
+          "romaji": "aruiteimasen",
+          "ja": "歩いていません"
         },
         "pastContinuousNegative": {
           "romaji": "aruiteimasen deshita",
@@ -226,6 +234,82 @@
         "pastContinuousNegative": {
           "romaji": "nageteimasen deshita",
           "ja": "投げていませんでした"
+        }
+      }
+    },
+    {
+      "id": "7533869b",
+      "romaji": "wataru",
+      "ja": "渡る",
+      "meaning": "cross",
+      "notes": "michi o wataru\n道を渡る\n(cross the road)",
+      "type": "godan",
+      "forms": {
+        "past": {
+          "romaji": "watatta",
+          "ja": "渡った"
+        },
+        "negative": {
+          "romaji": "wataranai",
+          "ja": "渡らない"
+        },
+        "pastNegative": {
+          "romaji": "wataranakatta",
+          "ja": "渡らなかった"
+        },
+        "teForm": {
+          "romaji": "watatte",
+          "ja": "渡って"
+        },
+        "continuous": {
+          "romaji": "watatteiru",
+          "ja": "渡っている"
+        },
+        "pastContinuous": {
+          "romaji": "watatteita",
+          "ja": "渡っていた"
+        },
+        "continuousNegative": {
+          "romaji": "watatteinai",
+          "ja": "渡っていない"
+        },
+        "pastContinuousNegative": {
+          "romaji": "watatteinakatta",
+          "ja": "渡っていなかった"
+        }
+      },
+      "polite": {
+        "base": {
+          "romaji": "watarimasu",
+          "ja": "渡ります"
+        },
+        "past": {
+          "romaji": "watarimashita",
+          "ja": "渡りました"
+        },
+        "negative": {
+          "romaji": "watarimasen",
+          "ja": "渡りません"
+        },
+        "pastNegative": {
+          "romaji": "watarimasen deshita",
+          "ja": "渡りませんでした"
+        },
+        "continuous": {
+          "romaji": "watatteimasu",
+          "ja": "渡っています"
+        },
+        "pastContinuous": {
+          "romaji": "watatteimashita",
+          "ja": "渡っていました"
+        },
+        "continuousNegative": {
+          "romaji": "watatteimasen",
+          "ja": "渡っていません"
+        },
+        "pastContinuousNegative": {
+          "romaji": "watatteimasen deshita",
+          "ja": "渡っていませんでした"
         }
       }
     }
