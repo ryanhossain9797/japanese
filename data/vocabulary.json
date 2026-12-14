@@ -12,175 +12,238 @@
       "romaji": "kaidan",
       "ja": "階段",
       "meaning": "stairs",
-      "notes": ""
+      "notes": "kaidan o agaru. -> go up the stairs\n階段を上がる。"
     },
     {
       "id": "8130b5ca",
       "romaji": "saikin",
       "ja": "最近",
       "meaning": "recently, lately",
-      "notes": "temporal noun: works on its own as \"recently\", no particle needed"
+      "notes": "temporal noun: works on its own as \"recently\", no particle needed\n\nsaikin, yasai no nedan ga agatta. -> recently, vegetable prices went up\n最近、野菜の値段が上がった。"
     },
     {
       "id": "d1031a6e",
       "romaji": "yasai",
       "ja": "野菜",
       "meaning": "vegetables",
-      "notes": ""
+      "notes": "mainichi yasai o taberu. -> i eat vegetables every day\n毎日野菜を食べる。"
     },
     {
       "id": "603cb6a2",
       "romaji": "nedan",
       "ja": "値段",
       "meaning": "price",
-      "notes": ""
+      "notes": "kono hon no nedan wa takai. -> this book's price is high\nこの本の値段は高い。"
     },
     {
       "id": "66c19135",
       "romaji": "tesuto",
       "ja": "テスト",
       "meaning": "test",
-      "notes": ""
+      "notes": "ashita tesuto ga aru. -> there's a test tomorrow\n明日テストがある。"
     },
     {
       "id": "ccb1ac46",
       "romaji": "tensuu",
       "ja": "点数",
       "meaning": "score, points",
-      "notes": ""
+      "notes": "tesuto no tensuu ga agatta. -> my test score went up\nテストの点数が上がった。"
     },
     {
       "id": "57e3d0a8",
       "romaji": "ame",
       "ja": "雨",
       "meaning": "rain",
-      "notes": ""
+      "notes": "ame ga futte iru. -> it's raining\n雨が降っている。"
     },
     {
       "id": "ae235b71",
       "romaji": "shigoto",
       "ja": "仕事",
       "meaning": "work, job",
-      "notes": ""
+      "notes": "shigoto ni iku. -> i go to work\n仕事に行く。"
     },
     {
-      "id": "edc4681b",
-      "romaji": "nomi",
-      "ja": "飲み",
-      "meaning": "drinking (going out for drinks)",
-      "notes": "noun from the verb nomu (飲む)\nnomi ni iku. -> go out drinking"
+      "id": "68702981",
+      "romaji": "nomimono",
+      "ja": "飲み物",
+      "meaning": "drink, beverage",
+      "notes": "飲み (nomi, stem of nomu) + 物 (mono, thing) -> \"thing to drink\"\nsame pattern: tabemono 食べ物 (food), kaimono 買い物 (shopping)\n\nnomimono wa nani ga ii desu ka. -> what would you like to drink?\n飲み物は何がいいですか。"
+    },
+    {
+      "id": "1057ff1b",
+      "romaji": "nomikai",
+      "ja": "飲み会",
+      "meaning": "drinking party",
+      "notes": "飲み (nomi, stem of nomu) + 会 (kai, gathering)\ncommon with coworkers and classmates\n\nkonban, shigoto no nomikai ga aru. -> there's a work drinking party tonight\n今晩、仕事の飲み会がある。\n\nverb stem + noun -> a new noun. same pattern with other nouns:\n+ kata 方 (way) -> way of (verb)ing: tabekata 食べ方 (way of eating), tsukaikata 使い方 (how to use), yomikata 読み方 (how to read)\n+ ba 場 (place) -> place where you (verb): noriba 乗り場 (boarding place), uriba 売り場 (sales floor)\n+ guchi 口 (opening) -> way to (verb): iriguchi 入り口 (entrance), deguchi 出口 (exit)\n+ kai 会 (gathering) -> gathering for (verb)ing: nomikai 飲み会 (drinking party)\n+ michi 道 (road) -> road for (verb)ing: kaerimichi 帰り道 (the way home)\n+ mono 物 (thing) -> thing you (verb): nomimono 飲み物 (drink), tabemono 食べ物 (food)"
+    },
+    {
+      "id": "a256296f",
+      "romaji": "mono",
+      "ja": "物",
+      "meaning": "thing (object, item)",
+      "notes": "takai mono o katta. -> i bought something expensive\n高い物を買った。\n\nverb stem + mono -> \"thing you (verb)\":\ntabemono 食べ物 (taberu) -> thing you eat -> food\nnomimono 飲み物 (nomu) -> thing you drink -> drink\nnorimono 乗り物 (noru) -> thing you ride -> vehicle\nkimono 着物 (kiru) -> thing you wear -> kimono\nyomimono 読み物 (yomu) -> thing you read -> reading material\nkaimono 買い物 (kau) -> thing you buy -> shopping\nwasuremono 忘れ物 (wasureru) -> thing you forgot -> something left behind\notoshimono 落とし物 (otosu) -> thing you dropped -> lost item\n\nnot to be confused with 者 (mono), a humble word for \"person\": tanaka to iu mono desu. -> i'm someone called tanaka"
     },
     {
       "id": "cc151f89",
       "romaji": "shitsumon",
       "ja": "質問",
       "meaning": "question",
-      "notes": ""
+      "notes": "shitsumon ga arimasu. -> i have a question\n質問があります。"
     },
     {
       "id": "6c4dcff7",
       "romaji": "hito",
       "ja": "人",
       "meaning": "person, people",
-      "notes": ""
+      "notes": "ano hito wa sensei desu. -> that person is a teacher\nあの人は先生です。"
     },
     {
       "id": "e447c837",
       "romaji": "te",
       "ja": "手",
       "meaning": "hand",
-      "notes": ""
+      "notes": "te o agete kudasai. -> please raise your hand\n手を上げてください。"
     },
     {
       "id": "36a4ce75",
       "romaji": "terebi",
       "ja": "テレビ",
       "meaning": "tv, television",
-      "notes": ""
+      "notes": "terebi o miru. -> i watch tv\nテレビを見る。"
     },
     {
       "id": "05388c35",
       "romaji": "onryou",
       "ja": "音量",
       "meaning": "volume (sound)",
-      "notes": ""
+      "notes": "terebi no onryou o ageru. -> i turn up the tv volume\nテレビの音量を上げる。"
     },
     {
       "id": "d381c19c",
       "romaji": "tomodachi",
       "ja": "友達",
       "meaning": "friend",
-      "notes": ""
+      "notes": "tomodachi to shokudou de taberu. -> i eat with a friend in the dining hall\n友達と食堂で食べる。"
     },
     {
-      "id": "8728be33",
-      "romaji": "tanjoubi purezento",
-      "ja": "誕生日プレゼント",
-      "meaning": "birthday present",
-      "notes": "誕生日 (tanjoubi, birthday) + プレゼント (purezento, present)"
+      "id": "6a2d2473",
+      "romaji": "tanjoubi",
+      "ja": "誕生日",
+      "meaning": "birthday",
+      "notes": "tanjoubi omedetou. -> happy birthday\ntanjoubi purezento (誕生日プレゼント) -> birthday present"
+    },
+    {
+      "id": "499b82b5",
+      "romaji": "purezento",
+      "ja": "プレゼント",
+      "meaning": "present, gift",
+      "notes": "from english \"present\"\ntomodachi ni purezento o ageru. -> i give a present to a friend"
     },
     {
       "id": "982b53aa",
       "romaji": "nimotsu",
       "ja": "荷物",
       "meaning": "luggage, bags",
-      "notes": ""
+      "notes": "nimotsu o motte kuru. -> i bring the luggage\n荷物を持って来る。"
     },
     {
       "id": "fd763c6b",
       "romaji": "konban",
       "ja": "今晩",
       "meaning": "tonight",
-      "notes": "temporal noun: works on its own as \"tonight\", no particle needed"
+      "notes": "temporal noun: works on its own as \"tonight\", no particle needed\n\nkonban, tenpura o taberu. -> tonight i'll eat tempura\n今晩、天ぷらを食べる。"
     },
     {
       "id": "7ebbb583",
       "romaji": "tenpura",
       "ja": "天ぷら",
       "meaning": "tempura",
-      "notes": ""
+      "notes": "tenpura wa oishii. -> tempura is tasty\n天ぷらはおいしい。"
     },
     {
       "id": "eceb1b31",
       "romaji": "koe",
       "ja": "声",
       "meaning": "voice",
-      "notes": ""
+      "notes": "ano hito wa koe ga ookii. -> that person has a loud voice\nあの人は声が大きい。"
     },
     {
       "id": "f949c804",
       "romaji": "inu",
       "ja": "犬",
       "meaning": "dog",
-      "notes": ""
+      "notes": "inu ga aruite iru. -> a dog is walking\n犬が歩いている。"
     },
     {
       "id": "6ce41d86",
       "romaji": "esa",
       "ja": "エサ",
       "meaning": "animal feed, pet food",
-      "notes": "also written 餌"
+      "notes": "also written 餌\n\ninu ni esa o yaru. -> i feed the dog\n犬にエサをやる。"
     },
     {
       "id": "0d75e8f2",
       "romaji": "hana",
       "ja": "花",
       "meaning": "flower",
-      "notes": ""
+      "notes": "tomodachi ni hana o ageru. -> i give flowers to a friend\n友達に花をあげる。"
     },
     {
       "id": "cb19f0b1",
       "romaji": "sakana",
       "ja": "魚",
       "meaning": "fish",
-      "notes": ""
+      "notes": "sakana o taberu. -> i eat fish\n魚を食べる。"
     },
     {
       "id": "ecce2d07",
       "romaji": "poteto",
       "ja": "ポテト",
       "meaning": "fries, chips",
-      "notes": "usually means french fries or potato chips\nthe vegetable itself is jagaimo (じゃがいも)"
+      "notes": "usually means french fries or potato chips\nthe vegetable itself is jagaimo (じゃがいも)\n\npoteto o tabemasu ka. -> will you eat fries?\nポテトを食べますか。"
+    },
+    {
+      "id": "27e91ab4",
+      "romaji": "hodou",
+      "ja": "歩道",
+      "meaning": "sidewalk, pavement",
+      "notes": "歩 (ho, walk) + 道 (dou, road)\nnot houdou 報道, which means news reporting\n\nhodou o aruku. -> i walk on the sidewalk\n歩道を歩く。"
+    },
+    {
+      "id": "94121372",
+      "romaji": "sanpo",
+      "ja": "散歩",
+      "meaning": "walk, stroll",
+      "notes": "becomes a verb with suru: sanpo suru 散歩する (go for a walk)\n\ninu to sanpo suru. -> i go for a walk with the dog\n犬と散歩する。"
+    },
+    {
+      "id": "03f92add",
+      "romaji": "sanpomichi",
+      "ja": "散歩道",
+      "meaning": "walking path, promenade",
+      "notes": "散歩 (sanpo, walk) + 道 (michi, road)\n\nkore wa watashi ga mainichi aruku sanpomichi desu. -> this is the path i walk every day\nこれは私が毎日歩く散歩道です。\n\naruku michi 歩く道 (two words) = \"the road (someone) walks\": the dictionary form describes the noun"
+    },
+    {
+      "id": "efea045f",
+      "romaji": "iriguchi",
+      "ja": "入り口",
+      "meaning": "entrance",
+      "notes": "iri (stem of iru 入る, enter) + kuchi 口 (mouth, opening) -> \"opening you enter by\"\nkuchi becomes guchi when joined on (a common sound change)\niru 入る here is an older verb for \"enter\"; today hairu 入る is used, written with the same kanji\n\niriguchi wa doko desu ka. -> where is the entrance?\n入り口はどこですか。"
+    },
+    {
+      "id": "6dfa33cf",
+      "romaji": "deguchi",
+      "ja": "出口",
+      "meaning": "exit",
+      "notes": "de (stem of deru 出る, go out) + kuchi 口 (opening) -> \"opening you go out by\"\nkuchi becomes guchi when joined on\n\ndeguchi wa achira desu. -> the exit is over there\n出口はあちらです。"
+    },
+    {
+      "id": "33d28428",
+      "romaji": "kaerimichi",
+      "ja": "帰り道",
+      "meaning": "the way home",
+      "notes": "kaeri (stem of kaeru 帰る, return home) + michi 道 (road) -> \"road you return on\"\n\nkaerimichi ni sanpo suru. -> i take a walk on the way home\n帰り道に散歩する。"
     }
   ],
   "verbs": [
@@ -302,6 +365,14 @@
       "ja": "ござる",
       "meaning": "be, exist (very formal)",
       "notes": "kochira ni gozaimasu\nこちらにございます\n(it is over here)\n\nmostly heard as gozaimasu, e.g. arigatou gozaimasu",
+      "type": "godan"
+    },
+    {
+      "id": "dd17258c",
+      "romaji": "nomu",
+      "ja": "飲む",
+      "meaning": "drink",
+      "notes": "mizu o nomu. -> i drink water\n水を飲む。\n\nstem + ni iku = go (somewhere) to do something:\nnomi ni iku. -> go out drinking\n飲みに行く。\nworks with any verb: tabe ni iku (go to eat), kai ni iku (go to buy)",
       "type": "godan"
     }
   ],
