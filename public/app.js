@@ -53,6 +53,11 @@ const CATEGORIES = {
     types: [],
     columns: [{ slots: [["base", "Word"]] }],
   },
+  adverbs: {
+    label: "Adverbs",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
 };
 
 // Flat list of a category's slots, left to right:

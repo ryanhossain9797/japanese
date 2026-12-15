@@ -103,6 +103,7 @@ const CATEGORIES = [
   },
   { key: "particles", label: "Particles", groups: [[null, null]] },
   { key: "questions", label: "Question words", groups: [[null, null]] },
+  { key: "adverbs", label: "Adverbs", groups: [[null, null]] },
 ];
 
 // ---- HTML ----------------------------------------------------------------------

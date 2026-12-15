@@ -286,6 +286,13 @@
       "ja": "声優",
       "meaning": "voice actor",
       "notes": "声 (sei, the on reading of koe = voice) + 優 (yuu, the same 優 as haiyuu 俳優)\n\nkono anime no seiyuu wa yuumei da. -> this anime's voice actors are famous\nこのアニメの声優は有名だ。"
+    },
+    {
+      "id": "b1a93f08",
+      "romaji": "kanji",
+      "ja": "感じ",
+      "meaning": "feeling, impression, vibe",
+      "notes": "from kanjiru 感じる (to feel); the word before it says what kind of feel\n\nii kanji. -> good vibe / going well / looks nice\nいい感じ。\nkonna kanji de ii? -> is it okay like this?\nこんな感じでいい？\nsonna kanji. -> yeah, something like that / roughly\nそんな感じ。\nshizen na kanji -> a natural feel\n自然な感じ\nkono heya wa akarui kanji ga suru. -> this room feels bright\nこの部屋は明るい感じがする。\n(kanji ga suru = give a feeling of, \"feels ...\")\n\nsame sound, different words:\n漢字 kanji = chinese characters\n幹事 kanji = organiser of a party or event (e.g. the nomikai)"
     }
   ],
   "verbs": [
@@ -482,6 +489,30 @@
       "meaning": "difficult, hard",
       "notes": "long ii at the end: muzukashii, not muzukashi\n\nnihongo wa muzukashii. -> japanese is difficult\n日本語は難しい。\nkono tesuto wa muzukashikatta. -> this test was hard\nこのテストは難しかった。\n\nopposite: yasashii 易しい (easy) or kantan 簡単 (simple, a na-adjective)",
       "type": "i"
+    },
+    {
+      "id": "8d10a1c9",
+      "romaji": "futsuu",
+      "ja": "普通",
+      "meaning": "normal, ordinary, usual",
+      "notes": "also a noun, so before another noun it usually takes no, not na:\nfutsuu no hito -> an ordinary person\n普通の人\n\nfutsuu wa = usually:\nfutsuu wa densha de iku. -> i usually go by train\n普通は電車で行く。\n\ncasual: futsuu ni = normally, just; also \"honestly, pretty\" in slang\nfutsuu ni oishii. -> it's genuinely tasty (better than expected)\n普通においしい。\n\non trains: futsuu 普通 = local train (stops everywhere)",
+      "type": "na"
+    },
+    {
+      "id": "12aeeba2",
+      "romaji": "shizen",
+      "ja": "自然",
+      "meaning": "natural; nature",
+      "notes": "as a na-adjective = natural:\nshizen na kanji -> a natural feel\n自然な感じ\nshizen ni warau. -> smile naturally\n自然に笑う。\n\nas a noun = nature:\nshizen ga suki desu. -> i like nature\n自然が好きです。\n\nopposite: fushizen 不自然 (unnatural)",
+      "type": "na"
+    },
+    {
+      "id": "2571b80e",
+      "romaji": "heiki",
+      "ja": "平気",
+      "meaning": "fine, okay, unbothered",
+      "notes": "close to daijoubu 大丈夫, but with a feel of \"it doesn't bother me\"\n\ndaijoubu? -- heiki da yo. -> are you okay? -- i'm fine.\n大丈夫？ー 平気だよ。\nkarai no heiki? -> are you okay with spicy food?\n辛いの平気？\n\nzenzen heiki! -> totally fine / no worries at all\n全然平気！\ngomen, okureta! -- zenzen heiki! -> sorry i'm late! -- no worries at all!\nごめん、遅れた！ー 全然平気！",
+      "type": "na"
     }
   ],
   "particles": [
@@ -507,6 +538,15 @@
       "ja": "どう",
       "meaning": "how; what about",
       "notes": "asks for an opinion or a state:\nkono taburetto wa dou desu ka. -> how is this tablet? / what do you think of this tablet?\nこのタブレットはどうですか。\n\ndou shita no? -> what happened? / what's wrong?\nどうしたの？\ndou yatte iku no? -> how do you get there?\nどうやって行くの？\n\npolite version: ikaga いかが\nocha wa ikaga desu ka. -> would you like some tea?\nお茶はいかがですか。\n\npart of the ko-so-a-do set: kou (like this), sou (like that), aa (like that, over there), dou (how)"
+    }
+  ],
+  "adverbs": [
+    {
+      "id": "07ede877",
+      "romaji": "zenzen",
+      "ja": "全然",
+      "meaning": "(not) at all; totally",
+      "notes": "traditionally with a negative = not at all:\nzenzen wakaranai. -> i don't understand at all\n全然分からない。\nzenzen tabete inai. -> i haven't eaten at all\n全然食べていない。\n\ncasual, with a positive = totally, completely:\nzenzen heiki. -> totally fine\n全然平気。\nzenzen ii yo. -> totally fine / no worries\n全然いいよ。\n\non its own as a reply: zenzen! -> not at all! (e.g. to \"am i bothering you?\")"
     }
   ]
 }
