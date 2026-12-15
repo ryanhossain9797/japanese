@@ -2,7 +2,7 @@
 //
 // Revealing a form plays its rule: the form it's built from appears with the
 // rule above it, the part that changes is struck out and collapses, the new
-// ending types in, and then the finished form stays with the rule underneath.
+// ending types in, and then the finished form stays, with the rule still above.
 
 const STEP = { rule: 650, drop: 450, perChar: 55, settle: 250 };
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -36,9 +36,8 @@ function line(from, to, className, lang) {
 
 function finish(button) {
   const { toR, toJ, rule } = button.dataset;
-  button.replaceChildren(el("span", "r", toR));
+  button.replaceChildren(el("span", "rule", rule), el("span", "r", toR));
   if (toJ) button.append(el("span", "j", toJ));
-  if (rule) button.append(el("span", "rule-caption", rule));
   button.classList.remove("hidden-form", "animating");
   button.classList.add("revealed");
 }
@@ -52,7 +51,7 @@ async function reveal(button) {
 
   const lines = [line(fromR, toR, "r")];
   if (toJ) lines.push(line(fromJ, toJ, "j", "ja"));
-  button.replaceChildren(el("span", "rule-banner", rule), ...lines.map((l) => l.row));
+  button.replaceChildren(el("span", "rule", rule), ...lines.map((l) => l.row));
 
   await sleep(STEP.rule);
   for (const l of lines) l.drops.forEach((d) => d.classList.add("gone"));

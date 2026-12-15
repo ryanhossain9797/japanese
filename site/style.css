@@ -153,23 +153,18 @@ button.form { cursor: pointer; }
 .hidden-form > * { filter: blur(6px); user-select: none; }
 .hidden-form:hover { border-color: var(--accent); }
 .revealed { border-color: color-mix(in srgb, var(--add) 45%, var(--border)); }
-.rule-caption {
-  margin-top: 0.3em;
+/* The rule sits on top in every state: blurred, animating and revealed. */
+.rule {
   font-size: 0.7em;
+  line-height: 1.3;
   color: var(--muted);
   white-space: normal;
+  margin-bottom: 0.25em;
 }
 
 /* ---- Reveal animation ---- */
 .animating { border-color: var(--accent); }
-.rule-banner {
-  font-size: 0.72em;
-  color: var(--accent);
-  font-weight: 600;
-  white-space: normal;
-  margin-bottom: 0.2em;
-  animation: banner-in 0.3s ease-out both;
-}
+.animating .rule { color: var(--accent); animation: banner-in 0.3s ease-out both; }
 @keyframes banner-in { from { opacity: 0; transform: translateY(-4px); } }
 
 .anim-line { display: inline-flex; white-space: pre; }

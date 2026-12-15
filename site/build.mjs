@@ -108,7 +108,9 @@ const formText = (p) =>
   `<span class="r">${esc(p.romaji)}</span>${p.ja ? `<span class="j" lang="ja">${esc(p.ja)}</span>` : ""}`;
 
 // One cell of the grid: the dictionary form as is, or a blurred form button
-// carrying what reveal.js needs to animate it.
+// carrying what reveal.js needs to animate it. The button has the same layout
+// blurred, animating and revealed (rule on top, then romaji, then Japanese),
+// so it never changes size or shape.
 function cell(entry, forms, derive, slot) {
   if (slot === null) return `<td></td>`;
   const value = (s) => (s === "word" ? entry : forms[s.split(".")[0]][s.split(".")[1]]);
@@ -122,7 +124,7 @@ function cell(entry, forms, derive, slot) {
   return `<td><button type="button" class="form hidden-form"
     data-from-r="${esc(from.romaji)}" data-from-j="${esc(from.ja)}"
     data-to-r="${esc(to.romaji)}" data-to-j="${esc(to.ja)}"
-    data-rule="${esc(rule)}" aria-label="Reveal form">${formText(to)}</button></td>`;
+    data-rule="${esc(rule)}" aria-label="Reveal form"><span class="rule">${esc(rule)}</span>${formText(to)}</button></td>`;
 }
 
 function formsGrid(cat, entry) {
