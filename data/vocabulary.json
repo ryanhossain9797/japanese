@@ -251,6 +251,41 @@
       "ja": "近く",
       "meaning": "nearby, the vicinity",
       "notes": "comes from the い-adjective chikai 近い (near): chika + ku, used as a noun\n\neki no chikaku ni sunde iru. -> i live near the station\n駅の近くに住んでいる。\nchikaku no konbini ni iku. -> i go to the nearby convenience store\n近くのコンビニに行く。\n\ncompare:\neki no chikaku -> the station's vicinity (noun, takes no)\n駅の近く\neki ni chikai -> close to the station (adjective, takes ni)\n駅に近い\n\nopposite: tooku 遠く (far away, the distance), from tooi 遠い"
+    },
+    {
+      "id": "9d953247",
+      "romaji": "omocha",
+      "ja": "おもちゃ",
+      "meaning": "toy",
+      "notes": "usually written in kana; the kanji 玩具 is also read gangu (formal: toys as a product category)\n\nkodomo ga omocha de asonde iru. -> the child is playing with a toy\n子供がおもちゃで遊んでいる。\n\nde marks the thing you use: omocha de asobu = play with a toy"
+    },
+    {
+      "id": "4d154053",
+      "romaji": "denki",
+      "ja": "電気",
+      "meaning": "electricity; the lights",
+      "notes": "also used for the lights in a room:\ndenki o tsukete. -> turn on the light\n電気をつけて。\ndenki o keshite. -> turn off the light\n電気を消して。\n(tsukete, keshite: te-forms of tsukeru and kesu, used as requests)\n\ndenki + ya 屋 (shop) = denkiya 電気屋: electronics store (casually also an electrician)\ndenkiya de terebi o katta. -> i bought a tv at the electronics store\n電気屋でテレビを買った。\n\n-ya 屋 = the shop that sells it (or the person who runs it):\nhon'ya 本屋 (bookshop), pan'ya パン屋 (bakery), sakanaya 魚屋 (fishmonger),\nhanaya 花屋 (florist), kusuriya 薬屋 (pharmacy), yaoya 八百屋 (greengrocer)\nalso a type of person: hazukashigariya 恥ずかしがり屋 (shy person), ganbariya 頑張り屋 (hard worker)"
+    },
+    {
+      "id": "1541587c",
+      "romaji": "itoko",
+      "ja": "いとこ",
+      "meaning": "cousin",
+      "notes": "usually written in kana; the kanji changes with age and gender:\n従兄 (older male), 従弟 (younger male), 従姉 (older female), 従妹 (younger female)\n\nitoko wa toukyou ni sunde iru. -> my cousin lives in tokyo\nいとこは東京に住んでいる。"
+    },
+    {
+      "id": "fbee75eb",
+      "romaji": "haiyuu",
+      "ja": "俳優",
+      "meaning": "actor",
+      "notes": "actress: joyuu 女優 (女 jo = woman)\n\nsuki na haiyuu wa dare desu ka. -> who's your favourite actor?\n好きな俳優は誰ですか。"
+    },
+    {
+      "id": "8382c0a3",
+      "romaji": "seiyuu",
+      "ja": "声優",
+      "meaning": "voice actor",
+      "notes": "声 (sei, the on reading of koe = voice) + 優 (yuu, the same 優 as haiyuu 俳優)\n\nkono anime no seiyuu wa yuumei da. -> this anime's voice actors are famous\nこのアニメの声優は有名だ。"
     }
   ],
   "verbs": [
@@ -405,6 +440,22 @@
       "meaning": "see, look, watch",
       "notes": "terebi o miru. -> i watch tv\nテレビを見る。\n\nte-form + miru = try doing (do it and see how it is); here miru means \"try\", not \"see\"\ntabete miru. -> try eating it\n食べてみる。\n\nmite miru = try looking, have a look (miru twice)\nstem + tai = want to; tai conjugates like an i-adjective (past: takatta)\nmite miru -> mite mitai (want to have a look) -> mite mitakatta (wanted to have a look)\nichido fujisan o mite mitakatta. -> i'd always wanted to see mt fuji, just once\n一度富士山を見てみたかった。",
       "type": "ichidan"
+    },
+    {
+      "id": "8b0efad1",
+      "romaji": "tsukeru",
+      "ja": "つける",
+      "meaning": "turn on, switch on; attach",
+      "notes": "te-form on its own = casual request (short for te kudasai):\ndenki o tsukete. -> turn on the light\n電気をつけて。\ndenki o tsukete kudasai. -> please turn on the light\n電気をつけてください。\n\nkanji: 点ける for lights, 付ける for attach; often just kana\n\npartner: tsuku つく (godan) = come on by itself, takes ga\ndenki o tsukeru (i turn the light on) / denki ga tsuku (the light comes on)",
+      "type": "ichidan"
+    },
+    {
+      "id": "25b62351",
+      "romaji": "kesu",
+      "ja": "消す",
+      "meaning": "turn off; erase; put out (a fire)",
+      "notes": "te-form on its own = casual request (short for te kudasai):\ndenki o keshite. -> turn off the light\n電気を消して。\nterebi o keshite kudasai. -> please turn off the tv\nテレビを消してください。\n\npartner: kieru 消える (ichidan) = go out, disappear by itself, takes ga\ndenki ga kieta. -> the light went out\n電気が消えた。",
+      "type": "godan"
     }
   ],
   "adjectives": [
@@ -423,6 +474,39 @@
       "meaning": "far, distant",
       "notes": "the place you're far from takes kara (or ni):\neki kara tooi. -> it's far from the station\n駅から遠い。\n\nkaisha wa chotto tooi desu. -> the office is a bit far\n会社はちょっと遠いです。\n\nku form as a noun: tooku 遠く (the distance, far away)\ntooku ni yama ga mieru. -> i can see mountains in the distance\n遠くに山が見える。\n\nopposite: chikai 近い",
       "type": "i"
+    },
+    {
+      "id": "3d605ab0",
+      "romaji": "muzukashii",
+      "ja": "難しい",
+      "meaning": "difficult, hard",
+      "notes": "long ii at the end: muzukashii, not muzukashi\n\nnihongo wa muzukashii. -> japanese is difficult\n日本語は難しい。\nkono tesuto wa muzukashikatta. -> this test was hard\nこのテストは難しかった。\n\nopposite: yasashii 易しい (easy) or kantan 簡単 (simple, a na-adjective)",
+      "type": "i"
+    }
+  ],
+  "particles": [
+    {
+      "id": "be635b8c",
+      "romaji": "kara",
+      "ja": "から",
+      "meaning": "from; because",
+      "notes": "after a place or time = from:\ngakkou kara kaetta. -> i came back from school\n学校から帰った。\nkuji kara shigoto ga aru. -> i have work from nine\n九時から仕事がある。\n\nafter a reason (a full sentence) = because, so:\name ga futte iru kara, ikanai. -> it's raining, so i'm not going\n雨が降っているから、行かない。\n\npairs with made: eki kara gakkou made aruku. -> walk from the station to school\n駅から学校まで歩く。"
+    },
+    {
+      "id": "1f2136f1",
+      "romaji": "made",
+      "ja": "まで",
+      "meaning": "until; up to, as far as",
+      "notes": "after a time = until:\ngoji made hataraku. -> i work until five\n五時まで働く。\n\nafter a place = up to, as far as:\neki made aruku. -> i walk to the station (all the way there)\n駅まで歩く。\n\npairs with kara: kuji kara goji made -> from nine to five\n九時から五時まで"
+    }
+  ],
+  "questions": [
+    {
+      "id": "0de5b59d",
+      "romaji": "dou",
+      "ja": "どう",
+      "meaning": "how; what about",
+      "notes": "asks for an opinion or a state:\nkono taburetto wa dou desu ka. -> how is this tablet? / what do you think of this tablet?\nこのタブレットはどうですか。\n\ndou shita no? -> what happened? / what's wrong?\nどうしたの？\ndou yatte iku no? -> how do you get there?\nどうやって行くの？\n\npolite version: ikaga いかが\nocha wa ikaga desu ka. -> would you like some tea?\nお茶はいかがですか。\n\npart of the ko-so-a-do set: kou (like this), sou (like that), aa (like that, over there), dou (how)"
     }
   ]
 }

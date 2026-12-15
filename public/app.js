@@ -43,6 +43,16 @@ const CATEGORIES = {
     polite: true,
     columns: [{ slots: tenseSlots("base", "past", "negative", "pastNegative") }],
   },
+  particles: {
+    label: "Particles",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
+  questions: {
+    label: "Question words",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
 };
 
 // Flat list of a category's slots, left to right:

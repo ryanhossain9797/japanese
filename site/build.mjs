@@ -97,6 +97,8 @@ const CATEGORIES = [
       ["Polite", "polite.base", "polite.past", "polite.negative", "polite.pastNegative"],
     ],
   },
+  { key: "particles", label: "Particles", groups: [[null, null]] },
+  { key: "questions", label: "Question words", groups: [[null, null]] },
 ];
 
 // ---- HTML ----------------------------------------------------------------------
