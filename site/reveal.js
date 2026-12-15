@@ -40,12 +40,18 @@ function finish(button) {
   if (toJ) button.append(el("span", "j", toJ));
   button.classList.remove("hidden-form", "animating");
   button.classList.add("revealed");
+  button.removeAttribute("aria-label"); // let screen readers read the form
+  button._run = null; // stops an animation still in progress
 }
 
 async function reveal(button) {
   if (button.classList.contains("animating")) return;
   if (reduceMotion) return finish(button);
   const { fromR, fromJ, toR, toJ, rule } = button.dataset;
+  // This run's token: if anything else finishes or restarts the button, the
+  // token changes and this run stops at its next step.
+  const run = (button._run = {});
+  const step = async (ms) => { await sleep(ms); return button._run === run; };
   button.classList.remove("hidden-form", "revealed");
   button.classList.add("animating");
 
@@ -53,15 +59,15 @@ async function reveal(button) {
   if (toJ) lines.push(line(fromJ, toJ, "j", "ja"));
   button.replaceChildren(el("span", "rule", rule), ...lines.map((l) => l.row));
 
-  await sleep(STEP.rule);
+  if (!(await step(STEP.rule))) return;
   for (const l of lines) l.drops.forEach((d) => d.classList.add("gone"));
-  await sleep(lines.some((l) => l.drops.length) ? STEP.drop : 0);
+  if (!(await step(lines.some((l) => l.drops.length) ? STEP.drop : 0))) return;
   const longest = Math.max(...lines.map((l) => l.adds.length));
   for (let i = 0; i < longest; i++) {
     for (const l of lines) l.adds[i]?.classList.add("in");
-    await sleep(STEP.perChar);
+    if (!(await step(STEP.perChar))) return;
   }
-  await sleep(STEP.settle);
+  if (!(await step(STEP.settle))) return;
   finish(button);
 }
 

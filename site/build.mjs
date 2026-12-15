@@ -24,6 +24,10 @@ const conjugate = sandbox.conjugate;
 
 const vocab = JSON.parse(readFileSync(join(ROOT, "data", "vocabulary.json"), "utf8"));
 
+// Anything that would make the page silently wrong or incomplete. The build
+// fails on these (so the deploy does too) instead of publishing a gap.
+const problems = [];
+
 // ---- Derivations -------------------------------------------------------------
 // How each form is reached: which form it's built from, and the rule.
 // `explain` names a rule from conjugate()'s explanation (so exceptions like
@@ -120,9 +124,14 @@ function cell(entry, forms, derive, slot) {
   const how = derive[slot];
   const from = value(how.from);
   const to = value(slot);
-  const rule = how.explain
-    ? forms.explain.find((x) => x.form === how.explain)?.rule ?? ""
-    : how.rule;
+  let rule = how.rule;
+  if (how.explain) {
+    rule = forms.explain.find((x) => x.form === how.explain)?.rule;
+    if (rule == null) {
+      problems.push(`${entry.romaji}: conjugate.js has no "${how.explain}" rule (for ${slot})`);
+      rule = "";
+    }
+  }
   return `<td><button type="button" class="form hidden-form"
     data-from-r="${esc(from.romaji)}" data-from-j="${esc(from.ja)}"
     data-to-r="${esc(to.romaji)}" data-to-j="${esc(to.ja)}"
@@ -164,6 +173,22 @@ const sections = CATEGORIES.map((cat) => {
   }).join("");
   return `<section id="${cat.key}" class="category"><h2>${cat.label} <span class="count">${all.length}</span></h2>${groups || `<p class="muted">No words yet.</p>`}</section>`;
 }).join("");
+
+// Every data category is shown, and every word lands in one of its groups.
+for (const key of Object.keys(vocab)) {
+  if (!CATEGORIES.some((c) => c.key === key)) problems.push(`category "${key}" isn't in the site's CATEGORIES`);
+}
+for (const cat of CATEGORIES) {
+  const types = cat.groups.map(([type]) => type);
+  if (types.includes(null)) continue;
+  for (const e of vocab[cat.key] ?? []) {
+    if (!types.includes(e.type)) problems.push(`${cat.key}: ${e.romaji} has type "${e.type}", which has no group`);
+  }
+}
+if (problems.length) {
+  console.error(`Not building: the page would be incomplete.\n  ${problems.join("\n  ")}`);
+  process.exit(1);
+}
 
 const total = CATEGORIES.reduce((n, c) => n + (vocab[c.key]?.length ?? 0), 0);
 const built = new Date().toISOString().slice(0, 10);
