@@ -1,18 +1,74 @@
 {
   "nouns": [
     {
-      "id": "8c3366fb",
-      "romaji": "shokudou",
-      "ja": "食堂",
-      "meaning": "dining hall",
-      "notes": "also used for: cafeteria, canteen\n\ngakkou no shokudou de hirugohan o taberu\n学校の食堂で昼ご飯を食べる\n(eat lunch in the school dining hall)"
+      "id": "6c4dcff7",
+      "romaji": "hito",
+      "ja": "人",
+      "meaning": "person, people",
+      "notes": "ano hito wa sensei desu. -> that person is a teacher\nあの人は先生です。"
     },
     {
-      "id": "8b440ea6",
-      "romaji": "kaidan",
-      "ja": "階段",
-      "meaning": "stairs",
-      "notes": "kaidan o agaru. -> go up the stairs\n階段を上がる。"
+      "id": "d381c19c",
+      "romaji": "tomodachi",
+      "ja": "友達",
+      "meaning": "friend",
+      "notes": "tomodachi to shokudou de taberu. -> i eat with a friend in the dining hall\n友達と食堂で食べる。"
+    },
+    {
+      "id": "1541587c",
+      "romaji": "itoko",
+      "ja": "いとこ",
+      "meaning": "cousin",
+      "notes": "usually written in kana; the kanji changes with age and gender:\n従兄 (older male), 従弟 (younger male), 従姉 (older female), 従妹 (younger female)\n\nitoko wa toukyou ni sunde iru. -> my cousin lives in tokyo\nいとこは東京に住んでいる。"
+    },
+    {
+      "id": "fbee75eb",
+      "romaji": "haiyuu",
+      "ja": "俳優",
+      "meaning": "actor",
+      "notes": "actress: joyuu 女優 (女 jo = woman)\n\nsuki na haiyuu wa dare desu ka. -> who's your favourite actor?\n好きな俳優は誰ですか。"
+    },
+    {
+      "id": "8382c0a3",
+      "romaji": "seiyuu",
+      "ja": "声優",
+      "meaning": "voice actor",
+      "notes": "声 (sei, the on reading of koe = voice) + 優 (yuu, the same 優 as haiyuu 俳優)\n\nkono anime no seiyuu wa yuumei da. -> this anime's voice actors are famous\nこのアニメの声優は有名だ。"
+    },
+    {
+      "id": "eceb1b31",
+      "romaji": "koe",
+      "ja": "声",
+      "meaning": "voice",
+      "notes": "ano hito wa koe ga ookii. -> that person has a loud voice\nあの人は声が大きい。"
+    },
+    {
+      "id": "e447c837",
+      "romaji": "te",
+      "ja": "手",
+      "meaning": "hand",
+      "notes": "te o agete kudasai. -> please raise your hand\n手を上げてください。"
+    },
+    {
+      "id": "63f8c155",
+      "romaji": "kinou",
+      "ja": "昨日",
+      "meaning": "yesterday",
+      "notes": "kinou tomodachi ni aimashita. -> i met a friend yesterday\n昨日友達に会いました。\n\nthe verb goes in the past: kinou wa ame deshita. -> it rained yesterday\n昨日は雨でした。\n\n昨 means previous; the formal reading is sakujitsu\nkyou (今日) = today, ashita (明日) = tomorrow"
+    },
+    {
+      "id": "f2e24ea9",
+      "romaji": "kyou",
+      "ja": "今日",
+      "meaning": "today",
+      "notes": "kyou wa samui desu. -> it's cold today\n今日は寒いです。\n\nno particle needed for time: kyou eiga o mimasu. -> i'll watch a movie today\n今日映画を見ます。\n\n今日 is a special reading: 今 (ima, now) + 日 (hi, day), but read kyou\nkinou (昨日) = yesterday, ashita (明日) = tomorrow"
+    },
+    {
+      "id": "1b47e2f9",
+      "romaji": "ashita",
+      "ja": "明日",
+      "meaning": "tomorrow",
+      "notes": "ashita gakkou ni ikimasu. -> i'm going to school tomorrow\n明日学校に行きます。\n\ntime words like ashita, kyou and kinou usually take no particle (not ashita ni)\nmata ashita! -> see you tomorrow!\nまた明日！\n\nkinou (昨日) = yesterday, kyou (今日) = today\nashita is also spelled あした; the formal reading is asu"
     },
     {
       "id": "8130b5ca",
@@ -22,6 +78,62 @@
       "notes": "temporal noun: works on its own as \"recently\", no particle needed\n\nsaikin, yasai no nedan ga agatta. -> recently, vegetable prices went up\n最近、野菜の値段が上がった。"
     },
     {
+      "id": "4b484224",
+      "romaji": "asa",
+      "ja": "朝",
+      "meaning": "morning",
+      "notes": "asa gohan o tabemasu. -> i eat breakfast\n朝ご飯を食べます。\n(asa gohan = breakfast, literally morning rice)\n\nmainichi asa hashirimasu. -> i run every morning\n毎日朝走ります。\n\nkesa (今朝) = this morning\nohayou gozaimasu = good morning"
+    },
+    {
+      "id": "4d8d5053",
+      "romaji": "gozen",
+      "ja": "午前",
+      "meaning": "a.m., morning (before noon)",
+      "notes": "gozen juuji ni hajimarimasu. -> it starts at 10 a.m.\n午前十時に始まります。\n\ngozen goes before the time, unlike english a.m.\ngozenchuu (午前中) = during the morning"
+    },
+    {
+      "id": "56960d6e",
+      "romaji": "hiru",
+      "ja": "昼",
+      "meaning": "noon, midday; daytime",
+      "notes": "hiru gohan = lunch\n昼ご飯\n\nohiru ni aimashou. -> let's meet at noon\nお昼に会いましょう。\n(ohiru, with o-, is the common spoken form)\n\nhiruma (昼間) = during the day\nkonnichiwa is the daytime greeting"
+    },
+    {
+      "id": "a7db8b69",
+      "romaji": "gogo",
+      "ja": "午後",
+      "meaning": "p.m., afternoon",
+      "notes": "gogo sanji ni aimashou. -> let's meet at 3 p.m.\n午後三時に会いましょう。\n\nkyou no gogo = this afternoon\n今日の午後\n\ngo (午) is the old name for noon: gozen = before noon, gogo = after noon"
+    },
+    {
+      "id": "38ad93d9",
+      "romaji": "yuugata",
+      "ja": "夕方",
+      "meaning": "evening, late afternoon (around sunset)",
+      "notes": "yuugata ni kaerimasu. -> i'll be back in the evening\n夕方に帰ります。\n\nthe time between hiru and yoru, roughly 4 to 7 pm\nyuuhi (夕日) = the setting sun"
+    },
+    {
+      "id": "e6cdf892",
+      "romaji": "ban",
+      "ja": "晩",
+      "meaning": "evening, night (after work until bed)",
+      "notes": "mostly used in set words:\nkonban (今晩) = tonight; konbanwa = good evening\nban gohan (晩ご飯) = dinner\nmaiban (毎晩) = every evening\nasa kara ban made = from morning till night (all day long)\n\nmaiban terebi o mimasu. -> i watch tv every evening\n毎晩テレビを見ます。\n\nban vs yoru: ban is the evening as part of your day (dinner to bed); yoru (夜) is the general word for night, including late night\n3 a.m. is yoru, never ban; when unsure, yoru is the safe choice"
+    },
+    {
+      "id": "fd763c6b",
+      "romaji": "konban",
+      "ja": "今晩",
+      "meaning": "tonight",
+      "notes": "temporal noun: works on its own as \"tonight\", no particle needed\n\nkonban, tenpura o taberu. -> tonight i'll eat tempura\n今晩、天ぷらを食べる。"
+    },
+    {
+      "id": "e9a6cda2",
+      "romaji": "yoru",
+      "ja": "夜",
+      "meaning": "night",
+      "notes": "yoru wa shizuka desu. -> it's quiet at night\n夜は静かです。\n\nyoru osoku = late at night\n夜遅く\n\nban (晩) also means evening/night; konban (今晩) = tonight, konbanwa = good evening\nkonya (今夜) = tonight too"
+    },
+    {
       "id": "d1031a6e",
       "romaji": "yasai",
       "ja": "野菜",
@@ -29,39 +141,25 @@
       "notes": "mainichi yasai o taberu. -> i eat vegetables every day\n毎日野菜を食べる。"
     },
     {
-      "id": "603cb6a2",
-      "romaji": "nedan",
-      "ja": "値段",
-      "meaning": "price",
-      "notes": "kono hon no nedan wa takai. -> this book's price is high\nこの本の値段は高い。"
+      "id": "cb19f0b1",
+      "romaji": "sakana",
+      "ja": "魚",
+      "meaning": "fish",
+      "notes": "sakana o taberu. -> i eat fish\n魚を食べる。"
     },
     {
-      "id": "66c19135",
-      "romaji": "tesuto",
-      "ja": "テスト",
-      "meaning": "test",
-      "notes": "ashita tesuto ga aru. -> there's a test tomorrow\n明日テストがある。"
+      "id": "7ebbb583",
+      "romaji": "tenpura",
+      "ja": "天ぷら",
+      "meaning": "tempura",
+      "notes": "tenpura wa oishii. -> tempura is tasty\n天ぷらはおいしい。"
     },
     {
-      "id": "ccb1ac46",
-      "romaji": "tensuu",
-      "ja": "点数",
-      "meaning": "score, points",
-      "notes": "tesuto no tensuu ga agatta. -> my test score went up\nテストの点数が上がった。"
-    },
-    {
-      "id": "57e3d0a8",
-      "romaji": "ame",
-      "ja": "雨",
-      "meaning": "rain",
-      "notes": "ame ga futte iru. -> it's raining\n雨が降っている。"
-    },
-    {
-      "id": "ae235b71",
-      "romaji": "shigoto",
-      "ja": "仕事",
-      "meaning": "work, job",
-      "notes": "shigoto ni iku. -> i go to work\n仕事に行く。"
+      "id": "ecce2d07",
+      "romaji": "poteto",
+      "ja": "ポテト",
+      "meaning": "fries, chips",
+      "notes": "usually means french fries or potato chips\nthe vegetable itself is jagaimo (じゃがいも)\n\npoteto o tabemasu ka. -> will you eat fries?\nポテトを食べますか。"
     },
     {
       "id": "68702981",
@@ -78,95 +176,18 @@
       "notes": "飲み (nomi, stem of nomu) + 会 (kai, gathering)\ncommon with coworkers and classmates\n\nkonban, shigoto no nomikai ga aru. -> there's a work drinking party tonight\n今晩、仕事の飲み会がある。\n\nverb stem + noun -> a new noun. same pattern with other nouns:\n+ kata 方 (way) -> way of (verb)ing: tabekata 食べ方 (way of eating), tsukaikata 使い方 (how to use), yomikata 読み方 (how to read)\n+ ba 場 (place) -> place where you (verb): noriba 乗り場 (boarding place), uriba 売り場 (sales floor)\n+ guchi 口 (opening) -> way to (verb): iriguchi 入り口 (entrance), deguchi 出口 (exit)\n+ kai 会 (gathering) -> gathering for (verb)ing: nomikai 飲み会 (drinking party)\n+ michi 道 (road) -> road for (verb)ing: kaerimichi 帰り道 (the way home)\n+ mono 物 (thing) -> thing you (verb): nomimono 飲み物 (drink), tabemono 食べ物 (food)"
     },
     {
-      "id": "a256296f",
-      "romaji": "mono",
-      "ja": "物",
-      "meaning": "thing (object, item)",
-      "notes": "takai mono o katta. -> i bought something expensive\n高い物を買った。\n\nverb stem + mono -> \"thing you (verb)\":\ntabemono 食べ物 (taberu) -> thing you eat -> food\nnomimono 飲み物 (nomu) -> thing you drink -> drink\nnorimono 乗り物 (noru) -> thing you ride -> vehicle\nkimono 着物 (kiru) -> thing you wear -> kimono\nyomimono 読み物 (yomu) -> thing you read -> reading material\nkaimono 買い物 (kau) -> thing you buy -> shopping\nwasuremono 忘れ物 (wasureru) -> thing you forgot -> something left behind\notoshimono 落とし物 (otosu) -> thing you dropped -> lost item\n\nnot to be confused with 者 (mono), a humble word for \"person\": tanaka to iu mono desu. -> i'm someone called tanaka"
+      "id": "aa3ff609",
+      "romaji": "osara",
+      "ja": "お皿",
+      "meaning": "plate, dish",
+      "notes": "sara (皿) with the polite o- prefix; osara is the usual everyday word\nosara o aratte kudasai. -> please wash the dishes\nお皿を洗ってください。\n\nhitosara = one plate (counting servings)\n一皿"
     },
     {
-      "id": "cc151f89",
-      "romaji": "shitsumon",
-      "ja": "質問",
-      "meaning": "question",
-      "notes": "shitsumon ga arimasu. -> i have a question\n質問があります。"
-    },
-    {
-      "id": "6c4dcff7",
-      "romaji": "hito",
-      "ja": "人",
-      "meaning": "person, people",
-      "notes": "ano hito wa sensei desu. -> that person is a teacher\nあの人は先生です。"
-    },
-    {
-      "id": "e447c837",
-      "romaji": "te",
-      "ja": "手",
-      "meaning": "hand",
-      "notes": "te o agete kudasai. -> please raise your hand\n手を上げてください。"
-    },
-    {
-      "id": "36a4ce75",
-      "romaji": "terebi",
-      "ja": "テレビ",
-      "meaning": "tv, television",
-      "notes": "terebi o miru. -> i watch tv\nテレビを見る。"
-    },
-    {
-      "id": "05388c35",
-      "romaji": "onryou",
-      "ja": "音量",
-      "meaning": "volume (sound)",
-      "notes": "terebi no onryou o ageru. -> i turn up the tv volume\nテレビの音量を上げる。"
-    },
-    {
-      "id": "d381c19c",
-      "romaji": "tomodachi",
-      "ja": "友達",
-      "meaning": "friend",
-      "notes": "tomodachi to shokudou de taberu. -> i eat with a friend in the dining hall\n友達と食堂で食べる。"
-    },
-    {
-      "id": "6a2d2473",
-      "romaji": "tanjoubi",
-      "ja": "誕生日",
-      "meaning": "birthday",
-      "notes": "tanjoubi omedetou. -> happy birthday\ntanjoubi purezento (誕生日プレゼント) -> birthday present"
-    },
-    {
-      "id": "499b82b5",
-      "romaji": "purezento",
-      "ja": "プレゼント",
-      "meaning": "present, gift",
-      "notes": "from english \"present\"\ntomodachi ni purezento o ageru. -> i give a present to a friend"
-    },
-    {
-      "id": "982b53aa",
-      "romaji": "nimotsu",
-      "ja": "荷物",
-      "meaning": "luggage, bags",
-      "notes": "nimotsu o motte kuru. -> i bring the luggage\n荷物を持って来る。"
-    },
-    {
-      "id": "fd763c6b",
-      "romaji": "konban",
-      "ja": "今晩",
-      "meaning": "tonight",
-      "notes": "temporal noun: works on its own as \"tonight\", no particle needed\n\nkonban, tenpura o taberu. -> tonight i'll eat tempura\n今晩、天ぷらを食べる。"
-    },
-    {
-      "id": "7ebbb583",
-      "romaji": "tenpura",
-      "ja": "天ぷら",
-      "meaning": "tempura",
-      "notes": "tenpura wa oishii. -> tempura is tasty\n天ぷらはおいしい。"
-    },
-    {
-      "id": "eceb1b31",
-      "romaji": "koe",
-      "ja": "声",
-      "meaning": "voice",
-      "notes": "ano hito wa koe ga ookii. -> that person has a loud voice\nあの人は声が大きい。"
+      "id": "8c3366fb",
+      "romaji": "shokudou",
+      "ja": "食堂",
+      "meaning": "dining hall",
+      "notes": "also used for: cafeteria, canteen\n\ngakkou no shokudou de hirugohan o taberu\n学校の食堂で昼ご飯を食べる\n(eat lunch in the school dining hall)"
     },
     {
       "id": "f949c804",
@@ -190,18 +211,39 @@
       "notes": "tomodachi ni hana o ageru. -> i give flowers to a friend\n友達に花をあげる。"
     },
     {
-      "id": "cb19f0b1",
-      "romaji": "sakana",
-      "ja": "魚",
-      "meaning": "fish",
-      "notes": "sakana o taberu. -> i eat fish\n魚を食べる。"
+      "id": "57e3d0a8",
+      "romaji": "ame",
+      "ja": "雨",
+      "meaning": "rain",
+      "notes": "ame ga futte iru. -> it's raining\n雨が降っている。"
     },
     {
-      "id": "ecce2d07",
-      "romaji": "poteto",
-      "ja": "ポテト",
-      "meaning": "fries, chips",
-      "notes": "usually means french fries or potato chips\nthe vegetable itself is jagaimo (じゃがいも)\n\npoteto o tabemasu ka. -> will you eat fries?\nポテトを食べますか。"
+      "id": "31863364",
+      "romaji": "eki",
+      "ja": "駅",
+      "meaning": "station (train)",
+      "notes": "eki wa doko desu ka. -> where is the station?\n駅はどこですか。\n\neki made aruite juppun desu. -> it's a ten-minute walk to the station\n駅まで歩いて十分です。\n\nekimae (駅前) = in front of the station, a common landmark"
+    },
+    {
+      "id": "03543248",
+      "romaji": "kuukou",
+      "ja": "空港",
+      "meaning": "airport",
+      "notes": "kuukou made basu de ikimasu. -> i'll go to the airport by bus\n空港までバスで行きます。\n\n空 (sky) + 港 (port) = sky port\nhikouki (飛行機) = airplane"
+    },
+    {
+      "id": "3314f3ff",
+      "romaji": "basutei",
+      "ja": "バス停",
+      "meaning": "bus stop",
+      "notes": "basutei de matte imasu. -> i'm waiting at the bus stop\nバス停で待っています。\n\nshort for basu teiryuujo (バス停留所)\na big bus station or terminal is basu taaminaru (バスターミナル)"
+    },
+    {
+      "id": "198b3d9e",
+      "romaji": "minato",
+      "ja": "港",
+      "meaning": "port, harbour",
+      "notes": "minato ni fune ga arimasu. -> there's a ship in the port\n港に船があります。\n\nin compounds it's read kou: kuukou (空港, airport)\nfune (船) = ship, boat"
     },
     {
       "id": "27e91ab4",
@@ -225,6 +267,13 @@
       "notes": "散歩 (sanpo, walk) + 道 (michi, road)\n\nkore wa watashi ga mainichi aruku sanpomichi desu. -> this is the path i walk every day\nこれは私が毎日歩く散歩道です。\n\naruku michi 歩く道 (two words) = \"the road (someone) walks\": the dictionary form describes the noun"
     },
     {
+      "id": "33d28428",
+      "romaji": "kaerimichi",
+      "ja": "帰り道",
+      "meaning": "the way home",
+      "notes": "kaeri (stem of kaeru 帰る, return home) + michi 道 (road) -> \"road you return on\"\n\nkaerimichi ni sanpo suru. -> i take a walk on the way home\n帰り道に散歩する。"
+    },
+    {
       "id": "efea045f",
       "romaji": "iriguchi",
       "ja": "入り口",
@@ -239,11 +288,11 @@
       "notes": "de (stem of deru 出る, go out) + kuchi 口 (opening) -> \"opening you go out by\"\nkuchi becomes guchi when joined on\n\ndeguchi wa achira desu. -> the exit is over there\n出口はあちらです。"
     },
     {
-      "id": "33d28428",
-      "romaji": "kaerimichi",
-      "ja": "帰り道",
-      "meaning": "the way home",
-      "notes": "kaeri (stem of kaeru 帰る, return home) + michi 道 (road) -> \"road you return on\"\n\nkaerimichi ni sanpo suru. -> i take a walk on the way home\n帰り道に散歩する。"
+      "id": "8b440ea6",
+      "romaji": "kaidan",
+      "ja": "階段",
+      "meaning": "stairs",
+      "notes": "kaidan o agaru. -> go up the stairs\n階段を上がる。"
     },
     {
       "id": "2486ff21",
@@ -253,11 +302,67 @@
       "notes": "comes from the い-adjective chikai 近い (near): chika + ku, used as a noun\n\neki no chikaku ni sunde iru. -> i live near the station\n駅の近くに住んでいる。\nchikaku no konbini ni iku. -> i go to the nearby convenience store\n近くのコンビニに行く。\n\ncompare:\neki no chikaku -> the station's vicinity (noun, takes no)\n駅の近く\neki ni chikai -> close to the station (adjective, takes ni)\n駅に近い\n\nopposite: tooku 遠く (far away, the distance), from tooi 遠い"
     },
     {
-      "id": "9d953247",
-      "romaji": "omocha",
-      "ja": "おもちゃ",
-      "meaning": "toy",
-      "notes": "usually written in kana; the kanji 玩具 is also read gangu (formal: toys as a product category)\n\nkodomo ga omocha de asonde iru. -> the child is playing with a toy\n子供がおもちゃで遊んでいる。\n\nde marks the thing you use: omocha de asobu = play with a toy"
+      "id": "f24ff09a",
+      "romaji": "kagu",
+      "ja": "家具",
+      "meaning": "furniture",
+      "notes": "atarashii kagu o kaimashita. -> i bought new furniture\n新しい家具を買いました。\n\n家 (house) + 具 (tool)\nkaguya (家具屋) = furniture shop"
+    },
+    {
+      "id": "4abe680a",
+      "romaji": "tsukue",
+      "ja": "机",
+      "meaning": "desk",
+      "notes": "tsukue no ue ni hon ga arimasu. -> there's a book on the desk\n机の上に本があります。\n\na desk for working or studying; a dining table is teeburu"
+    },
+    {
+      "id": "c431924e",
+      "romaji": "isu",
+      "ja": "椅子",
+      "meaning": "chair",
+      "notes": "isu ni suwatte kudasai. -> please sit on the chair\n椅子に座ってください。\n\nusually written いす\nsuwaru (座る) = sit, takes ni for where you sit"
+    },
+    {
+      "id": "18dc96b5",
+      "romaji": "teeburu",
+      "ja": "テーブル",
+      "meaning": "table",
+      "notes": "teeburu no ue ni osara o oite kudasai. -> please put the plates on the table\nテーブルの上にお皿を置いてください。\n\nloanword from english\na low japanese table is chabudai (ちゃぶ台), a heated one kotatsu (こたつ)"
+    },
+    {
+      "id": "26fff756",
+      "romaji": "beddo",
+      "ja": "ベッド",
+      "meaning": "bed",
+      "notes": "beddo de nemasu. -> i sleep in a bed\nベッドで寝ます。\n\na japanese floor bed is futon (布団)\nneru (寝る) = sleep, go to bed"
+    },
+    {
+      "id": "a3b5bf0a",
+      "romaji": "sofaa",
+      "ja": "ソファー",
+      "meaning": "sofa, couch",
+      "notes": "sofaa de terebi o mimasu. -> i watch tv on the sofa\nソファーでテレビを見ます。\n\nalso spelled ソファ (sofa)"
+    },
+    {
+      "id": "1a50d919",
+      "romaji": "hondana",
+      "ja": "本棚",
+      "meaning": "bookshelf, bookcase",
+      "notes": "hondana ni hon ga takusan arimasu. -> there are lots of books on the bookshelf\n本棚に本がたくさんあります。\n\n本 (book) + 棚 (tana, shelf); tana turns into dana in the compound"
+    },
+    {
+      "id": "36a4ce75",
+      "romaji": "terebi",
+      "ja": "テレビ",
+      "meaning": "tv, television",
+      "notes": "terebi o miru. -> i watch tv\nテレビを見る。"
+    },
+    {
+      "id": "05388c35",
+      "romaji": "onryou",
+      "ja": "音量",
+      "meaning": "volume (sound)",
+      "notes": "terebi no onryou o ageru. -> i turn up the tv volume\nテレビの音量を上げる。"
     },
     {
       "id": "4d154053",
@@ -267,25 +372,74 @@
       "notes": "also used for the lights in a room:\ndenki o tsukete. -> turn on the light\n電気をつけて。\ndenki o keshite. -> turn off the light\n電気を消して。\n(tsukete, keshite: te-forms of tsukeru and kesu, used as requests)\n\ndenki + ya 屋 (shop) = denkiya 電気屋: electronics store (casually also an electrician)\ndenkiya de terebi o katta. -> i bought a tv at the electronics store\n電気屋でテレビを買った。\n\n-ya 屋 = the shop that sells it (or the person who runs it):\nhon'ya 本屋 (bookshop), pan'ya パン屋 (bakery), sakanaya 魚屋 (fishmonger),\nhanaya 花屋 (florist), kusuriya 薬屋 (pharmacy), yaoya 八百屋 (greengrocer)\nalso a type of person: hazukashigariya 恥ずかしがり屋 (shy person), ganbariya 頑張り屋 (hard worker)"
     },
     {
-      "id": "1541587c",
-      "romaji": "itoko",
-      "ja": "いとこ",
-      "meaning": "cousin",
-      "notes": "usually written in kana; the kanji changes with age and gender:\n従兄 (older male), 従弟 (younger male), 従姉 (older female), 従妹 (younger female)\n\nitoko wa toukyou ni sunde iru. -> my cousin lives in tokyo\nいとこは東京に住んでいる。"
+      "id": "a256296f",
+      "romaji": "mono",
+      "ja": "物",
+      "meaning": "thing (object, item)",
+      "notes": "takai mono o katta. -> i bought something expensive\n高い物を買った。\n\nverb stem + mono -> \"thing you (verb)\":\ntabemono 食べ物 (taberu) -> thing you eat -> food\nnomimono 飲み物 (nomu) -> thing you drink -> drink\nnorimono 乗り物 (noru) -> thing you ride -> vehicle\nkimono 着物 (kiru) -> thing you wear -> kimono\nyomimono 読み物 (yomu) -> thing you read -> reading material\nkaimono 買い物 (kau) -> thing you buy -> shopping\nwasuremono 忘れ物 (wasureru) -> thing you forgot -> something left behind\notoshimono 落とし物 (otosu) -> thing you dropped -> lost item\n\nnot to be confused with 者 (mono), a humble word for \"person\": tanaka to iu mono desu. -> i'm someone called tanaka"
     },
     {
-      "id": "fbee75eb",
-      "romaji": "haiyuu",
-      "ja": "俳優",
-      "meaning": "actor",
-      "notes": "actress: joyuu 女優 (女 jo = woman)\n\nsuki na haiyuu wa dare desu ka. -> who's your favourite actor?\n好きな俳優は誰ですか。"
+      "id": "9d953247",
+      "romaji": "omocha",
+      "ja": "おもちゃ",
+      "meaning": "toy",
+      "notes": "usually written in kana; the kanji 玩具 is also read gangu (formal: toys as a product category)\n\nkodomo ga omocha de asonde iru. -> the child is playing with a toy\n子供がおもちゃで遊んでいる。\n\nde marks the thing you use: omocha de asobu = play with a toy"
     },
     {
-      "id": "8382c0a3",
-      "romaji": "seiyuu",
-      "ja": "声優",
-      "meaning": "voice actor",
-      "notes": "声 (sei, the on reading of koe = voice) + 優 (yuu, the same 優 as haiyuu 俳優)\n\nkono anime no seiyuu wa yuumei da. -> this anime's voice actors are famous\nこのアニメの声優は有名だ。"
+      "id": "982b53aa",
+      "romaji": "nimotsu",
+      "ja": "荷物",
+      "meaning": "luggage, bags",
+      "notes": "nimotsu o motte kuru. -> i bring the luggage\n荷物を持って来る。"
+    },
+    {
+      "id": "603cb6a2",
+      "romaji": "nedan",
+      "ja": "値段",
+      "meaning": "price",
+      "notes": "kono hon no nedan wa takai. -> this book's price is high\nこの本の値段は高い。"
+    },
+    {
+      "id": "6a2d2473",
+      "romaji": "tanjoubi",
+      "ja": "誕生日",
+      "meaning": "birthday",
+      "notes": "tanjoubi omedetou. -> happy birthday\ntanjoubi purezento (誕生日プレゼント) -> birthday present"
+    },
+    {
+      "id": "499b82b5",
+      "romaji": "purezento",
+      "ja": "プレゼント",
+      "meaning": "present, gift",
+      "notes": "from english \"present\"\ntomodachi ni purezento o ageru. -> i give a present to a friend"
+    },
+    {
+      "id": "ae235b71",
+      "romaji": "shigoto",
+      "ja": "仕事",
+      "meaning": "work, job",
+      "notes": "shigoto ni iku. -> i go to work\n仕事に行く。"
+    },
+    {
+      "id": "66c19135",
+      "romaji": "tesuto",
+      "ja": "テスト",
+      "meaning": "test",
+      "notes": "ashita tesuto ga aru. -> there's a test tomorrow\n明日テストがある。"
+    },
+    {
+      "id": "ccb1ac46",
+      "romaji": "tensuu",
+      "ja": "点数",
+      "meaning": "score, points",
+      "notes": "tesuto no tensuu ga agatta. -> my test score went up\nテストの点数が上がった。"
+    },
+    {
+      "id": "cc151f89",
+      "romaji": "shitsumon",
+      "ja": "質問",
+      "meaning": "question",
+      "notes": "shitsumon ga arimasu. -> i have a question\n質問があります。"
     },
     {
       "id": "b1a93f08",
@@ -381,7 +535,7 @@
       "romaji": "irassharu",
       "ja": "いらっしゃる",
       "meaning": "come, go, be (honorific)",
-      "notes": "sensei ga irasshaimashita\n先生がいらっしゃいました\n(the teacher came)\n\nrespectful form of iku, kuru and iru",
+      "notes": "sensei ga irasshaimashita\n先生がいらっしゃいました\n(the teacher came)\n\nrespectful form of iku, kuru and iru\n\nirasshai = the command form, used as a greeting: welcome! (to a guest, at home)\nいらっしゃい\nirasshaimase = the very polite version shops and restaurants shout when you walk in\nいらっしゃいませ\n\nnote the masu-form is irasshaimasu (not irassharimasu)",
       "type": "godan"
     },
     {
@@ -463,6 +617,22 @@
       "meaning": "turn off; erase; put out (a fire)",
       "notes": "te-form on its own = casual request (short for te kudasai):\ndenki o keshite. -> turn off the light\n電気を消して。\nterebi o keshite kudasai. -> please turn off the tv\nテレビを消してください。\n\npartner: kieru 消える (ichidan) = go out, disappear by itself, takes ga\ndenki ga kieta. -> the light went out\n電気が消えた。",
       "type": "godan"
+    },
+    {
+      "id": "f7cca5ce",
+      "romaji": "kiru",
+      "ja": "切る",
+      "meaning": "cut",
+      "notes": "kami o kiru. -> cut paper / cut hair\n紙を切る。 / 髪を切る。\n\ngodan even though it ends in -iru (an exception, like hairu and shiru): kitte, kiranai, kirimasu\nkitte kudasai. -> please cut it\n切ってください。\n\ndon't mix up with 着る (kiru, wear), which is ichidan: kite, kinai, kimasu\n\ndenwa o kiru = hang up the phone\n電話を切る。",
+      "type": "godan"
+    },
+    {
+      "id": "c15d0113",
+      "romaji": "kiru",
+      "ja": "着る",
+      "meaning": "wear, put on (clothes on the upper body)",
+      "notes": "shatsu o kiru. -> put on a shirt\nシャツを着る。\n\nichidan: kite, kinai, kimasu\nkooto o kite kudasai. -> please put your coat on\nコートを着てください。\n\nkite iru = be wearing (the te iru form shows the state)\nakai seetaa o kite imasu. -> i'm wearing a red sweater\n赤いセーターを着ています。\n\nonly for the upper body or whole body; for trousers, skirts and shoes use haku (履く), and for hats kaburu (被る)\n\ndon't mix up with 切る (kiru, cut), which is godan: kitte, kiranai, kirimasu",
+      "type": "ichidan"
     }
   ],
   "adjectives": [
@@ -513,6 +683,70 @@
       "meaning": "fine, okay, unbothered",
       "notes": "close to daijoubu 大丈夫, but with a feel of \"it doesn't bother me\"\n\ndaijoubu? -- heiki da yo. -> are you okay? -- i'm fine.\n大丈夫？ー 平気だよ。\nkarai no heiki? -> are you okay with spicy food?\n辛いの平気？\n\nzenzen heiki! -> totally fine / no worries at all\n全然平気！\ngomen, okureta! -- zenzen heiki! -> sorry i'm late! -- no worries at all!\nごめん、遅れた！ー 全然平気！",
       "type": "na"
+    },
+    {
+      "id": "28f6c212",
+      "romaji": "akarui",
+      "ja": "明るい",
+      "meaning": "bright, light; cheerful",
+      "notes": "kono heya wa akarui desu. -> this room is bright\nこの部屋は明るいです。\n\nfor people it means cheerful, upbeat\nkanojo wa akarui hito desu. -> she's a cheerful person\n彼女は明るい人です。\n\nopposite: kurai (暗い, dark; gloomy)\n明 is the same kanji as in ashita (明日)",
+      "type": "i"
+    },
+    {
+      "id": "c9e6f9d6",
+      "romaji": "takai",
+      "ja": "高い",
+      "meaning": "high, tall; expensive",
+      "notes": "literally \"high\", so it covers both tall and expensive\nkono biru wa takai desu. -> this building is tall\nこのビルは高いです。\nkono kaban wa takai desu. -> this bag is expensive\nこのかばんは高いです。\n\nfor people: se ga takai = tall (literally \"height is high\")\nkare wa se ga takai. -> he's tall\n彼は背が高い。\n\nopposites: hikui (低い, low/short) for height, yasui (安い, cheap) for price",
+      "type": "i"
+    },
+    {
+      "id": "eafd4d60",
+      "romaji": "hikui",
+      "ja": "低い",
+      "meaning": "low, short (in height)",
+      "notes": "yama ga hikui. -> the mountain is low\n山が低い。\n\nfor people: se ga hikui = short\nwatashi wa se ga hikui desu. -> i'm short\n私は背が低いです。\n\nonly \"short\" as in not tall; short in length is mijikai (短い)\nopposite: takai (高い)",
+      "type": "i"
+    },
+    {
+      "id": "091d697b",
+      "romaji": "yasui",
+      "ja": "安い",
+      "meaning": "cheap, inexpensive",
+      "notes": "kono mise wa yasui desu. -> this shop is cheap\nこの店は安いです。\n\nyasukatta! -> that was cheap!\n安かった！\n\nopposite: takai (高い, expensive)",
+      "type": "i"
+    },
+    {
+      "id": "91f51302",
+      "romaji": "semai",
+      "ja": "狭い",
+      "meaning": "narrow, cramped, small (space)",
+      "notes": "watashi no heya wa semai desu. -> my room is small\n私の部屋は狭いです。\n\nfor area and width, not size of objects: a small room is semai, but a small bag is chiisai (小さい)\nsemai michi = a narrow road\n狭い道\n\nopposite: hiroi (広い)",
+      "type": "i"
+    },
+    {
+      "id": "7f55ef24",
+      "romaji": "hiroi",
+      "ja": "広い",
+      "meaning": "wide, spacious, roomy",
+      "notes": "kono kouen wa hiroi desu ne. -> this park is big, isn't it\nこの公園は広いですね。\n\nhiroi heya = a spacious room\n広い部屋\n\nfor area and width; a big object is ookii (大きい)\nopposite: semai (狭い)",
+      "type": "i"
+    },
+    {
+      "id": "4ee1f1ce",
+      "romaji": "nagai",
+      "ja": "長い",
+      "meaning": "long",
+      "notes": "kanojo no kami wa nagai desu. -> her hair is long\n彼女の髪は長いです。\n\nalso for time: nagai aida = for a long time\n長い間\n\nopposite: mijikai (短い)",
+      "type": "i"
+    },
+    {
+      "id": "beddedd3",
+      "romaji": "mijikai",
+      "ja": "短い",
+      "meaning": "short (length or time)",
+      "notes": "kami o mijikaku kitta. -> i cut my hair short\n髪を短く切った。\n(mijikaku = the adverb form: i-adjective, i -> ku)\n\nnatsuyasumi wa mijikai. -> summer holidays are short\n夏休みは短い。\n\nnot for height; a short person is se ga hikui\nopposite: nagai (長い)",
+      "type": "i"
     }
   ],
   "particles": [
