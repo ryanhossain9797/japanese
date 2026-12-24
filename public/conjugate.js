@@ -87,8 +87,8 @@ globalThis.conjugate = (() => {
   // Replaces the stem the past / negative forms are built on.
   const yo = (s) => (s.endsWith("い") ? s.slice(0, -1) + "よ" : s); // いい → よ, 良 stays 良
   const I_ADJ_OVERRIDES = {
-    ii: { note: "conjugates as yoi: yokatta, yokunai", stem: ["yo", yo] },
-    kakkoii: { note: "conjugates as kakkoyoi: kakkoyokatta, kakkoyokunai", stem: ["kakkoyo", yo] },
+    ii: { note: "conjugates as yoi: yokatta, yokunai, yokute", stem: ["yo", yo] },
+    kakkoii: { note: "conjugates as kakkoyoi: kakkoyokatta, kakkoyokunai, kakkoyokute", stem: ["kakkoyo", yo] },
   };
 
   // ---- Building forms ----------------------------------------------------
@@ -130,6 +130,8 @@ globalThis.conjugate = (() => {
         past: join(stem, "katta", "かった"),
         negative: join(stem, "kunai", "くない"),
         pastNegative: join(stem, "kunakatta", "くなかった"),
+        teForm: join(stem, "kute", "くて"),
+        teFormNegative: join(stem, "kunakute", "くなくて"),
       },
       polite: {
         base: join(word, " desu", "です"),
@@ -146,6 +148,8 @@ globalThis.conjugate = (() => {
         past: join(word, " datta", "だった"),
         negative: join(word, " ja nai", "じゃない"),
         pastNegative: join(word, " ja nakatta", "じゃなかった"),
+        teForm: join(word, " de", "で"),
+        teFormNegative: join(word, " ja nakute", "じゃなくて"),
       },
       polite: {
         base: join(word, " desu", "です"),
@@ -191,6 +195,8 @@ globalThis.conjugate = (() => {
       { form: "negative", rule: how.neg, example: `${w} → ${r("plain", "negative")}` },
       { form: "past negative", rule: how.pastNeg, example: `${r("plain", "negative")} → ${r("plain", "pastNegative")}` },
       { form: "polite", rule: how.polite, example: `${w} → ${r("polite", "base")}` },
+      { form: "te-form", rule: how.te, example: `${w} → ${r("plain", "teForm")}` },
+      { form: "te-form negative", rule: how.teNeg, example: `${r("plain", "negative")} → ${r("plain", "teFormNegative")}` },
     ];
   }
 
@@ -269,16 +275,17 @@ globalThis.conjugate = (() => {
         : piece(r.slice(0, -1), cut(ja, 1));
       const forms = iAdjectiveForms(stem, word);
       const how = override
-        ? { past: `exception: ${override.note}`, neg: `exception: ${override.note}` }
-        : { past: "drop i → katta", neg: "drop i → kunai" };
+        ? { past: `exception: ${override.note}`, neg: `exception: ${override.note}`, te: `exception: ${override.note}` }
+        : { past: "drop i → katta", neg: "drop i → kunai", te: "drop i → kute" };
       return done(forms, override?.note, explainAdjective(word, forms, {
-        ...how, pastNeg: "kunai → kunakatta", polite: "add desu",
+        ...how, pastNeg: "kunai → kunakatta", polite: "add desu", teNeg: "kunai → kunakute",
       }));
     }
     if (type === "na") {
       const forms = naAdjectiveForms(word);
       return done(forms, null, explainAdjective(word, forms, {
         past: "add datta", neg: "add ja nai", pastNeg: "ja nai → ja nakatta",
+        te: "add de", teNeg: "ja nai → ja nakute",
         polite: "add desu (deshita, ja arimasen, ja arimasen deshita)",
       }));
     }

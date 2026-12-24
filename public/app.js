@@ -41,15 +41,29 @@ const CATEGORIES = {
     label: "Adjectives",
     types: [["i", "い-adjective"], ["na", "な-adjective"]],
     polite: true,
-    columns: [{ slots: tenseSlots("base", "past", "negative", "pastNegative") }],
+    columns: [
+      { slots: tenseSlots("base", "past", "negative", "pastNegative") },
+      // Joins to what follows: yasukute oishii, shizuka de kirei.
+      { label: "te-form", shared: true, slots: [["teForm", "Positive"], ["teFormNegative", "Negative"]] },
+    ],
   },
   particles: {
     label: "Particles",
     types: [],
     columns: [{ slots: [["base", "Word"]] }],
   },
+  conjunctions: {
+    label: "Conjunctions",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
   questions: {
     label: "Question words",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
+  kosoado: {
+    label: "Ko-so-a-do",
     types: [],
     columns: [{ slots: [["base", "Word"]] }],
   },

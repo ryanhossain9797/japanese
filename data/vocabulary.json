@@ -8,6 +8,13 @@
       "notes": "ano hito wa sensei desu. -> that person is a teacher\nあの人は先生です。"
     },
     {
+      "id": "2bdea955",
+      "romaji": "namae",
+      "ja": "名前",
+      "meaning": "name",
+      "notes": "onamae wa nan desu ka. -> what's your name?\nお名前は何ですか。\n(onamae with o- when asking someone else's)\n\nwatashi no namae wa tanaka desu. -> my name is tanaka\n私の名前は田中です。\n\n名 (name) + 前 (front); the same 前 as mae, but here it's just part of the word"
+    },
+    {
       "id": "d381c19c",
       "romaji": "tomodachi",
       "ja": "友達",
@@ -225,6 +232,13 @@
       "notes": "eki wa doko desu ka. -> where is the station?\n駅はどこですか。\n\neki made aruite juppun desu. -> it's a ten-minute walk to the station\n駅まで歩いて十分です。\n\nekimae (駅前) = in front of the station, a common landmark"
     },
     {
+      "id": "700e0951",
+      "romaji": "kaisatsu",
+      "ja": "改札",
+      "meaning": "ticket gate (at a station)",
+      "notes": "kaisatsu de matte imasu. -> i'll wait at the ticket gates\n改札で待っています。\n\nkaisatsuguchi (改札口) = the ticket gate exit/entrance; often just kaisatsu\nhigashi kaisatsu = the east gates\n東改札\n\na common place to meet: kaisatsu no mae de aimashou. -> let's meet in front of the ticket gates\n改札の前で会いましょう。\n\nyou tap an ic card (suica, pasmo) to go through"
+    },
+    {
       "id": "03543248",
       "romaji": "kuukou",
       "ja": "空港",
@@ -300,6 +314,27 @@
       "ja": "近く",
       "meaning": "nearby, the vicinity",
       "notes": "comes from the い-adjective chikai 近い (near): chika + ku, used as a noun\n\neki no chikaku ni sunde iru. -> i live near the station\n駅の近くに住んでいる。\nchikaku no konbini ni iku. -> i go to the nearby convenience store\n近くのコンビニに行く。\n\ncompare:\neki no chikaku -> the station's vicinity (noun, takes no)\n駅の近く\neki ni chikai -> close to the station (adjective, takes ni)\n駅に近い\n\nopposite: tooku 遠く (far away, the distance), from tooi 遠い"
+    },
+    {
+      "id": "c1fafd73",
+      "romaji": "mae",
+      "ja": "前",
+      "meaning": "front; before, ago",
+      "notes": "place: [thing] no mae = in front of\neki no mae de aimashou. -> let's meet in front of the station\n駅の前で会いましょう。\nie no mae ni kuruma ga arimasu. -> there's a car in front of the house\n家の前に車があります。\n\ntime: dictionary form + mae ni = before doing\ntaberu mae ni te o araimasu. -> i wash my hands before eating\n食べる前に手を洗います。\nsannen mae = three years ago\n三年前\n\nopposites: ushiro (後ろ, behind) for place, ato (後, after) for time\nekimae (駅前) = the area in front of the station"
+    },
+    {
+      "id": "316924a9",
+      "romaji": "ushiro",
+      "ja": "後ろ",
+      "meaning": "back, behind",
+      "notes": "[thing] no ushiro = behind\nki no ushiro ni neko ga imasu. -> there's a cat behind the tree\n木の後ろに猫がいます。\n\nushiro o mite kudasai. -> please look behind you\n後ろを見てください。\n\nopposite: mae (前, front)\nsame kanji 後 as ato and gogo, read differently"
+    },
+    {
+      "id": "52d4e7eb",
+      "romaji": "ato",
+      "ja": "後",
+      "meaning": "after, later",
+      "notes": "past form + ato de = after doing\ntabeta ato de terebi o mimasu. -> i'll watch tv after eating\n食べた後でテレビを見ます。\n(the verb before ato is always past: tabeta, not taberu)\n\n[noun] no ato de = after\nshigoto no ato de nomikai ga arimasu. -> there's a drinking party after work\n仕事の後で飲み会があります。\n\nmata ato de! -> see you later!\nまた後で！\n\nopposite: mae (前, before)"
     },
     {
       "id": "f24ff09a",
@@ -633,6 +668,30 @@
       "meaning": "wear, put on (clothes on the upper body)",
       "notes": "shatsu o kiru. -> put on a shirt\nシャツを着る。\n\nichidan: kite, kinai, kimasu\nkooto o kite kudasai. -> please put your coat on\nコートを着てください。\n\nkite iru = be wearing (the te iru form shows the state)\nakai seetaa o kite imasu. -> i'm wearing a red sweater\n赤いセーターを着ています。\n\nonly for the upper body or whole body; for trousers, skirts and shoes use haku (履く), and for hats kaburu (被る)\n\ndon't mix up with 切る (kiru, cut), which is godan: kitte, kiranai, kirimasu",
       "type": "ichidan"
+    },
+    {
+      "id": "a6eefb55",
+      "romaji": "tanomu",
+      "ja": "頼む",
+      "meaning": "ask, request; rely on",
+      "notes": "tomodachi ni shigoto o tanomu. -> ask a friend to do a job\n友達に仕事を頼む。\n(the person you ask takes ni)\n\ntanomu! = please! / i'm counting on you! (casual)\ntanomu kara = i'm begging you, for god's sake\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。\n\nyoroshiku tanomu = casual form of yoroshiku onegaishimasu\nchuumon o tanomu = order (food) at a restaurant",
+      "type": "godan"
+    },
+    {
+      "id": "c6d05864",
+      "romaji": "damaru",
+      "ja": "黙る",
+      "meaning": "go quiet, stop talking, keep silent",
+      "notes": "kare wa kyuu ni damatta. -> he suddenly went quiet\n彼は急に黙った。\n\ngodan: damatte, damaranai, damarimasu\ndamatte iru = be (and stay) silent; casually damattete\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。\n\ndamare! = shut up! (command form, very rude)\npolite: damatte kudasai, or shizuka ni shite kudasai (please be quiet)",
+      "type": "godan"
+    },
+    {
+      "id": "07e49b92",
+      "romaji": "kureru",
+      "ja": "くれる",
+      "meaning": "give (to me / my side)",
+      "notes": "tomodachi ga purezento o kureta. -> my friend gave me a present\n友達がプレゼントをくれた。\n\nonly for giving toward the speaker; giving away is ageru\nhonorific version: kudasaru (kudasai comes from it)\n\nte-form + kureru = do something for me\ntetsudatte kureta. -> they helped me (did me the favour)\n手伝ってくれた。\n\nte kure = do it for me (command, rough and usually male); kure is an irregular command form (not kurero)\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。\npolite: te kudasai; softer casual: te kurenai? (won't you...?)",
+      "type": "ichidan"
     }
   ],
   "adjectives": [
@@ -755,7 +814,7 @@
       "romaji": "kara",
       "ja": "から",
       "meaning": "from; because",
-      "notes": "after a place or time = from:\ngakkou kara kaetta. -> i came back from school\n学校から帰った。\nkuji kara shigoto ga aru. -> i have work from nine\n九時から仕事がある。\n\nafter a reason (a full sentence) = because, so:\name ga futte iru kara, ikanai. -> it's raining, so i'm not going\n雨が降っているから、行かない。\n\npairs with made: eki kara gakkou made aruku. -> walk from the station to school\n駅から学校まで歩く。"
+      "notes": "after a place or time = from:\ngakkou kara kaetta. -> i came back from school\n学校から帰った。\nkuji kara shigoto ga aru. -> i have work from nine\n九時から仕事がある。\n\nafter a reason (a full sentence) = because, so:\name ga futte iru kara, ikanai. -> it's raining, so i'm not going\n雨が降っているから、行かない。\n\npairs with made: eki kara gakkou made aruku. -> walk from the station to school\n駅から学校まで歩く。\n\ntanomu kara = because i'm asking -> i'm begging you, please\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。"
     },
     {
       "id": "1f2136f1",
@@ -763,9 +822,250 @@
       "ja": "まで",
       "meaning": "until; up to, as far as",
       "notes": "after a time = until:\ngoji made hataraku. -> i work until five\n五時まで働く。\n\nafter a place = up to, as far as:\neki made aruku. -> i walk to the station (all the way there)\n駅まで歩く。\n\npairs with kara: kuji kara goji made -> from nine to five\n九時から五時まで"
+    },
+    {
+      "id": "da920714",
+      "romaji": "ka",
+      "ja": "か",
+      "meaning": "question marker; or",
+      "notes": "at the end of a sentence = turns it into a question (like a spoken question mark)\nkore wa nan desu ka. -> what is this?\nこれは何ですか。\n\nbetween nouns = or\nkoohii ka ocha = coffee or tea\nコーヒーかお茶\ntoriniku ka gyuuniku ka yasai, dore ga ii desu ka. -> chicken, beef or vegetables, which would you like?\n鶏肉か牛肉か野菜、どれがいいですか。\n(ka goes after every option but the last)\n\nafter a question word = some-\ndareka = someone, nanika = something, dokoka = somewhere\n誰か、何か、どこか"
+    },
+    {
+      "id": "9d08ff46",
+      "romaji": "ya",
+      "ja": "や",
+      "meaning": "and (among other things), such as",
+      "notes": "lists examples, hinting there are more (and so on)\ntsukue no ue ni hon ya pen ga arimasu. -> there are books, pens and so on on the desk\n机の上に本やペンがあります。\n\nnot \"or\": toriniku ya gyuuniku = things like chicken and beef\n\ncompare to (と), which lists everything (and nothing else):\nhon to pen = a book and a pen (just those)\noften finished with nado (など, etc.): hon ya pen nado"
     }
   ],
-  "questions": [
+  "conjunctions": [
+    {
+      "id": "74d7944a",
+      "romaji": "soshite",
+      "ja": "そして",
+      "meaning": "and, and then",
+      "notes": "joins two sentences: and (then)\nasa gohan o tabemashita. soshite gakkou ni ikimashita. -> i ate breakfast. then i went to school\n朝ご飯を食べました。そして学校に行きました。\n\nstarts a new sentence; to join nouns use to (と), to join verbs use the te-form"
+    },
+    {
+      "id": "7550789a",
+      "romaji": "sorekara",
+      "ja": "それから",
+      "meaning": "after that, and then; also",
+      "notes": "for what happens next:\nshigoto ga owatta. sorekara nomikai ni itta. -> work finished. after that i went to a drinking party\n仕事が終わった。それから飲み会に行った。\n\nalso adds one more item: \"and also\"\nkoohii, sorekara keeki mo kudasai. -> a coffee, and also a cake please\nコーヒー、それからケーキもください。"
+    },
+    {
+      "id": "0cc4e7b7",
+      "romaji": "demo",
+      "ja": "でも",
+      "meaning": "but, however (spoken)",
+      "notes": "the everyday \"but\" at the start of a sentence\nkono kaban wa ii desu. demo, takai desu. -> this bag is nice. but it's expensive\nこのかばんはいいです。でも、高いです。\n\ninside a sentence, use kedo / ga instead: ii kedo takai\nformal / written: shikashi"
+    },
+    {
+      "id": "f0ac33f6",
+      "romaji": "shikashi",
+      "ja": "しかし",
+      "meaning": "however (formal, written)",
+      "notes": "the formal version of demo; in essays, news, speeches\nshikashi, mondai mo arimasu. -> however, there are also problems\nしかし、問題もあります。\n\nin conversation, demo sounds more natural"
+    },
+    {
+      "id": "2854ebf3",
+      "romaji": "dakara",
+      "ja": "だから",
+      "meaning": "so, therefore, that's why",
+      "notes": "ame ga futte imasu. dakara, ikimasen. -> it's raining. so i'm not going\n雨が降っています。だから、行きません。\n\npolite: desu kara (ですから)\nsame meaning as kara at the end of a reason, but starts a new sentence"
+    },
+    {
+      "id": "dbcfe34b",
+      "romaji": "sorede",
+      "ja": "それで",
+      "meaning": "and so; so then (what happened next)",
+      "notes": "for a result, or to ask what happened:\ndensha ga okureta. sorede chikoku shita. -> the train was late, and so i was late\n電車が遅れた。それで遅刻した。\n\nsorede? -> and then? / so? (prompting a story)\nそれで？"
+    },
+    {
+      "id": "ffdf2f43",
+      "romaji": "soretomo",
+      "ja": "それとも",
+      "meaning": "or (between two questions)",
+      "notes": "joins two questions, asking the listener to choose:\nkoohii ni shimasu ka, soretomo ocha ni shimasu ka. -> will you have coffee, or tea?\nコーヒーにしますか、それともお茶にしますか。\n\ntoriniku desu ka? soretomo gyuuniku desu ka? -> is it chicken? or is it beef?\n鶏肉ですか？それとも牛肉ですか？\n\nonly in questions; for a plain \"a or b\" between nouns use ka\nwritten / formal \"or\" (forms, signs): mata wa (または)\n\nthe ka between nouns is the particle ka"
+    },
+    {
+      "id": "726e6366",
+      "romaji": "mata wa",
+      "ja": "または",
+      "meaning": "or (formal, written)",
+      "notes": "on forms, signs and instructions\ngenkin mata wa kaado de oharai kudasai. -> please pay by cash or card\n現金またはカードでお払いください。\n\nin speech: ka (between nouns) or soretomo (between questions)"
+    },
+    {
+      "id": "44be709f",
+      "romaji": "tokorode",
+      "ja": "ところで",
+      "meaning": "by the way",
+      "notes": "changes the subject\ntokorode, ashita hima desu ka. -> by the way, are you free tomorrow?\nところで、明日暇ですか。"
+    }
+  ],
+  "questions": [],
+  "kosoado": [
+    {
+      "id": "21a51470",
+      "romaji": "kore",
+      "ja": "これ",
+      "meaning": "this (thing near me)",
+      "notes": "kore wa nan desu ka. -> what is this?\nこれは何ですか。\n\nstands alone; before a noun use kono (kono hon, not kore hon)\nko = near me, so = near you, a = over there (away from both), do = which?"
+    },
+    {
+      "id": "aec92d3a",
+      "romaji": "sore",
+      "ja": "それ",
+      "meaning": "that (thing near you)",
+      "notes": "sore o kudasai. -> that one, please\nそれをください。\n\nalso \"that\" for something just mentioned: sore wa ii ne. -> that's nice\nそれはいいね。"
+    },
+    {
+      "id": "047bb7f6",
+      "romaji": "are",
+      "ja": "あれ",
+      "meaning": "that (thing over there)",
+      "notes": "are wa fujisan desu ka. -> is that mt fuji over there?\nあれは富士山ですか。\n\nalso for something you both know about from before: are, doko ni oita? -> where did i put that thing?\nあれ、どこに置いた？"
+    },
+    {
+      "id": "6cbb437b",
+      "romaji": "dore",
+      "ja": "どれ",
+      "meaning": "which (one, of three or more)",
+      "notes": "dore ga ii desu ka. -> which one would you like?\nどれがいいですか。\ntoriniku ka gyuuniku ka yasai, dore ga ii desu ka. -> chicken, beef or vegetables, which would you like?\n鶏肉か牛肉か野菜、どれがいいですか。\n\ntakes ga, never wa (question words can't be the topic)\nfor a choice of two use dochira (dotchi)"
+    },
+    {
+      "id": "d3d896b1",
+      "romaji": "kono",
+      "ja": "この",
+      "meaning": "this (+ noun)",
+      "notes": "kono taburetto wa dou desu ka. -> how is this tablet?\nこのタブレットはどうですか。\n\nalways comes before a noun; on its own it's kore\nkono hon = this book, kono hito = this person"
+    },
+    {
+      "id": "2447412b",
+      "romaji": "sono",
+      "ja": "その",
+      "meaning": "that (+ noun, near you)",
+      "notes": "sono kaban wa takai desu ka. -> is that bag (of yours) expensive?\nそのかばんは高いですか。\n\nalso \"that\" for something just mentioned: sono hi = that day\nその日"
+    },
+    {
+      "id": "4625c1cc",
+      "romaji": "ano",
+      "ja": "あの",
+      "meaning": "that (+ noun, over there)",
+      "notes": "ano hito wa dare desu ka. -> who is that person over there?\nあの人は誰ですか。\n\nano... = um... (a filler, when you start talking or hesitate)\nあの、すみません。"
+    },
+    {
+      "id": "d8447e2a",
+      "romaji": "dono",
+      "ja": "どの",
+      "meaning": "which (+ noun)",
+      "notes": "dono basu ni noremasu ka. -> which bus do i take?\nどのバスに乗りますか。\n\nalways before a noun; on its own it's dore\ndono kurai = about how much / how long\nどのくらい"
+    },
+    {
+      "id": "07a462b2",
+      "romaji": "koko",
+      "ja": "ここ",
+      "meaning": "here",
+      "notes": "koko wa doko desu ka. -> where am i? (literally: where is here?)\nここはどこですか。\n\nkoko ni suwatte kudasai. -> please sit here\nここに座ってください。"
+    },
+    {
+      "id": "9b2c0293",
+      "romaji": "soko",
+      "ja": "そこ",
+      "meaning": "there (near you)",
+      "notes": "soko ni oite kudasai. -> please put it there\nそこに置いてください。\n\nthe place near the listener, or a place just mentioned"
+    },
+    {
+      "id": "16dee9cc",
+      "romaji": "asoko",
+      "ja": "あそこ",
+      "meaning": "over there",
+      "notes": "asoko ni eki ga arimasu. -> there's a station over there\nあそこに駅があります。\n\nnote the extra so: asoko, not ako"
+    },
+    {
+      "id": "8250bcc0",
+      "romaji": "doko",
+      "ja": "どこ",
+      "meaning": "where",
+      "notes": "toire wa doko desu ka. -> where is the toilet?\nトイレはどこですか。\n\ndoko ni ikimasu ka. -> where are you going?\nどこに行きますか。\n\ndoko kara kimashita ka. -> where are you from? (literally: where did you come from?)\nどこから来ましたか。"
+    },
+    {
+      "id": "eabaf1b7",
+      "romaji": "kochira",
+      "ja": "こちら",
+      "meaning": "this way; this one / this person (polite)",
+      "notes": "kochira e douzo. -> this way, please\nこちらへどうぞ。\n\nkochira wa tanaka-san desu. -> this is mr/ms tanaka (introducing someone)\nこちらは田中さんです。\n\nthe polite version of kore and koko; casual: kocchi"
+    },
+    {
+      "id": "cc8d5215",
+      "romaji": "sochira",
+      "ja": "そちら",
+      "meaning": "that way; that one; you (polite)",
+      "notes": "sochira wa ikaga desu ka. -> how are things on your side?\nそちらはいかがですか。\n\npolite version of sore and soko; casual: socchi"
+    },
+    {
+      "id": "e55ae01e",
+      "romaji": "achira",
+      "ja": "あちら",
+      "meaning": "that way (over there); that one (polite)",
+      "notes": "toire wa achira desu. -> the toilet is over there\nトイレはあちらです。\n\npolite version of are and asoko; casual: acchi"
+    },
+    {
+      "id": "aa9645df",
+      "romaji": "dochira",
+      "ja": "どちら",
+      "meaning": "which (of two); where (polite)",
+      "notes": "koohii to ocha, dochira ga ii desu ka. -> coffee or tea, which would you like?\nコーヒーとお茶、どちらがいいですか。\n\npolite \"where\": dochira kara desu ka. -> where are you from?\nどちらからですか。\n\ncasual: dotchi (どっち)"
+    },
+    {
+      "id": "7d83a766",
+      "romaji": "konna",
+      "ja": "こんな",
+      "meaning": "this kind of, like this (+ noun)",
+      "notes": "konna hi wa uchi ni imasu. -> on days like this i stay home\nこんな日は家にいます。\n\nkonna ni = this much, so (konna ni takai! -> this expensive!)\nこんなに高い！"
+    },
+    {
+      "id": "18cb6a22",
+      "romaji": "sonna",
+      "ja": "そんな",
+      "meaning": "that kind of, like that (+ noun)",
+      "notes": "sonna koto wa nai yo. -> that's not true / no way\nそんなことはないよ。\n\nsonna ni = that much (sonna ni muzukashikunai -> not that difficult)\nそんなに難しくない"
+    },
+    {
+      "id": "13b2cc26",
+      "romaji": "anna",
+      "ja": "あんな",
+      "meaning": "that kind of (over there / that we know)",
+      "notes": "anna hito ni naritai. -> i want to be a person like that\nあんな人になりたい。\n\noften used about something both people know, sometimes negatively"
+    },
+    {
+      "id": "cb311ffd",
+      "romaji": "donna",
+      "ja": "どんな",
+      "meaning": "what kind of",
+      "notes": "donna ongaku ga suki desu ka. -> what kind of music do you like?\nどんな音楽が好きですか。\n\ntakes ga, like other question words"
+    },
+    {
+      "id": "ee6c06a6",
+      "romaji": "kou",
+      "ja": "こう",
+      "meaning": "like this, this way",
+      "notes": "kou yatte tsukaimasu. -> you use it like this\nこうやって使います。\n\nshowing someone how to do something"
+    },
+    {
+      "id": "25d64d9f",
+      "romaji": "sou",
+      "ja": "そう",
+      "meaning": "like that, so",
+      "notes": "sou desu ne. -> that's right / let me think...\nそうですね。\n\nsou desu ka. -> is that so? / i see\nそうですか。\n\nsou omoimasu. -> i think so\nそう思います。"
+    },
+    {
+      "id": "60cc2bbe",
+      "romaji": "aa",
+      "ja": "ああ",
+      "meaning": "like that (over there)",
+      "notes": "aa iu hito = that kind of person\nああいう人\n\nthe least used of the set; also the interjection \"ah\""
+    },
     {
       "id": "0de5b59d",
       "romaji": "dou",

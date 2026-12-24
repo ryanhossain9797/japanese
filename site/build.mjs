@@ -56,6 +56,8 @@ const I_ADJ = {
   "plain.past":          { from: "word", explain: "past" },
   "plain.negative":      { from: "word", explain: "negative" },
   "plain.pastNegative":  { from: "plain.negative", explain: "past negative" },
+  "plain.teForm":        { from: "word", explain: "te-form" },
+  "plain.teFormNegative": { from: "plain.negative", explain: "te-form negative" },
   "polite.base":         { from: "word", rule: "add desu" },
   "polite.past":         { from: "plain.past", rule: "add desu" },
   "polite.negative":     { from: "plain.negative", rule: "add desu" },
@@ -66,6 +68,8 @@ const NA_ADJ = {
   "plain.past":          { from: "word", explain: "past" },
   "plain.negative":      { from: "word", explain: "negative" },
   "plain.pastNegative":  { from: "plain.negative", explain: "past negative" },
+  "plain.teForm":        { from: "word", explain: "te-form" },
+  "plain.teFormNegative": { from: "plain.negative", explain: "te-form negative" },
   "polite.base":         { from: "word", rule: "add desu" },
   "polite.past":         { from: "word", rule: "add deshita" },
   "polite.negative":     { from: "word", rule: "add ja arimasen" },
@@ -99,10 +103,13 @@ const CATEGORIES = [
     grid: [
       ["Plain", "word", "plain.past", "plain.negative", "plain.pastNegative"],
       ["Polite", "polite.base", "polite.past", "polite.negative", "polite.pastNegative"],
+      ["te-form", "plain.teForm", null, "plain.teFormNegative", null],
     ],
   },
   { key: "particles", label: "Particles", groups: [[null, null]] },
+  { key: "conjunctions", label: "Conjunctions", groups: [[null, null]] },
   { key: "questions", label: "Question words", groups: [[null, null]] },
+  { key: "kosoado", label: "Ko-so-a-do", groups: [[null, null]] },
   { key: "adverbs", label: "Adverbs", groups: [[null, null]] },
 ];
 
