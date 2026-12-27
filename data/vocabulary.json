@@ -225,6 +225,13 @@
       "notes": "ame ga futte iru. -> it's raining\n雨が降っている。"
     },
     {
+      "id": "2673e205",
+      "romaji": "koori",
+      "ja": "氷",
+      "meaning": "ice",
+      "notes": "koori o irete kudasai. -> please put ice in it\n氷を入れてください。\n\nkoori no jouheki (氷の城壁) = the castle wall of ice (a manga title)\nkoori no = icy, cold as ice: koori no you na te -> hands like ice\n氷のような手\n\nkooru (凍る) = to freeze"
+    },
+    {
       "id": "31863364",
       "romaji": "eki",
       "ja": "駅",
@@ -384,6 +391,13 @@
       "ja": "本棚",
       "meaning": "bookshelf, bookcase",
       "notes": "hondana ni hon ga takusan arimasu. -> there are lots of books on the bookshelf\n本棚に本がたくさんあります。\n\n本 (book) + 棚 (tana, shelf); tana turns into dana in the compound"
+    },
+    {
+      "id": "dd4eb744",
+      "romaji": "kabe",
+      "ja": "壁",
+      "meaning": "wall",
+      "notes": "kabe ni e o kakemashita. -> i hung a picture on the wall\n壁に絵を掛けました。\n\nkabe o tsukuru = put up a wall (keep people at a distance)\nkare wa hito to kabe o tsukuru. -> he puts up walls with people\n彼は人と壁を作る。\n\nkabe ni butsukaru = hit a wall (run into a problem)\n\nin compounds it's read heki: jouheki (城壁, castle wall)"
     },
     {
       "id": "36a4ce75",
@@ -691,6 +705,38 @@
       "ja": "くれる",
       "meaning": "give (to me / my side)",
       "notes": "tomodachi ga purezento o kureta. -> my friend gave me a present\n友達がプレゼントをくれた。\n\nonly for giving toward the speaker; giving away is ageru\nhonorific version: kudasaru (kudasai comes from it)\n\nte-form + kureru = do something for me\ntetsudatte kureta. -> they helped me (did me the favour)\n手伝ってくれた。\n\nte kure = do it for me (command, rough and usually male); kure is an irregular command form (not kurero)\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。\npolite: te kudasai; softer casual: te kurenai? (won't you...?)",
+      "type": "ichidan"
+    },
+    {
+      "id": "6e01b382",
+      "romaji": "benkyou suru",
+      "ja": "勉強する",
+      "meaning": "study",
+      "notes": "the everyday word for learning, e.g. a language\nnihongo wa dou yatte benkyou shite imasu ka. -> how do you learn japanese?\n日本語はどうやって勉強していますか。\ntomodachi to hanashite benkyou shite imasu. -> i learn by talking with friends\n友達と話して勉強しています。\n(hanashite = by talking; the te-form says how)\n\nbenkyou (勉強) alone is the noun: study\n\nother words for learn: manabu (more formal, learn in general), narau (from a teacher), oboeru (memorise)",
+      "type": "irregular"
+    },
+    {
+      "id": "1ece8abd",
+      "romaji": "manabu",
+      "ja": "学ぶ",
+      "meaning": "learn",
+      "notes": "a bit more formal than benkyou suru; learning in general, including from experience\nshippai kara manabu. -> learn from mistakes\n失敗から学ぶ。\ntomodachi to hanashite nihongo o manande imasu. -> i'm learning japanese by talking with friends\n友達と話して日本語を学んでいます。\n\nsame 学 as gakkou (学校, school) and gakusei (学生, student)",
+      "type": "godan"
+    },
+    {
+      "id": "7ec9aefc",
+      "romaji": "narau",
+      "ja": "習う",
+      "meaning": "learn (from someone), take lessons",
+      "notes": "learning a skill from a teacher\npiano o naratte imasu. -> i'm taking piano lessons\nピアノを習っています。\nsensei ni nihongo o naraimashita. -> i learned japanese from a teacher\n先生に日本語を習いました。\n(the teacher takes ni)\n\nends in -u, so the negative is narawanai (u → wa)",
+      "type": "godan"
+    },
+    {
+      "id": "b39a12f9",
+      "romaji": "oboeru",
+      "ja": "覚える",
+      "meaning": "memorise, remember; learn (by heart)",
+      "notes": "kanji o oboeru no wa muzukashii. -> memorising kanji is hard\n漢字を覚えるのは難しい。\n\noboete imasu ka. -> do you remember?\n覚えていますか。\n(remembering is a state, so te iru: oboete iru = remember)\n\nwasureru (忘れる) = forget",
       "type": "ichidan"
     }
   ],
