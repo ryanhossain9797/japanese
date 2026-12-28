@@ -400,6 +400,13 @@
       "notes": "kabe ni e o kakemashita. -> i hung a picture on the wall\n壁に絵を掛けました。\n\nkabe o tsukuru = put up a wall (keep people at a distance)\nkare wa hito to kabe o tsukuru. -> he puts up walls with people\n彼は人と壁を作る。\n\nkabe ni butsukaru = hit a wall (run into a problem)\n\nin compounds it's read heki: jouheki (城壁, castle wall)"
     },
     {
+      "id": "5e4c9864",
+      "romaji": "e",
+      "ja": "絵",
+      "meaning": "picture, drawing, painting",
+      "notes": "e o kakitai. -> i want to draw a picture\n絵をかきたい。\n\nkabe ni e o kakemashita. -> i hung a picture on the wall\n壁に絵を掛けました。\n\ne ga jouzu desu ne. -> you're good at drawing!\n絵が上手ですね。\n\nthe verb is kaku (描く, draw); a photo is shashin (写真)"
+    },
+    {
       "id": "36a4ce75",
       "romaji": "terebi",
       "ja": "テレビ",
@@ -738,6 +745,22 @@
       "meaning": "memorise, remember; learn (by heart)",
       "notes": "kanji o oboeru no wa muzukashii. -> memorising kanji is hard\n漢字を覚えるのは難しい。\n\noboete imasu ka. -> do you remember?\n覚えていますか。\n(remembering is a state, so te iru: oboete iru = remember)\n\nwasureru (忘れる) = forget",
       "type": "ichidan"
+    },
+    {
+      "id": "5e607290",
+      "romaji": "kaku",
+      "ja": "書く",
+      "meaning": "write",
+      "notes": "tegami o kaku. -> write a letter\n手紙を書く。\nnamae o kaite kudasai. -> please write your name\n名前を書いてください。\n\ngodan: kaite, kakanai, kakimasu\nsame sound as 描く (kaku, draw); often written かく in hiragana when either fits",
+      "type": "godan"
+    },
+    {
+      "id": "cee482d2",
+      "romaji": "kaku",
+      "ja": "描く",
+      "meaning": "draw, paint",
+      "notes": "e o kakitai. -> i want to draw a picture\n絵をかきたい。\n(kaki + tai = want to draw; tai conjugates like an i-adjective: kakitakunai, kakitakatta)\n\ngodan: kaite, kakanai, kakimasu\nsame sound as 書く (kaku, write), so it's often written かく\n描く can also be read egaku (depict, a bit literary)",
+      "type": "godan"
     }
   ],
   "adjectives": [
@@ -856,18 +879,60 @@
   ],
   "particles": [
     {
-      "id": "be635b8c",
-      "romaji": "kara",
-      "ja": "から",
-      "meaning": "from; because",
-      "notes": "after a place or time = from:\ngakkou kara kaetta. -> i came back from school\n学校から帰った。\nkuji kara shigoto ga aru. -> i have work from nine\n九時から仕事がある。\n\nafter a reason (a full sentence) = because, so:\name ga futte iru kara, ikanai. -> it's raining, so i'm not going\n雨が降っているから、行かない。\n\npairs with made: eki kara gakkou made aruku. -> walk from the station to school\n駅から学校まで歩く。\n\ntanomu kara = because i'm asking -> i'm begging you, please\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。"
+      "id": "63ab911e",
+      "romaji": "wa",
+      "ja": "は",
+      "meaning": "topic marker (as for...)",
+      "notes": "marks what the sentence is about; written は but read wa\nwatashi wa gakusei desu. -> i'm a student (as for me, student)\n私は学生です。\n\nalso for contrast: niku wa tabemasen. -> meat, i don't eat (other things i do)\n肉は食べません。\n\nwa vs ga: wa = what we're talking about; ga = the new information, who/what exactly\nquestion words take ga, never wa: dare ga kimashita ka (who came?)"
     },
     {
-      "id": "1f2136f1",
-      "romaji": "made",
-      "ja": "まで",
-      "meaning": "until; up to, as far as",
-      "notes": "after a time = until:\ngoji made hataraku. -> i work until five\n五時まで働く。\n\nafter a place = up to, as far as:\neki made aruku. -> i walk to the station (all the way there)\n駅まで歩く。\n\npairs with kara: kuji kara goji made -> from nine to five\n九時から五時まで"
+      "id": "23d46079",
+      "romaji": "ga",
+      "ja": "が",
+      "meaning": "subject marker",
+      "notes": "marks who/what does it, especially new information\ndare ga kimashita ka. -> who came?\n誰が来ましたか。\ntanaka-san ga kimashita. -> tanaka came (it was tanaka)\n田中さんが来ました。\n\nused with suki, wakaru, dekiru, aru, iru:\ninu ga suki desu. -> i like dogs\n犬が好きです。\nnihongo ga wakarimasu. -> i understand japanese\n日本語が分かります。"
+    },
+    {
+      "id": "f5052a81",
+      "romaji": "o",
+      "ja": "を",
+      "meaning": "object marker",
+      "notes": "marks what the action is done to; written を, read o\ne o kakitai. -> i want to draw a picture\n絵をかきたい。\ngohan o tabemasu. -> i eat a meal\nご飯を食べます。\n\nalso the place you move through: michi o aruku (walk along the road), kouen o sanpo suru (stroll through the park)\nwritten wo in some romaji"
+    },
+    {
+      "id": "3bf40ada",
+      "romaji": "no",
+      "ja": "の",
+      "meaning": "of, 's (links nouns)",
+      "notes": "[a] no [b] = a's b, the b of a\nwatashi no hon. -> my book\n私の本。\nnihongo no sensei. -> japanese teacher\n日本語の先生。\n\nfor place words: tsukue no ue (on the desk), eki no mae (in front of the station)\nkoori no jouheki = the wall of ice\n\nat the end of a casual question: dou shita no? (what happened?)"
+    },
+    {
+      "id": "df394c92",
+      "romaji": "ni",
+      "ja": "に",
+      "meaning": "to, at, in (a point: place, time, target)",
+      "notes": "destination: gakkou ni ikimasu. -> i go to school\n学校に行きます。\n\nwhere something exists (with aru / iru): tsukue no ue ni hon ga arimasu. -> there's a book on the desk\n机の上に本があります。\n\nclock time: shichiji ni okimasu. -> i get up at seven\n七時に起きます。\n(but no ni with kyou, ashita, kinou)\n\nthe person you give to / ask: tomodachi ni tanomu (ask a friend)"
+    },
+    {
+      "id": "571788b1",
+      "romaji": "de",
+      "ja": "で",
+      "meaning": "at, in (where it happens); by, with (means)",
+      "notes": "place of an action: eki de aimashou. -> let's meet at the station\n駅で会いましょう。\n\nmeans: basu de ikimasu. -> i'll go by bus\nバスで行きます。\nhashi de tabemasu. -> eat with chopsticks\n箸で食べます。\n\nni vs de: ni = where something is / goes; de = where something happens\nheya ni imasu (i'm in the room), heya de benkyou shimasu (i study in the room)"
+    },
+    {
+      "id": "fb61d3eb",
+      "romaji": "to",
+      "ja": "と",
+      "meaning": "and (complete list); with",
+      "notes": "joins nouns, and that's all of them:\nkoohii to keeki o kudasai. -> a coffee and a cake, please\nコーヒーとケーキをください。\n(ya = and so on, a partial list)\n\nwith someone: tomodachi to hanashimasu. -> i talk with friends\n友達と話します。\n\nquoting: to iimashita / to omoimasu (said that / think that)"
+    },
+    {
+      "id": "7cb9794b",
+      "romaji": "mo",
+      "ja": "も",
+      "meaning": "also, too; (with a negative) either",
+      "notes": "replaces wa, ga or o (never wa mo, o mo):\nwatashi mo gakusei desu. -> i'm a student too\n私も学生です。\ninu mo suki desu. -> i like dogs too\n犬も好きです。\n\nkappu wa gojukko desu, fooku mo gojuppon desu. -> there are 50 cups, and also 50 forks\nカップは五十個です、フォークも五十本です。\n\nwith a negative = (not) either: watashi mo ikimasen. -> i'm not going either\n私も行きません。\n\nafter a question word + negative = not any: nani mo nai (there's nothing), dare mo inai (there's nobody)"
     },
     {
       "id": "da920714",
@@ -882,6 +947,20 @@
       "ja": "や",
       "meaning": "and (among other things), such as",
       "notes": "lists examples, hinting there are more (and so on)\ntsukue no ue ni hon ya pen ga arimasu. -> there are books, pens and so on on the desk\n机の上に本やペンがあります。\n\nnot \"or\": toriniku ya gyuuniku = things like chicken and beef\n\ncompare to (と), which lists everything (and nothing else):\nhon to pen = a book and a pen (just those)\noften finished with nado (など, etc.): hon ya pen nado"
+    },
+    {
+      "id": "be635b8c",
+      "romaji": "kara",
+      "ja": "から",
+      "meaning": "from; because",
+      "notes": "after a place or time = from:\ngakkou kara kaetta. -> i came back from school\n学校から帰った。\nkuji kara shigoto ga aru. -> i have work from nine\n九時から仕事がある。\n\nafter a reason (a full sentence) = because, so:\name ga futte iru kara, ikanai. -> it's raining, so i'm not going\n雨が降っているから、行かない。\n\npairs with made: eki kara gakkou made aruku. -> walk from the station to school\n駅から学校まで歩く。\n\ntanomu kara = because i'm asking -> i'm begging you, please\ntanomu kara damattete kure. -> for god's sake, just shut up\nたのむから黙っててくれ。"
+    },
+    {
+      "id": "1f2136f1",
+      "romaji": "made",
+      "ja": "まで",
+      "meaning": "until; up to, as far as",
+      "notes": "after a time = until:\ngoji made hataraku. -> i work until five\n五時まで働く。\n\nafter a place = up to, as far as:\neki made aruku. -> i walk to the station (all the way there)\n駅まで歩く。\n\npairs with kara: kuji kara goji made -> from nine to five\n九時から五時まで"
     }
   ],
   "conjunctions": [
@@ -1118,6 +1197,43 @@
       "ja": "どう",
       "meaning": "how; what about",
       "notes": "asks for an opinion or a state:\nkono taburetto wa dou desu ka. -> how is this tablet? / what do you think of this tablet?\nこのタブレットはどうですか。\n\ndou shita no? -> what happened? / what's wrong?\nどうしたの？\ndou yatte iku no? -> how do you get there?\nどうやって行くの？\n\npolite version: ikaga いかが\nocha wa ikaga desu ka. -> would you like some tea?\nお茶はいかがですか。\n\npart of the ko-so-a-do set: kou (like this), sou (like that), aa (like that, over there), dou (how)"
+    }
+  ],
+  "counters": [
+    {
+      "id": "fa6a485e",
+      "romaji": "ko",
+      "ja": "個",
+      "meaning": "counter: small, round things",
+      "notes": "cups, apples, eggs, sweets, balls\nringo o sanko kudasai. -> three apples, please\nりんごを三個ください。\nkappu wa gojukko desu. -> there are 50 cups\nカップは五十個です。\n\nsound changes with numbers:\nikko (1), niko, sanko, yonko, goko, rokko (6), nanako, hakko (8), kyuuko, jukko (10)\nhow many? nanko (何個)\n\nfor small things in general, the native tsu counter also works: hitotsu, futatsu, mittsu... (up to 10)"
+    },
+    {
+      "id": "b2afb30a",
+      "romaji": "hon",
+      "ja": "本",
+      "meaning": "counter: long, thin things",
+      "notes": "pens, forks, bottles, umbrellas, trees, trains, films\npen o nihon kaimashita. -> i bought two pens\nペンを二本買いました。\nfooku mo gojuppon desu. -> there are also 50 forks\nフォークも五十本です。\n\nsound changes with numbers:\nippon (1), nihon, sanbon (3), yonhon, gohon, roppon (6), nanahon, happon (8), kyuuhon, juppon (10)\nhow many? nanbon (何本)"
+    },
+    {
+      "id": "9727792f",
+      "romaji": "mai",
+      "ja": "枚",
+      "meaning": "counter: flat, thin things",
+      "notes": "plates, paper, shirts, tickets, photos\nosara o yonmai kudasai. -> four plates, please\nお皿を四枚ください。\n\nno sound changes: ichimai, nimai, sanmai, yonmai, gomai...\nhow many? nanmai (何枚)"
+    },
+    {
+      "id": "dd92e6da",
+      "romaji": "hiki",
+      "ja": "匹",
+      "meaning": "counter: small animals",
+      "notes": "dogs, cats, fish, insects\ninu ga nihiki imasu. -> i have two dogs\n犬が二匹います。\n(animals take iru, not aru)\n\nsound changes with numbers:\nippiki (1), nihiki, sanbiki (3), yonhiki, gohiki, roppiki (6), nanahiki, happiki (8), kyuuhiki, juppiki (10)\nhow many? nanbiki (何匹)\nbig animals (horses, cows) use tou (頭)"
+    },
+    {
+      "id": "a99132fc",
+      "romaji": "nin",
+      "ja": "人",
+      "meaning": "counter: people",
+      "notes": "kazoku wa yonin desu. -> there are four people in my family\n家族は四人です。\n\nirregular for 1 and 2: hitori (一人, one person), futari (二人, two people)\nthen sannin, yonin (not yonnin), gonin, rokunin...\nhow many? nannin (何人)\n\nat a restaurant: futari desu. -> (a table for) two"
     }
   ],
   "adverbs": [

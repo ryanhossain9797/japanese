@@ -67,6 +67,11 @@ const CATEGORIES = {
     types: [],
     columns: [{ slots: [["base", "Word"]] }],
   },
+  counters: {
+    label: "Counters",
+    types: [],
+    columns: [{ slots: [["base", "Word"]] }],
+  },
   adverbs: {
     label: "Adverbs",
     types: [],

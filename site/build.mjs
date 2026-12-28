@@ -110,6 +110,7 @@ const CATEGORIES = [
   { key: "conjunctions", label: "Conjunctions", groups: [[null, null]] },
   { key: "questions", label: "Question words", groups: [[null, null]] },
   { key: "kosoado", label: "Ko-so-a-do", groups: [[null, null]] },
+  { key: "counters", label: "Counters", groups: [[null, null]] },
   { key: "adverbs", label: "Adverbs", groups: [[null, null]] },
 ];
 
